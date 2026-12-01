@@ -1,0 +1,2 @@
+# Supabase CLI config for LotlUp (local settings only; nothing here is pushed to the hosted project).
+project_id = "lotlup"
