@@ -44,6 +44,6 @@ export async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Everything except static files and images.
-  matcher: ['/((?!_next/static|_next/image|.*\\.(?:png|svg|ico|jpg|jpeg|webp|txt|xml)$).*)'],
+  // Everything except static files, images and the web app manifest.
+  matcher: ['/((?!_next/static|_next/image|.*\\.(?:png|svg|ico|jpg|jpeg|webp|txt|xml|webmanifest)$).*)'],
 }
