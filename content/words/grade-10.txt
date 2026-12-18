@@ -9,7 +9,7 @@ ameliorate||to make something better|The new policy may ameliorate traffic.|impr
 corroborate||to confirm with additional evidence|Two witnesses corroborate her story.|verify|refute||robor=strength|n
 didactic||intended to teach, sometimes in a preachy way|The novel becomes didactic near the end.|instructive|||didact=teach|n
 equivocate||to use vague language to avoid committing|The mayor began to equivocate when asked.|hedge|||equi-=equal|b
-hyperbole||deliberate exaggeration for effect|Saying "I waited forever" is hyperbole.|overstatement|understatement||hyper-=over|n
+hyperbole||deliberate exaggeration for effect|Saying "I waited forever" is hyperbole.|overstatement|understatement||hyper-=over|n|n
 intrepid||fearless and adventurous|The intrepid explorers crossed the ice.|daring|cowardly||in-=not|g
 laconic||using very few words|His laconic reply was simply "No."|terse|talkative|||n
 ostentatious||showy in a way meant to impress|The mansion's gold gates were ostentatious.|flashy|modest||ostent=display|b
@@ -41,12 +41,12 @@ sanguine||cheerfully hopeful|She remains sanguine about the results.|optimistic|
 abhor||to hate something deeply|I abhor cruelty to animals.|detest|adore||ab-=away|b
 antipathy||a strong feeling of dislike|The rivals felt a deep antipathy.|aversion|affection||anti=against|b
 assuage||to make an unpleasant feeling less intense|Nothing could assuage her guilt.|soothe|intensify|||g
-avarice||extreme greed for wealth|His avarice cost him his friends.|greed|generosity|||b
+avarice||extreme greed for wealth|His avarice cost him his friends.|greed|generosity|||b|n
 belie||to give a false impression of something|Her calm face may belie her worry.|disguise|reveal|||n
 bombastic||using grand words with little meaning|The bombastic speech bored the crowd.|pompous|plain|||b
 circuitous||longer than necessary and not direct|We took a circuitous route home.|roundabout|direct||circu=around|n
 decipher||to work out the meaning of something hard to read|Scholars tried to decipher the ancient script.|decode|encode||cipher=code|n
-decorum||proper and polite behavior|The court demands decorum.|propriety|rudeness|||g
+decorum||proper and polite behavior|The court demands decorum.|propriety|rudeness|||g|n
 deride||to laugh at someone with contempt|Critics deride the idea as silly.|mock|praise||rid=laugh|b
 
 disparage||to speak of something as having little value|Do not disparage your rivals.|belittle|commend|||b
@@ -62,7 +62,7 @@ mollify||to calm someone who is angry or upset|An apology did little to mollify 
 
 nebulous||vague and not clearly formed|The plan is still nebulous.|hazy|distinct||nebul=cloud|n
 opulent||showing great wealth and luxury|The opulent ballroom glittered with gold.|luxurious|shabby||opul=wealth|n
-paragon||a perfect example of a good quality|She is a paragon of patience.|model|||||g
+paragon||a perfect example of a good quality|She is a paragon of patience.|model||||g
 penchant||a strong liking for something|He has a penchant for spicy food.|fondness|distaste|||n
 precocious||unusually advanced for a young age|The precocious child read at three.|advanced|backward||pre=before|g
 profuse||given or poured out in great amounts|She offered profuse thanks.|abundant|scanty||fus=pour|n

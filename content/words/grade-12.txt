@@ -8,10 +8,10 @@
 apocryphal||widely told but probably not true|The story about his first words is likely apocryphal.|doubtful|authentic||apo-=away|n
 ascetic||living with strict self-denial|He followed an ascetic routine of work and fasting.|austere|indulgent|||n
 egregious||shockingly bad|The report contained an egregious error.|glaring|minor||e-=out|b
-equanimity||calmness under stress|She received the news with equanimity.|composure|agitation||equ=even|g
-hegemony||dominance of one group over others|The empire's hegemony lasted a century.|dominance|||hegemon=leader|n
+equanimity||calmness under stress|She received the news with equanimity.|composure|agitation||equ=even|g|n
+hegemony||dominance of one group over others|The empire's hegemony lasted a century.|dominance|||hegemon=leader|n|n
 inchoate||only just begun and not fully formed|The plan was still inchoate.|rudimentary|developed||in-=in|n
-paucity||too small an amount|A paucity of data limits the study.|scarcity|abundance||pauc=few|b
+paucity||too small an amount|A paucity of data limits the study.|scarcity|abundance||pauc=few|b|n
 prevaricate||to avoid telling the truth directly|Do not prevaricate; answer the question.|evade|||varic=straddle|b
 solipsistic||concerned only with oneself|The memoir feels narrow and solipsistic.|self-absorbed|||sol=alone|b
 vitiate||to spoil or weaken the quality of something|One flaw can vitiate the whole argument.|impair|improve||viti=fault|b
@@ -21,14 +21,14 @@ calumny||a false statement made to damage someone|The candidate denounced the ca
 desultory||lacking purpose or a clear plan|They made desultory conversation while waiting.|aimless|focused||de-=down|b
 indefatigable||never seeming to tire|The indefatigable volunteer worked all night.|tireless|weary||in-=not|g
 lugubrious||looking or sounding very sad|A lugubrious tune played on the radio.|mournful|cheerful||lug=mourn|b
-maudlin||sentimental in a tearful, silly way|The speech turned maudlin at the end.|mawkish|||||b
+maudlin||sentimental in a tearful, silly way|The speech turned maudlin at the end.|mawkish||||b
 pellucid||very clear in meaning or appearance|Her pellucid prose makes hard ideas simple.|transparent|opaque||luc=light|g
 pusillanimous||showing a lack of courage|The pusillanimous leader avoided every decision.|timid|courageous||anim=spirit|b
-serendipity||finding something good by chance|Finding that café was pure serendipity.|luck|misfortune|||g
+serendipity||finding something good by chance|Finding that café was pure serendipity.|luck|misfortune|||g|n
 truculent||quick to argue or fight|The truculent teenager glared at everyone.|defiant|agreeable||truc=fierce|b
 
 bowdlerize||to remove parts of a text considered offensive|Editors used to bowdlerize classic plays.|censor|||-ize=to make|n
-circumlocution||using many words to avoid saying something directly|His circumlocution confused the audience.|wordiness|directness||locu=speak|b
+circumlocution||using many words to avoid saying something directly|His circumlocution confused the audience.|wordiness|directness||locu=speak|b|n
 excoriate||to criticize very harshly|Critics will excoriate the sequel.|denounce|praise||cor=skin|b
 impecunious||having little or no money|The impecunious artist traded paintings for meals.|poor|wealthy||pecu=money|n
 jejune||simplistic and dull|The essay offered only jejune observations.|naive|sophisticated||jejun=fasting|b
@@ -43,7 +43,7 @@ adumbrate||to outline or hint at something that is coming|Early poems adumbrate 
 anodyne||bland and unlikely to offend anyone|The spokesman gave an anodyne reply.|inoffensive|provocative||an-=without|n
 apotheosis||the highest or most perfect example of something|The symphony is the apotheosis of her art.|pinnacle|nadir||theo=god|g
 arrogate||to claim something without having any right to it|The general tried to arrogate the powers of parliament.|usurp|relinquish||rog=ask|b
-asperity||harshness of tone or manner|"No," she said with some asperity.|sharpness|gentleness||asper=rough|b
+asperity||harshness of tone or manner|"No," she said with some asperity.|sharpness|gentleness||asper=rough|b|n
 cavil||to raise small and needless objections|Critics cavil at the film's running time.|quibble|applaud|||b
 contumacious||stubbornly disobedient to authority|The contumacious witness refused to answer.|defiant|compliant|||b
 cupidity||an intense greed for money or things|The scheme preyed on the cupidity of investors.|greed|largesse||cupid=desire|b
@@ -54,19 +54,19 @@ eschew||to deliberately avoid using or doing something|Many athletes eschew suga
 recondite||known or understood by very few|The scholar studied a recondite branch of law.|arcane|familiar|||n
 fatuous||silly and pointless|He interrupted with a fatuous remark.|inane|sensible|||b
 feckless||irresponsible and unable to get things done|The feckless heir squandered everything.|shiftless|diligent|||b
-importune||to keep asking someone in an annoying way|Please do not importune the guests for money.|pester|||||b
-hubris||excessive pride that leads to downfall|His hubris blinded him to the danger.|arrogance|humility|||b
+importune||to keep asking someone in an annoying way|Please do not importune the guests for money.|pester||||b
+hubris||excessive pride that leads to downfall|His hubris blinded him to the danger.|arrogance|humility|||b|n
 imprecation||a spoken curse|The sailor muttered an imprecation at the storm.|curse|blessing||prec=pray|b
 insouciant||cheerfully unconcerned|She gave an insouciant wave and left.|carefree|anxious|||n
 inveterate||having a habit that is long established|He is an inveterate collector of maps.|habitual|occasional||veter=old|n
 
 magniloquent||using high-flown and grand language|The magniloquent toast went on for ages.|grandiloquent|plainspoken||loqu=speak|n
 obviate||to remove a need or difficulty before it arises|Online forms obviate the need to queue.|preclude|necessitate||via=way|n
-opprobrium||harsh public criticism and disgrace|The scandal brought opprobrium on the club.|disgrace|acclaim|||b
+opprobrium||harsh public criticism and disgrace|The scandal brought opprobrium on the club.|disgrace|acclaim|||b|n
 panegyric||a speech or text of lavish praise|The retiring judge received a panegyric.|eulogy|denunciation||pan=all|g
 peremptory||expecting to be obeyed without question|She dismissed us with a peremptory wave.|imperious|tentative|||b
 polemic||a fierce written or spoken attack on an idea|The pamphlet was a polemic against war.|diatribe|tribute||polem=war|n
 propitious||likely to lead to success|The clear sky was a propitious sign.|auspicious|ominous|||g
-temerity||reckless boldness|He had the temerity to interrupt the judge.|audacity|caution|||b
+temerity||reckless boldness|He had the temerity to interrupt the judge.|audacity|caution|||b|n
 unctuous||flattering in an oily, insincere way|The unctuous salesman praised my shoes.|ingratiating|sincere||unct=oil|b
 vicissitude||an unwelcome change in circumstances or fortune|The family weathered every vicissitude of war.|upheaval|stability||viciss=change|n

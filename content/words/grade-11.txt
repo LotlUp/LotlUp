@@ -5,7 +5,7 @@
 # reviewed_by:
 # reviewed_at:
 # word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
-anachronism||something that belongs to a different time|A wristwatch in a Roman play is an anachronism.|misplacement|||ana-=against|n
+anachronism||something that belongs to a different time|A wristwatch in a Roman play is an anachronism.|misplacement|||ana-=against|n|n
 circumspect||careful to consider all risks|Investors grew circumspect after the crash.|cautious|reckless||spect=look|g
 conflate||to treat two different things as one|People often conflate weather and climate.|confuse|distinguish||con-=together|n
 diatribe||a long angry verbal attack|He launched into a diatribe against the fees.|tirade|praise||dia-=through|b
@@ -21,7 +21,7 @@ cacophony||a harsh mixture of sounds|A cacophony of horns filled the street.|din
 deferential||showing respect and willingness to yield|She was deferential toward her mentor.|respectful|defiant||de-=down|g
 esoteric||understood by only a few with special knowledge|The lecture covered an esoteric branch of math.|obscure|common||eso-=within|n
 iconoclast||a person who attacks established beliefs|The iconoclast rejected every tradition.|rebel|conformist||clast=break|n
-magnanimity||generosity of spirit toward others|She accepted the apology with magnanimity.|generosity|pettiness||magn=great|g
+magnanimity||generosity of spirit toward others|She accepted the apology with magnanimity.|generosity|pettiness||magn=great|g|n
 perspicacious||quick to notice and understand things|A perspicacious reader spotted the clue.|astute|obtuse||spic=see|g
 recalcitrant||stubbornly refusing to obey|The recalcitrant printer jammed again.|defiant|obedient||calc=heel|b
 sycophant||a person who flatters to gain favor|The king ignored the sycophant.|flatterer|||phan=show|b
@@ -29,8 +29,8 @@ vicarious||experienced through another person|Fans feel vicarious joy when the t
 
 assiduous||showing great care and persistence|Her assiduous research paid off.|diligent|negligent||sid=sit|g
 bellicose||ready to start a fight|The bellicose speech alarmed the neighbors.|warlike|peaceable||bell=war|b
-chicanery||trickery used to deceive|The contract was won through chicanery.|trickery|honesty|||b
-effrontery||shameless boldness|He had the effrontery to ask for more.|audacity|modesty||front=forehead|b
+chicanery||trickery used to deceive|The contract was won through chicanery.|trickery|honesty|||b|n
+effrontery||shameless boldness|He had the effrontery to ask for more.|audacity|modesty||front=forehead|b|n
 halcyon||happy and peaceful, often of a past time|She recalled the halcyon days of summer.|idyllic|turbulent||hal=sea|g
 ineffable||too great to be put into words|The view filled us with ineffable joy.|indescribable|||in-=not|g
 obdurate||refusing to be moved or persuaded|The committee remained obdurate.|inflexible|yielding||dur=hard|b
@@ -40,10 +40,10 @@ taciturn||saying very little by habit|The taciturn farmer merely nodded.|reserve
 
 abrogate||to officially cancel a law or agreement|The new treaty will abrogate the old one.|repeal|enact||rog=ask|n
 ostensible||seeming to be true but perhaps not really so|The ostensible reason was repairs.|apparent|actual||tens=stretch|n
-adulation||excessive praise or admiration|The singer grew used to adulation.|flattery|contempt|||n
-anathema||something that is strongly hated|Cheating is anathema to our coach.|abomination|delight|||b
+adulation||excessive praise or admiration|The singer grew used to adulation.|flattery|contempt|||n|n
+anathema||something that is strongly hated|Cheating is anathema to our coach.|abomination|delight|||b|n
 antithesis||the exact opposite of something|Greed is the antithesis of charity.|opposite|equivalent||anti=against|n
-approbation||official approval or praise|The design won the approbation of the board.|endorsement|disapproval||prob=approve|g
+approbation||official approval or praise|The design won the approbation of the board.|endorsement|disapproval||prob=approve|g|n
 ardent||very enthusiastic or passionate|He is an ardent supporter of the arts.|fervent|indifferent||ard=burn|g
 axiom||a statement accepted as true without proof|It is an axiom that the whole exceeds the part.|principle||||n
 burgeon||to grow or increase rapidly|New cafes burgeon along the river.|flourish|wither|||g

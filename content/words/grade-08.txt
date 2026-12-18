@@ -19,7 +19,7 @@ ubiquitous||seeming to be everywhere|Smartphones are now ubiquitous.|widespread|
 acquiesce||to accept something without protest|He chose to acquiesce to the plan.|comply|resist||quies=rest
 belligerent||eager to fight or argue|The belligerent customer began shouting.|aggressive|peaceful||bell=war
 circumvent||to find a way around a rule or obstacle|They tried to circumvent the rules.|bypass|confront||circum-=around
-deference||polite respect for someone's wishes or judgment|He spoke with deference to his elders.|respect|defiance||de-=down
+deference||polite respect for someone's wishes or judgment|He spoke with deference to his elders.|respect|defiance||de-=down||n
 ephemeral||lasting a very short time|The beauty of the blossoms is ephemeral.|fleeting|lasting||hemer=day
 exacerbate||to make a bad situation worse|Scratching will only exacerbate the rash.|aggravate|soothe||acer=sharp
 fastidious||very hard to please about details|He is fastidious about keeping his notes neat.|fussy|sloppy
@@ -27,9 +27,9 @@ magnanimous||generous, especially toward a rival|The winner was magnanimous in v
 precarious||not secure and likely to fall or fail|The ladder was in a precarious position.|unstable|secure||prec=pray
 venerate||to honor with great respect|Many cultures venerate their ancestors.|revere|scorn||vener=worship
 
-anomaly||something that differs from what is normal|The warm day in January was an anomaly.|irregularity|norm||an-=not
+anomaly||something that differs from what is normal|The warm day in January was an anomaly.|irregularity|norm||an-=not||n
 disparate||very different in kind|The club brings together disparate people.|dissimilar|alike||dis-=apart
-enigma||something hard to explain or understand|The stone circle remains an enigma.|mystery|||
+enigma||something hard to explain or understand|The stone circle remains an enigma.|mystery|||||n
 furtive||done secretly to avoid being noticed|He took a furtive glance at the clock.|sneaky|open||fur=thief
 inundate||to overwhelm with a flood or a large amount|Fans inundate the singer with letters.|swamp|drain||und=wave
 obfuscate||to make something unclear on purpose|Long words can obfuscate the point.|obscure|clarify||fusc=dark
@@ -45,7 +45,7 @@ amicable||friendly and without argument|They reached an amicable agreement.|peac
 audacious||very bold and daring|It was an audacious plan to cross alone.|daring|timid||audac=bold
 brevity||the quality of being short in time or words|The judge praised the brevity of her speech.|shortness|length||brev=short
 cajole||to persuade someone with flattery or gentle urging|He tried to cajole his brother into helping.|coax|
-censure||strong official criticism|The senator faced censure for the remark.|condemnation|praise
+censure||strong official criticism|The senator faced censure for the remark.|condemnation|praise||||n
 coerce||to force someone by using pressure or threats|No one should coerce you into signing.|force|
 conspicuous||very easy to see or notice|The red flag was conspicuous on the white snow.|noticeable|hidden||spic=look
 
@@ -65,7 +65,7 @@ nonchalant||calm and seeming not to care|He gave a nonchalant shrug.|casual|anxi
 ominous||suggesting that something bad is going to happen|Ominous clouds gathered over the field.|threatening|promising
 hamper||to make progress difficult|Thick mud will hamper the trucks.|hinder|help
 querulous||complaining in a whining way|The tired child grew querulous.|peevish|content
-rancor||deep and lasting bitterness|They parted without rancor.|resentment|goodwill
+rancor||deep and lasting bitterness|They parted without rancor.|resentment|goodwill||||n
 succinct||clearly expressed in few words|Give a succinct summary of the chapter.|brief|wordy
 tranquil||peaceful and quiet|The lake was tranquil at dawn.|serene|chaotic
 wane||to grow smaller or weaker|Interest in the game began to wane.|dwindle|grow

@@ -23,7 +23,7 @@ endure||to put up with something difficult for a long time|Camels can endure day
 flourish||to grow strongly and well|Tomatoes flourish in warm soil.|thrive|wither
 genuine||real and not fake|The ring is made of genuine gold.|authentic|fake
 indicate||to point out or show|Dark clouds indicate that rain is coming.|signal|conceal
-obstacle||something that makes progress difficult|Fear was the biggest obstacle she faced.|hurdle|aid
+obstacle||something that makes progress difficult|Fear was the biggest obstacle she faced.|hurdle|aid||||n
 perceive||to notice or understand through the senses|Dogs perceive sounds that we cannot.|notice|miss
 sufficient||as much as is needed|We have sufficient food for the trip.|enough|lacking
 
@@ -52,7 +52,7 @@ emphasize||to give special importance to something|The coach will emphasize team
 estimate||to make a careful guess about an amount|Estimate how many beans are in the jar.|guess|
 evaluate||to judge the value or quality of something|The judges will evaluate each project.|assess|
 excavate||to dig out and remove earth|Scientists excavate the site for fossils.|unearth|bury
-fatigue||extreme tiredness|Fatigue set in after the long march.|exhaustion|energy
+fatigue||extreme tiredness|Fatigue set in after the long march.|exhaustion|energy||||n
 hinder||to make it harder for something to happen|Heavy snow may hinder the rescue.|obstruct|assist
 isolate||to keep something apart from others|The nurse will isolate the sick patient.|separate|connect
 justify||to give a good reason for something|Can you justify your answer?|defend|
