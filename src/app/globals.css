@@ -25,22 +25,6 @@
   --line: #8A7F9C;    /* borders: >= 3:1 on cream, white, ink and night */
   --night: #2B2640;   /* dark-mode surface */
 
-  /* Dressing room surfaces and rarity labels (inherited values; restyled with the dressing room in a later session). */
-  --wardrobe-panel: light-dark(#fffaf3, #25222a);
-  --wardrobe-card: light-dark(#fffdfa, #302a34);
-  --wardrobe-edge: light-dark(#e0d5ca, #51444e);
-  --wardrobe-muted: light-dark(#665851, #cebdc5);
-  --wardrobe-selection: light-dark(#933c54, #f1aabd);
-  --wardrobe-active: light-dark(#f8e0e3, #563446);
-  --wardrobe-art: light-dark(#f0e4d5, #443543);
-  --wardrobe-coin: light-dark(#f7e5ba, #5c442e);
-  --wardrobe-coin-text: light-dark(#65441d, #ffdea3);
-  --wardrobe-common-background: light-dark(#fef6e5, #392c28);
-  --wardrobe-common-color: light-dark(#54453c, #f4dac6);
-  --wardrobe-rare-background: light-dark(#d7e8df, #253d36);
-  --wardrobe-rare-color: light-dark(#2b513d, #c0ecd6);
-  --wardrobe-epic-background: light-dark(#eddef4, #4b335b);
-  --wardrobe-epic-color: light-dark(#633c73, #f1ceed);
   color-scheme: light;
 }
 
@@ -204,15 +188,4 @@ body {
 :focus-visible {
   outline: 3px solid var(--color-focus);
   outline-offset: 2px;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .avatar-aura-motion {
-    animation: avatar-aura-pulse 5s ease-in-out infinite;
-  }
-}
-
-@keyframes avatar-aura-pulse {
-  0%, 100% { opacity: .84; }
-  50% { opacity: 1; }
 }

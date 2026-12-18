@@ -4,9 +4,8 @@ import { useRouter, useSearchParams } from 'next/navigation'
 import { Suspense, useState } from 'react'
 import { AuthCard, Field, PasswordField } from '@/components/AuthCard'
 import { Alert, Button } from '@/components/ui'
-import { afterSignIn } from '@/lib/account'
-import { authMessage, normalizeEmail } from '@/lib/auth'
-import { savePendingEmail } from '@/lib/onboardingDraft'
+import { authMessage, normalizeEmail, safeNext } from '@/lib/auth'
+import { savePendingEmail } from '@/lib/email'
 import { EXPIRED_MESSAGE } from '@/lib/session'
 import { supabase } from '@/lib/supabase'
 
@@ -32,13 +31,13 @@ function Login() {
       return router.push('/verify')
     }
     if (error) { setError(authMessage(error)); setBusy(false); return }
-    try { router.replace(await afterSignIn(params.get('next'))) } catch (e) { setError((e as Error).message); setBusy(false) }
+    router.replace(safeNext(params.get('next')))
   }
 
   return (
     <AuthCard title="Welcome back" links={<>
       <Link href="/forgot" className="underline">Forgot password?</Link>
-      <p>New here? <Link href="/onboarding" className="font-semibold underline">Get started</Link></p>
+      <p>New here? <Link href="/start" className="font-semibold underline">Get started</Link></p>
     </>}>
       {params.get('expired') && <p role="status" className="rounded-xl border-2 border-border bg-surface p-3 text-center text-sm font-semibold">{EXPIRED_MESSAGE}</p>}
       <form onSubmit={submit} className="space-y-3">

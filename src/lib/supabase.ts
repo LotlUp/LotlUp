@@ -1,9 +1,7 @@
 'use client'
 import { createBrowserClient } from '@supabase/ssr'
 import type { SupabaseClient, User } from '@supabase/supabase-js'
-import type { AvatarSource, StoredOutfit } from './avatar'
-import { clearInvite } from './classInvite'
-import { clearDraft } from './onboardingDraft'
+import { clearPending, setActiveLearner } from './learner'
 import { EXPIRED_MESSAGE, isAuthFailure, isDeadSession, mayRecover } from './session'
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL
@@ -23,7 +21,7 @@ export function supabase(): SupabaseClient {
   if (!configured) throw new Error('Supabase is not configured. Copy .env.example to .env.local and fill it in.')
   if (!client) {
     client = createBrowserClient(url!, key!)
-    client.auth.onAuthStateChange((event) => { if (event === 'SIGNED_OUT') { clearDraft(); clearInvite() } })
+    client.auth.onAuthStateChange((event) => { if (event === 'SIGNED_OUT') setActiveLearner(null) })
   }
   return client
 }
@@ -39,8 +37,8 @@ export async function requireUser(): Promise<User> {
 }
 
 export async function signOut() {
-  clearInvite()
-  clearDraft()
+  clearPending()
+  setActiveLearner(null)
   await supabase().auth.signOut()
   // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- drop everything held in memory
   location.assign('/')
@@ -52,7 +50,7 @@ async function recover(): Promise<never> {
   let storage: Storage | null = null
   try { storage = sessionStorage } catch {}
   if (!mayRecover(storage)) throw new Error(EXPIRED_MESSAGE)
-  clearDraft()
+  setActiveLearner(null)
   await supabase().auth.signOut({ scope: 'local' }) // this browser only
   // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- a full load starts from a clean slate
   location.assign(`/login?expired=1&next=${encodeURIComponent(location.pathname + location.search)}`)
@@ -66,35 +64,11 @@ async function sessionIsDead() {
   return isDeadSession(error)
 }
 
-export async function rpc<T>(fn: string, args?: Record<string, unknown>, headers?: Record<string, string>): Promise<T> {
-  const request = supabase().rpc(fn, args)
-  for (const [name, value] of Object.entries(headers ?? {})) request.setHeader(name, value)
-  const { data, error, status } = await request
+export async function rpc<T>(fn: string, args?: Record<string, unknown>): Promise<T> {
+  const { data, error, status } = await supabase().rpc(fn, args)
   if (error) {
     if (isAuthFailure(error, status) || await sessionIsDead()) await recover()
     throw new Error(error.message)
   }
   return data as T
 }
-
-export type Home = {
-  profile: { onboarded: boolean; daily_goal: number; target_score: number | null; test_date: string | null; freezes: number; coins: number; streak: number; done_today: boolean }
-  today_points: number
-  due_reviews: number
-  diagnosed: boolean
-  skills: {
-    id: string; name: string; section: 'rw' | 'math'; domain_id: string; domain: string; share: number
-    mastery: number; answered: number; passed: Tier[]; counts: Partial<Record<Tier, number>>
-  }[]
-  units: Record<string, { practice_done: boolean; chest_claimed: boolean; test_passed: boolean }>
-}
-export type Tier = 'easy' | 'medium' | 'hard'
-
-/** get_profile: the profile page and shop. */
-export type Profile = {
-  display_name: string | null; handle: string; avatar: string; accessory: string | null; outfit?: StoredOutfit | null; joined: string
-  coins: number; freezes: number; streak: number; longest_streak: number; total_points: number; league: string | null
-  inventory: Record<string, number>; prices: Record<string, number>; achievements: { code: string; earned_at: string }[]
-}
-
-export type ProfileWithCrown = Profile & Pick<AvatarSource, 'crown_expires_at'> & { crowns_won: number }
