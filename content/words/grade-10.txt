@@ -70,3 +70,58 @@ reprehensible||deserving strong blame|His conduct was reprehensible.|disgraceful
 tirade||a long, angry speech|The coach launched into a tirade.|rant|compliment|||b
 vacillate||to keep changing your mind|Do not vacillate over such a small choice.|waver|decide|||b
 vociferous||loud and forceful in expressing opinions|Vociferous fans objected to the call.|clamorous|quiet||voc=voice|n
+
+pejorative||expressing contempt or disapproval|He used a pejorative nickname.|derogatory|complimentary|||b
+prodigal||wasting money or resources recklessly|The prodigal son spent it all.|wasteful|thrifty|||b
+pugnacious||eager to argue or fight|The pugnacious dog barked at everyone.|combative|peaceable|||b
+rebuff||to refuse an offer or person rudely|She may rebuff any help.|snub|welcome|||b
+recant||to take back a statement or belief|The witness chose to recant.|retract|affirm|||n
+rectify||to put something right|We will rectify the error today.|correct|worsen|||g
+relegate||to move to a lower or less important position|They may relegate him to the bench.|demote|promote|||b
+renounce||to formally give up a claim or belief|He had to renounce the title.|forswear|claim|||n
+reverent||feeling or showing deep respect|The crowd fell into a reverent hush.|worshipful|scornful|||g
+sardonic||mocking in a grim or bitter way|She raised a sardonic eyebrow.|mocking|sincere|||b
+
+scrupulous||very careful to do what is right|He kept scrupulous records.|conscientious|careless|||g
+sporadic||happening irregularly and not often|We heard sporadic gunfire from the range.|intermittent|constant|||n
+stoic||enduring pain or trouble without complaint|She stayed stoic through the ordeal.|uncomplaining|whiny|||g
+sublime||so beautiful or excellent that it inspires awe|The view from the peak was sublime.|glorious|ordinary|||g
+subjugate||to bring people under control by force|The empire sought to subjugate its neighbors.|conquer|liberate|||b
+surmise||to guess something without complete evidence|From the mud, I surmise it rained.|infer||||n
+terse||using very few words, often rudely|His terse reply ended the talk.|curt|wordy|||n
+transient||lasting only a short time|Fame can be transient.|fleeting|enduring|||n
+truncate||to shorten something by cutting off a part|The system will truncate long names.|shorten|extend|||n
+undermine||to weaken something gradually|Rumors can undermine trust.|erode|strengthen|||b
+
+vacuous||showing a lack of thought or intelligence|The host asked vacuous questions.|empty-headed|thoughtful|||b
+vilify||to speak about someone as if they were evil|The press tried to vilify the reformer.|malign|glorify|||b
+vindictive||having a strong wish for revenge|A vindictive rival spread lies.|vengeful|forgiving|||b
+whimsical||playfully odd or fanciful|The garden had whimsical statues.|quirky|serious|||g
+wry||showing dry, twisted humor|He gave a wry grin.|ironic|||||n
+acerbic||sharp and harsh in tone or taste|The critic is known for acerbic reviews.|biting|mild|||b
+adroit||clever and skillful|Her adroit answer avoided the trap.|skillful|inept|||g
+callous||showing no concern for others' feelings|The callous remark stung.|unfeeling|tender|||b
+catharsis||the release of strong emotions that brings relief|Writing the poem brought catharsis.|release|repression|||g
+coalesce||to come together to form one whole|Small groups may coalesce into a movement.|unite|disperse|||n
+
+commiserate||to express sympathy with someone|Friends came to commiserate after the loss.|console||||g
+consternation||a feeling of anxiety and dismay|The news caused consternation.|alarm|calm|||b
+contentious||likely to cause argument|Taxes are a contentious topic.|controversial|agreeable|||b
+craven||shamefully lacking courage|His craven retreat shocked the team.|cowardly|valiant|||b
+decry||to publicly criticize something as wrong|Many decry the waste of food.|condemn|applaud|||b
+deluge||a sudden flood or overwhelming amount|The office got a deluge of calls.|torrent|trickle|||n
+demagogue||a leader who wins power by stirring up fears|The demagogue blamed every problem on outsiders.|rabble-rouser||||b
+disconcert||to make someone feel unsettled|The sudden question may disconcert him.|unnerve|reassure|||b
+dour||stern and gloomy in manner|The dour clerk never smiled.|sullen|cheery|||b
+elegy||a poem that mourns someone who has died|She wrote an elegy for her teacher.|lament||||n
+
+encumber||to weigh down or get in the way of|Heavy packs encumber the hikers.|burden|unburden|||b
+enmity||a feeling of deep hostility|Years of enmity ended with a handshake.|hatred|friendship|||b
+ennui||a feeling of boredom and weariness|He stared out in a fit of ennui.|tedium|excitement|||b
+evocative||bringing strong images or memories to mind|The smell of pine is evocative.|suggestive||||g
+extraneous||not needed or not related to the subject|Cut any extraneous detail.|irrelevant|essential|||n
+fetter||to restrain or restrict someone|Do not fetter young minds with rigid rules.|shackle|free|||b
+galvanize||to shock or excite people into action|The speech may galvanize voters.|spur|deter|||g
+germane||closely connected to the matter at hand|Your point is germane to the debate.|relevant|unrelated|||n
+histrionic||overly dramatic and attention-seeking|Spare us the histrionic sighs.|theatrical|restrained|||b
+fallow||left unplanted so the soil can rest|The field lay fallow for a year.|unplanted|cultivated|||n

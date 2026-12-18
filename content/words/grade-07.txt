@@ -70,3 +70,58 @@ retrospect||a looking back on past events|In retrospect, the plan had flaws.|hin
 eradicate||to destroy something completely|Doctors hope to eradicate the disease.|eliminate|establish||radic=root
 proficient||skilled and able to do something well|He is proficient in sign language.|adept|clumsy
 deter||to discourage someone from doing something|A loud alarm may deter thieves.|discourage|encourage
+
+accommodate||to make room or adjust for someone|The hall can accommodate two hundred guests.|house|turn away
+adept||very skilled at something|She is adept at solving riddles.|skillful|inept
+aloof||distant and not friendly|The new boy seemed aloof at first.|standoffish|sociable
+amass||to gather a large amount over time|He hoped to amass a fortune.|accumulate|squander
+anguish||severe mental or physical suffering|She cried out in anguish.|agony|bliss||||n
+apprehend||to catch and arrest someone|Police hope to apprehend the thief.|capture|free
+astute||clever at understanding situations quickly|The astute reader spotted the clue.|shrewd|obtuse
+banish||to send someone away as punishment|The king chose to banish the traitor.|exile|welcome
+bizarre||very strange and unusual|We heard a bizarre noise in the attic.|weird|normal
+boisterous||noisy, lively and rough|The boisterous crowd filled the gym.|rowdy|subdued
+
+brittle||hard but easily broken|Old paper becomes brittle.|fragile|supple
+buoyant||able to float|Cork is very buoyant.|floatable|sunken
+camouflage||to disguise something so it blends in|The lizard can camouflage itself on bark.|disguise|expose
+clamor||a loud and confused noise|A clamor rose from the market.|uproar|silence
+comprehensive||including everything that matters|The book is a comprehensive guide to birds.|thorough|partial
+condemn||to express strong disapproval of something|Leaders condemn the violence.|denounce|endorse
+confiscate||to take something away by authority|Guards may confiscate sharp objects.|seize|return
+culminate||to reach the highest or final point|The festival will culminate in fireworks.|peak|begin
+curtail||to reduce or cut short|Storms may curtail our trip.|shorten|prolong
+dauntless||showing no fear|The dauntless climber kept going.|fearless|cowardly
+
+derelict||abandoned and in poor condition|They explored a derelict factory.|run-down|maintained
+dispatch||to send off quickly for a purpose|The station will dispatch a crew.|send|
+eccentric||unusual in a harmless or amusing way|My eccentric uncle wears two hats.|quirky|conventional||centr=center
+elude||to escape from or avoid cleverly|The fox managed to elude the hounds.|evade|
+emigrate||to leave your country to live in another|Many families chose to emigrate.||||migr=move
+endeavor||an earnest attempt to do something|Writing a novel is a huge endeavor.|undertaking|
+enthrall||to hold someone's attention completely|The storyteller can enthrall any crowd.|captivate|bore
+exasperate||to irritate someone greatly|Constant tapping will exasperate her.|annoy|soothe
+exorbitant||far higher than is reasonable|The hotel charged an exorbitant price.|excessive|modest||orbit=track
+falter||to lose strength or hesitate|His voice began to falter.|waver|
+
+ferocious||extremely fierce and violent|A ferocious storm hit the island.|savage|gentle
+forsake||to leave someone who needs you|A true friend will not forsake you.|desert|
+gloat||to take smug pleasure in your success|Do not gloat after you win.|crow|
+heed||to pay close attention to a warning|You should heed the lifeguard.|mind|disregard
+implore||to beg someone earnestly|I implore you to stay.|plead|
+improvise||to make something up on the spot|The band had to improvise a new ending.|ad-lib|rehearse
+indispensable||so important that you cannot do without it|A map is indispensable on this hike.|essential|unnecessary
+infamous||well known for something bad|The infamous pirate terrorized the coast.|disreputable|reputable
+meddle||to interfere in other people's affairs|Please do not meddle in their quarrel.|interfere|
+nimble||quick and light in movement|The nimble goat hopped up the rocks.|agile|clumsy
+
+ordeal||a very difficult and painful experience|The rescue was a long ordeal.|trial|delight
+outlandish||strikingly odd or ridiculous|He wore an outlandish costume.|bizarre|ordinary
+plight||a difficult or dangerous situation|The film shows the plight of sea turtles.|predicament
+relinquish||to give up something you hold|The captain had to relinquish command.|surrender|keep
+sluggish||moving or responding slowly|I feel sluggish after a big meal.|listless|brisk
+thwart||to stop someone from succeeding|The guard managed to thwart the plan.|foil|aid
+vigilant||watching carefully for danger|Stay vigilant near the road.|watchful|careless||vigil=watch
+yearn||to long for something deeply|They yearn for home.|crave
+hearten||to give someone courage or cheer|Good news will hearten the team.|cheer|dishearten
+rummage||to search by moving things around untidily|He had to rummage in the drawer.|ransack

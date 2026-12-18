@@ -70,3 +70,58 @@ predator||an animal that hunts other animals for food|The hawk is a skilled pred
 arid||very dry with little rain|Cacti grow well in arid land.|parched|humid
 survive||to stay alive through danger or hardship|Camels can survive for days without water.|live|perish
 immigrant||a person who moves to a new country to live|My grandmother was an immigrant from Peru.|newcomer|native
+
+achieve||to succeed in reaching a goal through work|You can achieve a lot with practice.|accomplish|fail
+advantage||something that puts you in a better position|Being tall is an advantage in basketball.|edge|disadvantage||||n
+assemble||to put the parts of something together|We will assemble the bookshelf tonight.|build|dismantle
+atmosphere||the layer of gases around a planet|The atmosphere protects us from the sun.|air|
+attract||to pull something or someone closer|Bright flowers attract bees.|draw|repel
+cease||to come to an end|The noise will cease at nine.|stop|continue
+climate||the usual weather of a place over many years|The island has a warm climate.||
+colony||a group of animals or people living together in one place|The ant colony moved after the flood.|settlement|
+consume||to eat or use up|Big engines consume a lot of fuel.|devour|
+convince||to make someone believe something is true|I tried to convince Dad to get a puppy.|persuade|
+
+decade||a period of ten years|The tree grew tall in a decade.||
+declare||to say something firmly and officially|The judge will declare a winner.|proclaim|
+delicate||easily broken and needing gentle care|The vase is delicate.||sturdy
+detect||to discover that something is present|Dogs can detect faint smells.|sense|miss
+disaster||a sudden event that causes great harm|The flood was a disaster for the town.|catastrophe|
+endanger||to put someone or something at risk|Litter can endanger wildlife.|imperil|protect
+extinct||no longer existing anywhere|The dodo is an extinct bird.|vanished|living
+familiar||well known to you|That song sounds familiar.|known|strange
+fertile||able to grow many healthy plants|The fertile soil gave a big harvest.|fruitful|barren
+gradual||happening slowly, a little at a time|We saw a gradual change in the sky.|steady|sudden
+
+ignite||to set something on fire|A spark can ignite dry grass.|kindle|extinguish
+impact||the force of one thing hitting another|The impact left a dent.|blow|
+injure||to cause physical harm|A fall could injure your wrist.|hurt|heal
+intense||very strong or extreme|The heat was intense at noon.|fierce|mild
+miniature||much smaller than the usual size|She built a miniature house.|tiny|gigantic
+monitor||to watch and check something over time|Nurses monitor each patient.|track|ignore
+nutrient||a substance that living things need to grow|Iron is an important nutrient.||
+opponent||a person who is against you in a contest|My opponent shook my hand.|rival|teammate
+orbit||the curved path of one object around another in space|The moon stays in orbit around Earth.||
+permanent||lasting forever or for a very long time|That marker leaves a permanent stain.|lasting|temporary
+
+pollute||to make air, water or land dirty and unsafe|Factories can pollute the river.|contaminate|cleanse
+precious||of great value and dearly loved|The ring is precious to her.|treasured|worthless
+purchase||to get something by paying for it|We will purchase tickets online.|buy|sell
+recommend||to say that something is good or worth doing|I recommend the mystery section.|suggest|
+region||a large area of land|This region grows many apples.|area|
+remedy||something that cures or fixes a problem|Honey is an old remedy for coughs.|cure|||||n
+remote||far away from towns and people|They live on a remote farm.|isolated|nearby
+resource||something useful that people can draw on|Fresh water is a precious resource.|supply|||||n
+retreat||to move back from danger or a fight|The army had to retreat at dusk.|withdraw|advance
+species||a group of living things that are of one kind|This species of frog is rare.|kind|
+
+temporary||lasting only for a short while|The tent is a temporary shelter.|passing|permanent
+thrive||to grow strong and do very well|Tomatoes thrive in full sun.|flourish|wither
+unique||being the only one of its kind|Each snowflake is unique.|singular|common
+urban||having to do with a city|Urban streets are busy at night.|metropolitan|rural
+visible||able to be seen|Stars are visible on clear nights.|noticeable|hidden
+circulate||to move around in a regular way|Blood must circulate through the body.|flow|stagnate
+fossil||the preserved remains of a plant or animal from long ago|She found a fossil in the rock.|relic
+harsh||unpleasantly rough or severe|The harsh wind chapped my lips.|severe|gentle
+reduce||to make something smaller or less|Recycling helps reduce trash.|lessen|increase
+voyage||a long trip, especially by sea or through space|The voyage lasted a month.|trip

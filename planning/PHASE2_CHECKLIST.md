@@ -48,7 +48,7 @@ Add an item whenever a Phase 1 session creates something legal will need to hand
 - [x] Raccoon art and SAT question seed removed (Phase 1 build). `reference/crimsprint/` is still in the repo: decide.
 - [ ] Teacher accounts let any adult self-declare as a teacher with no verification. Ties into the school-authorization
       question above.
-- [ ] Word lists are AI-drafted (60 per grade) and unreviewed; keep the review record in each file's header.
+- [ ] Word lists are AI-drafted (about 110 per grade) and unreviewed; keep the review record in each file's header.
 
 ## Other
 - [ ] Terms of service. Accessibility statement.

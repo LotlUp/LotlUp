@@ -70,3 +70,58 @@ palpable||so strong that it can almost be felt|The tension in the hall was palpa
 pensive||deeply or seriously thoughtful|He gazed out the window in a pensive mood.|reflective|carefree||pens=weigh|n
 quell||to put an end to something by force or calm|The mayor tried to quell the rumors.|suppress|incite|||n
 wistful||feeling a gentle, sad longing|He gave a wistful smile at the old photo.|yearning|content|||n
+
+affinity||a natural liking for someone or something|She has an affinity for animals.|fondness|aversion|||g
+aggrandize||to make yourself seem more powerful or important|He used the title to aggrandize himself.|exalt|diminish|||b
+altercation||a noisy argument or quarrel|The altercation drew a crowd.|quarrel|harmony|||b
+antagonize||to make someone feel hostile toward you|Do not antagonize the referee.|provoke|pacify|||b
+articulate||able to express ideas clearly|The articulate student won the debate.|eloquent|tongue-tied|||g
+complicit||involved with others in doing something wrong|Silence can make you complicit.||blameless|||b
+condone||to accept or overlook behavior that is wrong|We cannot condone bullying.|excuse|denounce|||b
+conjecture||a guess formed without proof|His theory was pure conjecture.|speculation|certainty|||n
+convivial||friendly and lively, especially at a gathering|The dinner had a convivial mood.|jolly|unfriendly|||g
+cryptic||having a hidden or unclear meaning|He left a cryptic note.|mysterious|obvious|||n
+
+debunk||to show that a claim is false|Scientists debunk the myth with tests.|disprove|confirm|||n
+defame||to damage someone's good name with false claims|It is illegal to defame a person.|slander|praise|||b
+delineate||to describe or outline something precisely|The map will delineate the borders.|outline|blur|||n
+demure||modest, quiet and reserved|She gave a demure smile.|reserved|brash|||n
+deprecate||to express strong disapproval of something|Critics deprecate the trend.|disparage|commend|||b
+despot||a ruler who uses power cruelly|The despot silenced every critic.|tyrant||||b
+dexterous||skillful with the hands|The dexterous weaver worked quickly.|deft|clumsy|||g
+dichotomy||a division into two opposite parts|The film explores the dichotomy of city and farm.|split|unity|||n
+disillusion||to destroy someone's hopeful but false belief|The truth may disillusion young fans.|disenchant||||b
+dispel||to make a doubt or fear go away|The facts will dispel the rumor.|banish|foster|||g
+
+divisive||causing people to disagree sharply|The plan proved divisive.|polarizing|unifying|||b
+dubious||open to doubt or not to be trusted|He made a dubious claim.|questionable|trustworthy|||b
+embellish||to add details that make a story more exciting|Fishermen often embellish their tales.|exaggerate|simplify|||n
+enigmatic||difficult to understand and mysterious|Her enigmatic smile puzzled us.|inscrutable|transparent|||n
+equivocal||open to more than one meaning|The witness gave an equivocal answer.|ambiguous|definite|||n
+facetious||joking at the wrong moment|His facetious comment annoyed the panel.|flippant|earnest|||b
+forthright||direct and honest in speech|I value your forthright opinion.|candid|evasive|||g
+garner||to gather or earn something|The play may garner several awards.|collect|forfeit|||g
+guile||clever and deceitful behavior|She won by guile, not strength.|cunning|honesty|||b|n
+idyllic||extremely peaceful and pleasant|They spent an idyllic week by the lake.|blissful|hellish|||g
+
+illustrious||famous and admired for great achievements|The school has an illustrious history.|renowned|obscure|||g
+implacable||impossible to calm or satisfy|He was an implacable enemy.|relentless|forgiving|||b
+impromptu||done without any planning|She gave an impromptu speech.|unrehearsed|planned|||n
+incisive||showing sharp and clear thinking|Her incisive questions cut to the point.|keen|dull|||g
+incorrigible||impossible to correct or reform|He is an incorrigible prankster.|hopeless|reformable|||b
+inept||lacking skill or ability|The inept burglar tripped the alarm.|bungling|competent|||b
+insidious||causing harm slowly and without being noticed|Rust is an insidious problem.|stealthy|harmless|||b
+insinuate||to suggest something unpleasant indirectly|Are you trying to insinuate that I cheated?|imply|declare|||b
+jovial||cheerful and good-humored|Our jovial neighbor waved.|merry|gloomy|||g
+judicious||showing good judgment|She made judicious use of her money.|sensible|reckless|||g
+
+languid||slow and relaxed, without energy|We took a languid stroll.|leisurely|brisk|||n
+maverick||a person who thinks and acts independently|The maverick ignored party lines.|nonconformist|conformist|||n
+morose||gloomy and in a bad temper|He sat morose after the loss.|sullen|cheerful|||b
+nuance||a very slight difference in meaning or tone|A good actor catches every nuance.|subtlety||||n
+onerous||difficult, tiring and unwelcome|Filing the forms was an onerous task.|burdensome|easy|||b
+paramount||more important than anything else|Safety is paramount here.|supreme|minor|||g
+partisan||strongly favoring one side|The debate turned partisan.|biased|neutral|||b
+pervasive||spreading through every part of something|The pervasive smell of paint filled the house.|widespread|limited|||n
+petulant||childishly bad-tempered|The petulant player threw his racket.|sulky|good-natured|||b
+poignant||causing a deep feeling of sadness or regret|The letter was a poignant reminder.|touching|comic|||n

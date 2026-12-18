@@ -70,3 +70,58 @@ spurious||false and not what it claims to be|The letter proved to be spurious.|b
 tenuous||very weak or slight|The link between the events is tenuous.|flimsy|solid||tenu=thin|n
 torpor||a state of being inactive and sluggish|The summer heat left us in a torpor.|lethargy|vigor|||b
 venal||willing to act dishonestly in return for money|The venal official accepted bribes.|corrupt|honest|||b
+
+abstruse||difficult to understand|The lecture covered abstruse theory.|obscure|plain|||n
+accost||to approach and speak to someone boldly|Vendors accost tourists at the gate.|confront|avoid|||b
+archetype||a perfect or typical example that others copy|The wise mentor is an archetype in stories.|prototype||||n
+atrophy||to waste away from lack of use|Muscles atrophy in a cast.|wither|strengthen|||b
+bucolic||relating to pleasant country life|The painting shows a bucolic scene.|pastoral|urban|||g
+confluence||a place or point where things flow together|The town sits at the confluence of two rivers.|junction|parting|||n
+conflagration||a very large and destructive fire|The conflagration consumed the block.|inferno||||b
+connoisseur||an expert judge of art, food or taste|A connoisseur can name the vintage.|aficionado|novice|||g
+debase||to lower the quality or value of something|Cheap copies debase the craft.|degrade|elevate|||b
+denouement||the final part of a story where matters are settled|The denouement tied up every thread.|resolution|opening|||n
+
+derivative||copied from others and not original|The sequel felt derivative.|imitative|original|||b
+dissemble||to hide your true feelings or motives|He tried to dissemble his envy.|pretend|reveal|||b
+dissident||a person who openly opposes official policy|The dissident was watched closely.|protester|loyalist|||n
+emaciated||extremely thin from hunger or illness|The rescuers fed the emaciated dog.|gaunt|plump|||b
+execrable||extremely bad or unpleasant|The hotel served execrable coffee.|atrocious|excellent|||b
+expunge||to remove or erase completely|The court may expunge the record.|delete|preserve|||n
+fawn||to flatter someone in order to win favor|Courtiers fawn over the king.|grovel|scorn|||b
+fractious||irritable and hard to control|The fractious meeting ran late.|unruly|docile|||b
+gaffe||an embarrassing social mistake|Calling her by the wrong name was a gaffe.|blunder||||b
+hapless||unlucky and deserving pity|The hapless traveler lost his shoes.|unfortunate|lucky|||b
+
+ignominy||public shame and disgrace|He resigned in ignominy.|dishonor|glory|||b|n
+imbue||to fill someone or something with a quality|Great coaches imbue players with confidence.|infuse|drain|||n
+impasse||a situation in which no progress is possible|Talks reached an impasse.|deadlock|breakthrough|||b
+impervious||not able to be affected or penetrated|The coat is impervious to rain.|impenetrable|vulnerable|||n
+impudent||boldly disrespectful|The impudent child mimicked the judge.|cheeky|deferential|||b
+inane||silly and lacking meaning|The show was full of inane chatter.|senseless|meaningful|||b
+incongruous||out of place or not fitting|A piano in the barn looked incongruous.|mismatched|fitting|||n
+inculcate||to teach an idea by repeating it firmly|Parents inculcate good habits.|instill||||n
+indigenous||originating naturally in a particular place|The plant is indigenous to the island.|native|foreign|||n
+inexorable||impossible to stop or persuade|We watched the inexorable rise of the tide.|unstoppable|avertible|||n
+
+ingenuous||innocent, honest and trusting|Her ingenuous question charmed us.|naive|sly|||g
+insolent||rude and disrespectful toward authority|The insolent reply earned a warning.|impertinent|courteous|||b
+invective||harsh and abusive language|The letter was full of invective.|abuse|praise|||b|n
+irreverent||showing a lack of respect for serious things|The comic has an irreverent style.|flippant|pious|||n
+itinerant||traveling from place to place|The itinerant musician had no home.|roving|settled|||n
+jocular||fond of joking|His jocular tone eased the tension.|playful|solemn|||g
+lampoon||to mock publicly with exaggerated humor|Cartoonists lampoon the mayor.|satirize|honor|||n
+largesse||generous giving of money or gifts|The library survived on her largesse.|generosity|stinginess|||g|n
+liaison||a person who links two groups so they communicate|She acts as liaison between staff and parents.|intermediary||||n
+litigious||too ready to take disputes to court|The litigious neighbor sued again.||conciliatory|||b
+
+macabre||disturbing because it deals with death|The tale took a macabre turn.|gruesome|cheerful|||b
+malaise||a general feeling of unease or poor health|A sense of malaise hung over the office.|discomfort|vigor|||b
+malleable||easily shaped or influenced|Gold is very malleable.|pliable|rigid|||n
+modicum||a small amount of something|Show a modicum of courtesy.|shred|abundance|||n
+morass||a complicated situation that is hard to escape|The firm sank into a legal morass.|quagmire||||b
+moribund||close to death or coming to an end|The moribund mill finally closed.|declining|thriving|||b
+nascent||just beginning to exist and grow|The nascent industry needs support.|budding|mature|||n
+neophyte||a person who is new to a skill or activity|The neophyte asked for guidance.|beginner|veteran|||n
+odious||extremely unpleasant and deserving hatred|The odious policy was repealed.|detestable|delightful|||b
+hegemonic||dominating others, especially a state with power over others|The hegemonic power set the terms.|dominant|subordinate|||n

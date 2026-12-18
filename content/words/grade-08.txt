@@ -70,3 +70,58 @@ succinct||clearly expressed in few words|Give a succinct summary of the chapter.
 tranquil||peaceful and quiet|The lake was tranquil at dawn.|serene|chaotic
 wane||to grow smaller or weaker|Interest in the game began to wane.|dwindle|grow
 zenith||the highest point or greatest moment|The empire reached its zenith that century.|peak|nadir
+
+abdicate||to give up a throne or high office|The queen decided to abdicate.|resign|
+abridge||to shorten a book or speech|The editor will abridge the long novel.|condense|expand
+accolade||an award or expression of praise|The film won every accolade.|honor|criticism
+affable||friendly and easy to talk to|Our affable guide answered everything.|genial|surly||fa=speak
+affluent||having plenty of money|They moved to an affluent suburb.|prosperous|destitute||flu=flow
+alias||a false or assumed name|The spy traveled under an alias.|pseudonym|||ali=other
+amend||to change something in order to improve it|Voters may amend the charter.|revise|
+antiquated||old-fashioned and no longer useful|The office still uses antiquated machines.|outdated|modern||antiqu=old
+appease||to calm someone by giving what they want|A snack may appease the toddler.|placate|provoke
+ascertain||to find out something for certain|Doctors ran tests to ascertain the cause.|determine|||cert=sure
+
+assimilate||to take in and understand information fully|It takes time to assimilate new ideas.|absorb|
+augment||to make something larger by adding to it|He took a job to augment his income.|supplement|reduce||aug=increase
+averse||strongly disliking or opposed to|She is not averse to hard work.|reluctant|eager||vers=turn
+chasm||a deep opening in the ground|A rope bridge spanned the chasm.|gorge|
+clemency||mercy shown to someone who has done wrong|The prisoner asked for clemency.|leniency|severity||||n
+collude||to cooperate secretly to cheat others|The two firms may collude on prices.|conspire|||lud=play
+commence||to start or begin|The ceremony will commence at noon.|initiate|conclude
+concoct||to invent a story or mix a recipe|He tried to concoct an excuse.|devise|
+confound||to surprise and confuse someone|The riddle will confound even adults.|baffle|
+converge||to come together at one point|The two highways converge near town.|meet|diverge||verg=bend
+
+covert||secret and hidden|The team ran a covert mission.|clandestine|overt
+cursory||quick and not thorough|He gave the page a cursory glance.|hasty|careful||curs=run
+deprive||to keep someone from having something needed|Noise can deprive you of sleep.|rob|provide
+depict||to show something in a picture or words|The mural will depict our town.|portray|||pict=paint
+dissuade||to persuade someone not to do something|I tried to dissuade him from quitting.|discourage|persuade||suad=urge
+duress||threats or force used to make someone act|He signed the paper under duress.|coercion|||dur=hard||n
+encroach||to move gradually into another's space|Weeds encroach on the garden.|intrude|
+exempt||free from a rule that others must follow|Charities are exempt from the tax.|excused|liable
+formidable||inspiring fear or respect through great size or skill|We faced a formidable team.|daunting|feeble
+fortitude||courage in facing pain or difficulty|She bore the illness with fortitude.|grit|cowardice||fort=strong||n
+
+genial||warm and cheerful|Our genial host poured the tea.|amiable|hostile
+glib||speaking smoothly but without sincerity|His glib answer fooled no one.|slick|thoughtful
+harbinger||a sign that something is coming|The first robin is a harbinger of spring.|omen|
+immaculate||perfectly clean and tidy|He kept an immaculate workshop.|spotless|filthy||macul=spot
+inadvertent||not done on purpose|The deletion was an inadvertent error.|accidental|intentional||vert=turn
+infallible||never wrong or never failing|No method is infallible.|unerring|faulty||fall=deceive
+languish||to grow weak from neglect or confinement|Plants languish without light.|wither|flourish
+mundane||ordinary and not interesting|She finds mundane chores relaxing.|humdrum|exciting||mund=world
+oblivious||not aware of what is happening around you|He was oblivious to the ringing phone.|unaware|attentive
+pristine||in perfect, original condition|The beach was pristine and empty.|unspoiled|polluted
+
+rescind||to officially take back or cancel|The school may rescind the ban.|revoke|enact
+serene||calm and peaceful|The monk had a serene expression.|placid|agitated
+adorn||to decorate something to make it more beautiful|Flowers adorn the hall.|decorate|disfigure
+ample||more than enough|We had ample time to finish.|plentiful|scant
+bleak||without hope or cheer|The future looked bleak.|dismal|bright
+contempt||a feeling that someone is beneath respect|He looked at the cheater with contempt.|scorn|admiration
+diligence||steady and careful effort|Her diligence earned a scholarship.|industry|laziness||||n
+euphoric||filled with intense happiness|The fans were euphoric after the win.|ecstatic|miserable
+fickle||changing often in loyalty or mood|The fickle breeze shifted again.|unsteady|constant
+morale||the confidence and spirit of a group|A pep talk lifted morale.|spirit|despair

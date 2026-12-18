@@ -70,3 +70,58 @@ verify||to check that something is true|Please verify the date before you print.
 wary||careful because something might be dangerous|The deer was wary of the hikers.|cautious|trusting
 expedition||a journey made for a special purpose|The team planned an expedition to the pole.|voyage|
 consistent||acting or happening the same way every time|Her consistent practice paid off.|steady|erratic
+
+abolish||to officially end a law or practice|The town voted to abolish the old fee.|cancel|establish
+absurd||completely unreasonable or silly|It is absurd to wear boots in the bath.|ridiculous|sensible
+acknowledge||to admit or show that something is true|You should acknowledge your mistake.|admit|deny
+apparent||easy to see or understand|The cause of the leak was apparent.|obvious|unclear
+authentic||real and not a copy|This is an authentic old coin.|genuine|fake
+beneficial||having a good effect|Exercise is beneficial to health.|helpful|harmful
+bewilder||to confuse someone completely|The maze may bewilder visitors.|puzzle|
+burden||a heavy load or a difficult duty|Carrying water was a daily burden.|weight|
+cherish||to hold something dear and care for it|I cherish the letters from my aunt.|treasure|neglect
+comply||to do what you are asked or ordered to do|Drivers must comply with the signs.|obey|defy
+
+conceal||to hide something from sight|The fox used leaves to conceal its den.|hide|reveal
+confine||to keep someone or something within limits|A fence will confine the goats.|enclose|release
+contaminate||to make something impure or unsafe|Oil can contaminate drinking water.|taint|purify
+deliberate||done on purpose|The trip was no accident; it was deliberate.|intentional|accidental
+dense||packed closely together|We walked through dense fog.|thick|thin
+deplete||to use up most of a supply|Long droughts deplete the wells.|drain|replenish
+devastate||to destroy or badly damage|The storm could devastate the coast.|ruin|
+dispute||a disagreement or argument|The neighbors had a dispute over a fence.|quarrel|accord
+elevate||to lift something to a higher place|A jack will elevate the car.|raise|lower
+encounter||to meet or come upon by chance|Hikers may encounter a bear.|meet|avoid
+
+enhance||to make something better|Herbs enhance the flavor of soup.|improve|worsen
+exceed||to go beyond a limit|Do not exceed the speed limit.|surpass|
+frantic||wild with worry or hurry|He made a frantic search for his keys.|desperate|calm
+futile||having no chance of success|Pushing the locked door was futile.|useless|fruitful
+hardship||something that causes suffering or difficulty|The settlers faced great hardship.|adversity|comfort||||n
+inferior||lower in quality than something else|The copy was inferior to the original.|worse|superior
+initial||happening at the beginning|My initial guess was wrong.|first|final
+intricate||having many small, detailed parts|The watch has an intricate design.|complex|simple
+liberate||to set someone free|Troops came to liberate the city.|free|imprison
+linger||to stay longer than expected|The smell of bread may linger all morning.|remain|depart
+
+majestic||grand and beautiful in a way that inspires awe|A majestic eagle soared overhead.|stately|
+nurture||to care for and help something grow|Good teachers nurture talent.|foster|neglect
+peril||serious and immediate danger|The sailors were in great peril.|jeopardy|safety||||n
+persist||to keep going or keep happening|The rain may persist all week.|continue|stop
+ponder||to think carefully about something|I need time to ponder the question.|consider|
+precise||exact and accurate in every detail|We need a precise measurement.|accurate|vague
+profound||very deep or strongly felt|The book had a profound effect on me.|deep|slight
+pursue||to follow in order to catch or achieve|She plans to pursue a career in art.|chase|abandon
+remarkable||worthy of notice because it is unusual or great|He made a remarkable recovery.|extraordinary|ordinary
+retain||to keep or continue to have|Wool can retain heat.|keep|lose
+
+ruthless||showing no pity|The ruthless pirate spared no one.|merciless|compassionate
+salvage||to save something from being lost or destroyed|Divers tried to salvage the cargo.|recover|
+seldom||not often|We seldom see snow here.|rarely|often
+severe||very bad or serious|A severe storm closed the roads.|harsh|mild
+solemn||very serious and formal|The crowd fell into a solemn silence.|grave|cheerful
+strive||to try very hard|We strive to do our best.|struggle|
+subside||to become less strong or violent|The winds will subside by evening.|abate|intensify
+tolerate||to put up with something you do not like|I cannot tolerate that loud buzzing.|endure|
+urge||to strongly encourage someone to do something|I urge you to see a doctor.|press|discourage
+valid||based on good reasons or legally acceptable|You need a valid ticket to board.|sound|invalid
