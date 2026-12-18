@@ -41,6 +41,25 @@ function Play() {
     if (q && !reply) heading.current?.focus()
   }, [q, reply])
 
+  // Young learners hear how they did, and what the word means, without having to read it.
+  const feedback = reply && `${reply.correct ? 'Yes!' : 'Not quite. You’ll see it again.'}${reply.word ? ` ${reply.word.word}: ${reply.word.definition}. ${reply.word.sentence}` : ''}`
+  useEffect(() => {
+    if (young && feedback && soundOn()) speak(feedback)
+  }, [young, feedback])
+
+  // Laptop keyboards: 1 to 4 pick an answer. (Enter continues, because that button takes focus.)
+  useEffect(() => {
+    if (!q || reply) return
+    const press = (e: KeyboardEvent) => {
+      const i = Number(e.key) - 1
+      // Pages stay alive when hidden, so only listen while this lesson is the one on screen.
+      if (e.repeat || e.metaKey || e.ctrlKey || e.altKey || !heading.current?.checkVisibility()) return
+      if (Number.isInteger(i) && i >= 0 && i < q.choices.length) void answer(i)
+    }
+    window.addEventListener('keydown', press)
+    return () => window.removeEventListener('keydown', press)
+  })
+
   async function answer(choice: number) {
     if (!lesson || picked !== undefined) return
     setPicked(choice)
@@ -95,7 +114,7 @@ function Play() {
         <ProgressBar value={lesson.pos + (reply ? 1 : 0)} max={lesson.kind === 'placement' ? lesson.total : lesson.length} label="Lesson progress" />
       </div>
       <div className="flex items-start gap-3">
-        <h1 ref={heading} tabIndex={-1} className={`flex-1 whitespace-pre-line font-word font-bold ${big ? 'text-center text-8xl' : 'text-2xl'}`}>{q.prompt}</h1>
+        <h1 ref={heading} tabIndex={-1} className={`flex-1 whitespace-pre-line font-word font-bold focus-visible:outline-none ${big ? 'text-center text-8xl' : 'text-2xl'}`}>{q.prompt}</h1>
         {q.say && <button onClick={() => speak(q.say)} aria-label="Hear the question" className="grid size-12 shrink-0 place-items-center rounded-full border-2 border-border bg-surface text-2xl">🔊</button>}
       </div>
       <ul className={`grid gap-3 ${long ? 'grid-cols-1' : 'grid-cols-2'}`}>
@@ -108,6 +127,7 @@ function Play() {
                 className={`flex w-full items-center justify-center gap-2 rounded-2xl border-4 bg-surface p-4 font-word font-bold ${pictures ? 'min-h-32 text-6xl' : 'min-h-20 text-xl'} ${
                   right ? 'border-success' : wrong ? 'border-danger' : 'border-border'}`}>
                 {right && <span className="grid size-7 shrink-0 place-items-center rounded-full bg-success text-on-success"><Check className="size-4" /><span className="sr-only">Correct answer:</span></span>}
+                {!reply && <kbd aria-hidden className="absolute left-2 top-2 hidden rounded border-2 border-border px-1.5 text-xs font-bold text-text-muted [@media(hover:hover)]:block">{i + 1}</kbd>}
                 {wrong && <span className="grid size-7 shrink-0 place-items-center rounded-full bg-danger text-on-danger"><XIcon className="size-4" /><span className="sr-only">Your answer, not right:</span></span>}
                 <span>{c}</span>
               </button>
@@ -119,7 +139,10 @@ function Play() {
       <div aria-live="polite" className="mt-auto">
         {reply && (
           <div className="space-y-3 rounded-2xl border-2 border-border bg-surface p-4">
-            <p className="text-xl font-bold">{reply.correct ? 'Yes! 🎉' : 'Not quite. You’ll see it again.'}</p>
+            <div className="flex items-start justify-between gap-3">
+              <p className="text-xl font-bold">{reply.correct ? 'Yes! 🎉' : 'Not quite. You’ll see it again.'}</p>
+              <button onClick={() => speak(feedback!)} aria-label="Hear the answer" className="grid size-11 shrink-0 place-items-center rounded-full border-2 border-border text-xl">🔊</button>
+            </div>
             {reply.word && (
               <p><b className="font-word text-lg">{reply.word.emoji} {reply.word.word}</b>: {reply.word.definition}<br /><span className="text-text-muted">{reply.word.sentence}</span></p>
             )}
