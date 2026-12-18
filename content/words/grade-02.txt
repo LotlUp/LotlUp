@@ -70,3 +70,47 @@ sticky||covered in something that clings to your fingers|The table is sticky wit
 wobbly||shaking and not steady|The chair has a wobbly leg.|shaky|steady|bubbly,pebbly,wiggly
 ripe||ready to be picked and eaten|The banana is ripe and sweet.|mature|raw|rope,rip,wipe
 damage||to harm something so it no longer works well|Hail can damage a car.|harm|fix|manage,cabbage,damp
+
+bumpy||full of little raised spots, not flat|The road was bumpy.|uneven|smooth|bunny,lumpy,buddy
+shiny||giving off light, like a polished coin|I found a shiny button.|glossy|dull|shine,tiny,spiny
+fancy||decorated and special, not simple|She wore a fancy hat.|elegant|plain|fanny,pansy,nancy
+hollow||having empty space inside|The squirrel hid in a hollow log.||solid|holler,follow,halo
+slippery||so smooth or wet that you may slide|The ice is slippery.|slick||slipper,flippery,sloppy
+heavy||weighing a lot|This box is too heavy for me.|weighty|light|heady,heaven,hefty
+rotten||gone bad and smelly|We threw out the rotten apple.|spoiled|fresh|rotor,cotton,rattle
+cozy||warm and comfortable|The cabin felt cozy.|snug|uncomfortable|cosy,dozy,nosy
+thirsty||needing something to drink|After the game I was thirsty.|parched||thirty,thrifty,Thursday
+grumpy||in a bad mood and easily annoyed|He is grumpy before breakfast.|cranky|pleasant|bumpy,jumpy,dumpy
+
+polite||having good manners|It is polite to say thank you.|courteous|rude|police,pilot,plight
+lazy||not wanting to work or move|The lazy cat slept all day.|idle|hardworking|lady,daisy,hazy
+silly||funny in a foolish way|Dad made a silly face.|goofy|serious|sally,sill,silky
+giggle||to laugh in a light, bubbly way|The girls giggle at the joke.|chuckle||wiggle,jiggle,goggle
+stumble||to trip and almost fall|Do not stumble on the step.|trip||rumble,tumble,stubble
+sprinkle||to scatter small drops or bits over something|I sprinkle seeds on the soil.|scatter||wrinkle,twinkle,sparkle
+peek||to take a quick, secret look|Do not peek at your present.|peep||pick,park,pink
+stretch||to make something longer by pulling|You can stretch the rubber band.|extend|shrink|sketch,scratch,strength
+bounce||to spring back after hitting something|The ball will bounce off the wall.|rebound||pounce,bounds,bonus
+crawl||to move on hands and knees|The baby can crawl now.|creep||crow,scrawl,claw
+
+soak||to make something very wet|Let the pan soak in water.|drench|dry|soap,sock,smoke
+yawn||to open your mouth wide when you are sleepy|I yawn when it is late.|||yarn,lawn,yell
+hurry||to move or act quickly|We must hurry to catch the bus.|rush|dawdle|curry,harry,hungry
+share||to give part of what you have to others|I will share my crayons.|divide|hoard|shape,chair,shark
+whisk||to stir quickly to mix in air|Whisk the eggs in the bowl.|beat||whisper,risk,wisp
+drift||to be carried slowly by water or wind|Leaves drift down the stream.|float||gift,draft,drill
+meadow||a field of grass and wildflowers|The sheep graze in the meadow.|field||metal,medal,shadow
+cabin||a small simple house made of wood|We stayed in a cabin in the woods.|hut||cabbage,cable,robin
+harbor||a safe place where boats tie up|The boats rest in the harbor.|port||barber,arbor,harder
+stream||a small narrow river|Fish swim in the clear stream.|brook||steam,scream,dream
+
+burrow||a hole in the ground where an animal lives|The rabbit ran into its burrow.|den||borrow,barrow,furrow
+pebble||a small smooth stone|I kept a pebble from the beach.|||bubble,paddle,rebel
+blossom||a flower on a tree or bush|A pink blossom fell from the branch.|bloom||bottom,blossoms,possum
+puddle||a small pool of water on the ground|She jumped in the puddle.|||paddle,cuddle,poodle
+lantern||a light you can carry, inside a case|We lit a lantern in the tent.|lamp||pattern,leader,antler
+feast||a very big and special meal|The village held a feast.|banquet||fist,fast,beast
+parade||a line of people marching to celebrate|We waved at the parade.|procession||charade,parrot,paradise
+village||a very small town|Everyone in the village knows her.|hamlet|city|villain,vintage,voyage
+desert||a very dry land with little rain|A cactus grows in the desert.|||dessert,deserve,dentist
+cave||a large hole in the side of a hill or cliff|Bats slept in the cave.|cavern||cape,gave,cake

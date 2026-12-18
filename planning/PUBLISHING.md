@@ -3,7 +3,7 @@
 Status (2026-12-19): live at https://lotlup.vercel.app. The app passes its tests against a local stand-in, and the main
 flows (sign-up, child and teacher accounts, lessons, shop, class join, account deletion) were tried there. Migrations
 0001–0004 are applied to LotlUp's Supabase project; **0005 and 0006 are written but not applied**. The live database holds
-90 draft words (K–2, loaded as a trial); the repo has 780. Sign-up with real emails has not been confirmed end to end.
+90 draft words (K–2, loaded as a trial); the repo has 1,430. Sign-up with real emails has not been confirmed end to end.
 
 ## Only you can do these
 
@@ -15,8 +15,8 @@ Legal and business
 - [ ] Vercel: the current Hobby plan is for non-commercial use only. Move to Pro before charging or running a business on it.
 
 Content
-- [ ] Review the 780 AI-drafted words and mark each grade `approved`. Project rule: only approved words go into the database.
-- [ ] Add more words: 60 per grade (six units of 10) is a start, not yet a full school year.
+- [ ] Review the 1,430 AI-drafted words and mark each grade `approved`. Project rule: only approved words go into the database.
+- [ ] Add more words: about 110 per grade (eleven units of 10) is a start, not yet a full school year.
 - [ ] Decide on recorded audio and pictures. Today the device reads words aloud and pictures are emoji.
 
 Decide

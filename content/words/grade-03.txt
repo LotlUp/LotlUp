@@ -70,3 +70,58 @@ recall||to remember something|Can you recall the name of the song?|remember|forg
 separate||to move things apart|Separate the red beads from the blue.|divide|join|desperate,celebrate,severe
 dwell||to live in a certain place|Bats dwell in the dark cave.|reside|depart|smell,twelve,dwarf
 victory||a win in a game or contest|We cheered after our victory.|triumph|defeat|factory,history,vicinity
+
+ability||the skill or power to do something|She has the ability to sing high notes.|talent||agility,ally,abbey
+appear||to come into sight|A rainbow may appear after rain.|emerge|disappear|appeal,apart,upper
+brief||lasting only a short time|We made a brief stop.|short|lengthy|bright,beef,brave
+calm||peaceful and not upset|Stay calm during the drill.|relaxed|agitated|palm,clam,come
+capture||to catch and hold someone or something|The net can capture a butterfly.|trap|release|captain,caption,rapture
+compete||to try to win against others|Six teams will compete on Friday.|contend||complete,compute,compass
+complain||to say you are unhappy about something|Try not to complain about chores.|grumble||complex,compare,explain
+create||to make something new|Let's create a comic book.|invent|destroy|crate,crease,treat
+custom||a habit that a group of people has followed for years|It is our custom to bow.|tradition||costume,customer,cluster
+deliver||to take something to the person who should get it|The driver will deliver the package.|bring||delicious,delivery,liver
+
+depend||to rely on someone or something|Plants depend on sunlight.|rely||defend,descend,deepen
+design||to plan how something will look or work|We will design a new flag.|plan||resign,desire,dentist
+develop||to grow or change over time|Tadpoles develop into frogs.|mature||envelope,devil,velvet
+distance||the amount of space between two places|The distance to school is short.|||distant,instance,dentist
+exact||completely correct, with nothing left over|Give me the exact amount.|precise|rough|exit,extra,expect
+expert||a person who knows a great deal about something|Ask an expert about bugs.|specialist|beginner|export,expect,except
+fasten||to close or join things firmly|Fasten your seat belt.|secure|loosen|fashion,fast,listen
+glide||to move smoothly and quietly|Swans glide across the pond.|slide||guide,glade,glad
+harmful||able to cause injury or damage|Too much sun can be harmful.|damaging|harmless|helpful,handful,hopeful
+heal||to become healthy again after being hurt|The cut will heal in a week.|recover||hail,hall,heap
+
+huge||extremely big|A huge wave hit the shore.|gigantic|tiny|hug,hedge,hinge
+ignore||to pay no attention to something|Try to ignore the noise.|disregard|heed|explore,iguana,igloo
+imagine||to form a picture in your mind|Imagine you can fly.|picture||image,engine,margin
+increase||to become more in number or size|The price may increase.|grow|decrease|crease,increment,incline
+inspect||to look at something very carefully|The chef will inspect the fruit.|examine||insect,expect,inspire
+invent||to think up something nobody made before|She hopes to invent a robot.|devise||invest,invite,event
+liquid||something that flows and can be poured|Water is a liquid.|fluid||lizard,liquor,quit|||n
+locate||to find where something is|Can you locate Brazil on the map?|find||locket,local,rotate
+mighty||very strong and powerful|A mighty river cut the canyon.|powerful|weak|might,misty,nightly
+nervous||worried and a little afraid|I felt nervous before the play.|anxious|confident|nerves,service,nickel
+
+pattern||a design that repeats|The quilt has a star pattern.|||patter,lantern,patron
+permit||to allow something|Our school will not permit gum.|allow|forbid|pyramid,perfect,hermit
+prefer||to like one thing better than another|I prefer pears to plums.|favor||proper,prepare,pretend
+prevent||to stop something from happening|Washing helps prevent colds.|avert|cause|present,pretend,invent
+purpose||the reason something is done or made|The purpose of a fence is safety.|aim||porpoise,propose,purple
+refuse||to say you will not do something|The mule may refuse to move.|decline|accept|refuge,reuse,rescue
+reply||to answer someone|Please reply to my letter.|respond|ask|rely,supply,repay
+request||to ask for something politely|You may request a song.|ask||quest,require,bequest
+require||to need something|Plants require water.|need||inquire,retire,acquire
+reward||something given for good work or behavior|She got a reward for helping.|prize|penalty|award,regard,record|||n
+
+rotate||to turn around a center point|The wheels rotate as we roll.|spin||rotten,donate,notate
+signal||a sign that sends a message|A whistle is the signal to start.|sign||single,signature,cymbal
+source||the place something comes from|The sun is our source of light.|origin||sauce,force,sorts
+supply||to give what is needed|Cows supply us with milk.|provide|withhold|supple,apply,supper
+surface||the outside or top part of something|The surface of the lake was still.||depths|service,surfer,circus
+tradition||a way of doing things passed down over years|Making dumplings is a family tradition.|||transition,addition,condition
+unusual||not normal or common|We saw an unusual bird.|strange|typical|usual,annual,casual
+wealthy||having a lot of money or property|The wealthy man owned a castle.|rich|poor|healthy,weather,weary
+wisdom||good sense that comes from learning and living|Grandma shares her wisdom.|insight|folly|window,wizard,system|||n
+flee||to run away from danger|The mice flee when the cat comes.|escape|stay|free,fleet,fly

@@ -70,3 +70,69 @@ persevere||to keep trying despite difficulty|If you persevere, you will learn th
 sustain||to keep something going over time|The soil can no longer sustain crops.|support|abandon
 pioneer||one of the first people to do something|She was a pioneer of space travel.|trailblazer|follower||||n
 inherit||to receive something from someone who has died|He will inherit his aunt's watch.|receive|bequeath
+
+abbreviate||to make a word or phrase shorter|We abbreviate "Doctor" as "Dr."|shorten|lengthen||brevi=short
+accelerate||to move or happen faster|The bike will accelerate downhill.|hasten|slow||celer=swift
+altitude||height above sea level|The plane flew at a high altitude.|elevation|||alt=high||n
+annual||happening once every year|The town holds an annual fair.|yearly|||ann=year
+aspire||to hope to achieve something great|I aspire to be a surgeon.|aim|||spir=breathe
+automatic||working by itself without a person|The store has automatic doors.|self-operating|manual||auto=self
+biology||the study of living things|We grew beans for biology class.||||bio=life
+bisect||to cut something into two equal parts|Draw a line to bisect the angle.|halve|||bi=two
+commemorate||to honor the memory of a person or event|A statue was built to commemorate the hero.|memorialize|forget||memor=memory
+compassion||deep care for someone who is suffering|The nurse showed great compassion.|sympathy|cruelty||||n
+
+dehydrate||to lose or remove water|Heat can dehydrate you quickly.|parch|||hydr=water
+dilemma||a hard choice between two options|She faced a dilemma about which team to join.|quandary|
+diverse||showing a great deal of variety|Our city has a diverse population.|varied|uniform||vers=turn
+erupt||to burst out suddenly|The volcano may erupt again.|explode|||rupt=break
+exhale||to breathe out|Inhale slowly, then exhale.|breathe out|inhale||ex=out
+export||to send goods to another country to sell|Brazil can export a lot of coffee.|ship|import||port=carry
+extract||to pull or take something out|The dentist had to extract a tooth.|remove|insert||tract=pull
+foreshadow||to hint at what will happen later in a story|Dark clouds foreshadow trouble in the tale.|presage|||fore=before
+fortify||to make something stronger against attack|They built walls to fortify the town.|strengthen|weaken||fort=strong
+gratitude||a feeling of being thankful|He wrote a note to show his gratitude.|thankfulness|ingratitude||grat=pleasing
+
+gravity||the force that pulls objects toward one another|Gravity keeps our feet on the ground.||||grav=heavy
+illegible||impossible to read because of poor writing|The faded sign was illegible.|unreadable|legible||leg=read
+immerse||to put something completely under liquid|Immerse the eggs in cold water.|submerse|||mers=dip
+incredible||hard to believe|The acrobat did an incredible flip.|unbelievable|ordinary||cred=believe
+inscribe||to write or carve words on a surface|They will inscribe her name on the cup.|engrave|erase||scrib=write
+intercept||to stop or catch something on its way|A defender leapt to intercept the pass.|block|||inter=between
+lethal||able to cause death|Some mushrooms are lethal.|deadly|harmless
+loathe||to dislike intensely|I loathe the smell of burnt rubber.|detest|adore
+mandatory||required by a rule or law|Helmets are mandatory on this trail.|compulsory|optional||mand=order
+maritime||having to do with the sea or ships|The museum tells our maritime history.|nautical|||mari=sea
+
+misfortune||bad luck or an unlucky event|It was his misfortune to lose the map.|mishap|luck||mis=bad||n
+mobile||able to move or be moved easily|A mobile clinic visits each village.|portable|fixed||mob=move
+monarch||a king, queen or other royal ruler|The monarch opened the new bridge.|sovereign|subject||mon=one
+nominate||to suggest someone for a job or prize|We will nominate Ana for class captain.|propose|||nom=name
+omnivore||an animal that eats both plants and meat|A raccoon is an omnivore.||||omni=all
+pedestrian||a person who is walking rather than driving|Drivers must stop for a pedestrian.|walker|motorist||ped=foot
+perimeter||the distance around the outside of a shape|Find the perimeter of the garden.|border|||meter=measure
+postpone||to move an event to a later time|Rain forced us to postpone the game.|delay|||post=after
+precaution||something done ahead of time to avoid harm|Wearing sunscreen is a wise precaution.|safeguard|||pre=before||n
+proclaim||to announce something publicly|The mayor will proclaim a holiday.|declare|||claim=shout
+
+recline||to lean or lie back|This chair can recline.|lean|||clin=lean
+renovate||to repair and make something like new|They plan to renovate the old theater.|restore|||nov=new
+repel||to push or drive something away|This spray will repel insects.|deter|attract||pel=drive
+retract||to draw something back in|A cat can retract its claws.|withdraw|extend||tract=pull
+semicircle||half of a round shape|The chairs were set in a semicircle.||||semi=half||n
+solitude||the state of being alone|He enjoyed the solitude of the cabin.|seclusion|company||sol=alone
+terminate||to bring something to an end|Either side may terminate the deal.|end|begin||termin=end
+terrain||the physical features of an area of land|The rocky terrain slowed our hike.|landscape|||terr=land
+transmit||to send something from one place to another|Radios transmit signals through the air.|send|receive||mit=send
+verdict||the decision of a jury or judge|The jury reached its verdict.|ruling|||ver=true
+
+vivacious||lively and full of energy|Her vivacious laugh filled the room.|spirited|dull||viv=live
+affirm||to state firmly that something is true|The witness will affirm her story.|assert|deny||firm=strong
+amplify||to make a sound or signal louder|The microphone will amplify her voice.|boost|muffle
+conceive||to form an idea or plan in your mind|Who could conceive such a wild plan?|imagine
+corrupt||dishonest and willing to break rules for gain|The corrupt official took bribes.|crooked|honest
+defy||to refuse openly to obey|Do not defy the rules.|resist|obey
+invisible||impossible to see|The wind is invisible.|unseen|visible||vis=see
+perpetual||never ending or changing|The cave stays in perpetual darkness.|eternal|temporary
+sanctuary||a safe and protected place|The bird sanctuary shelters rare species.|refuge|||sanct=holy
+unison||saying or doing something together at the same time|The class answered in unison.|harmony|||son=sound||n

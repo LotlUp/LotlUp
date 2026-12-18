@@ -70,3 +70,58 @@ trophy|🏆|a prize shaped like a cup for winning|Our team won a gold trophy.|||
 dance|💃|to move your body to music|We like to dance in the kitchen.|||dense,chance,glance
 laugh|😂|to make happy sounds when something is funny|The joke made me laugh.|||leaf,half,lamp
 cry|😢|to have tears fall from your eyes|The baby began to cry.|||dry,fry,crow
+
+elephant|🐘|a very large gray animal with a long trunk|The elephant sprayed water.|||element,elegant,elevator
+giraffe|🦒|a tall animal with a very long neck|The giraffe ate leaves from the top.|||carafe,graph,draft
+tiger|🐯|a big orange cat with black stripes|The tiger crept through the grass.|||timer,tighter,diver
+kangaroo|🦘|an animal that hops and carries its baby in a pouch|The kangaroo bounded away.|||canoe,cockatoo,bamboo
+dolphin|🐬|a smart gray sea animal that leaps out of the water|A dolphin swam beside us.|||coffin,muffin,dollar
+octopus|🐙|a sea animal with eight arms|The octopus changed color.|||October,optimist,circus
+parrot|🦜|a bright bird that can copy words|The parrot said hello.|||carrot,pirate,carpet
+squirrel|🐿️|a small animal with a fluffy tail that hides nuts|A squirrel ran up the oak.|||squirm,swirl,squiggle
+turkey|🦃|a large farm bird that gobbles|The turkey strutted in the yard.|||turtle,jerky,monkey
+peacock|🦚|a bird with a huge fan of colorful tail feathers|The peacock opened its tail.|||peanut,pecan,hammock
+
+lizard|🦎|a small animal with scales, four legs and a tail|A lizard warmed itself on the wall.|||wizard,blizzard,leopard
+camel|🐫|a desert animal with humps on its back|We saw a camel at the zoo.|||candle,caramel,cannon
+koala|🐨|a gray furry animal that sleeps in gum trees|The koala hugged the branch.|||gorilla,cola,canola
+crocodile|🐊|a long reptile with sharp teeth that lives by rivers|The crocodile lay still in the mud.|||chameleon,broccoli,chocolate
+ladybug|🐞|a small red beetle with black spots|A ladybug landed on my finger.|||lazybones,ladle,litterbug
+hedgehog|🦔|a little animal covered in sharp spines|The hedgehog curled into a ball.|||hedge,groundhog,bulldog
+tomato|🍅|a round red fruit used in salads and sauce|I sliced a ripe tomato.|||tornado,potato,tuxedo
+potato|🥔|a brown vegetable that can be mashed or fried|We baked a potato for dinner.|||tomato,tornado,pistachio
+onion|🧅|a round vegetable with layers that can make you cry|Dad chopped an onion.|||union,ocean,oven
+cherry|🍒|a small round red fruit with a pit|She put a cherry on top.|||ferry,chili,cheery
+
+orange|🍊|a round juicy fruit with thick skin|I peeled an orange.|||range,organ,arrange
+sandwich|🥪|food tucked between two slices of bread|I made a cheese sandwich.|||sandbox,sandal,salad|||n
+waffle|🧇|a crisp flat cake with little squares|I poured syrup on my waffle.|||raffle,wafer,wobble
+noodle|🍜|a long thin strip of cooked dough|One noodle hung from the spoon.|||needle,poodle,nozzle
+popcorn|🍿|puffy white snacks made from heated kernels|We shared popcorn at the movie.|||acorn,popsicle,unicorn|||n
+pretzel|🥨|a salty baked snack twisted into a knot|He bit into a soft pretzel.|||petal,pencil,present
+honey|🍯|a sweet golden syrup that bees make|I spread honey on toast.|||money,bunny,sunny
+pizza|🍕|a flat round food with sauce and cheese|We ordered a pizza.|||pita,puzzle,peanut
+helmet|⛑️|a hard hat that keeps your head safe|Wear a helmet when you ride.|||hermit,hamlet,velvet
+glasses|👓|two lenses you wear to see better|Grandpa lost his glasses.|||classes,grasses,gases|||n
+
+scissors|✂️|a tool with two blades for cutting paper|Carry the scissors with care.|||sisters,seasons,slippers
+crayon|🖍️|a colored wax stick for drawing|My blue crayon broke.|||canyon,crown,raven
+ruler|📏|a flat stick used to measure length|Draw the line with a ruler.|||roller,rooster,rumor
+envelope|✉️|a paper cover that holds a letter|She sealed the envelope.|||antelope,envy,telescope
+ticket|🎟️|a slip of paper that lets you in|Here is your ticket for the ride.|||cricket,thicket,tickle
+puzzle|🧩|a game where you fit pieces together|I finished the puzzle.|||puddle,muzzle,purple
+planet|🪐|a huge round world that circles a star|Earth is the planet we live on.|||plant,plane,blanket
+tornado|🌪️|a spinning tube of very strong wind|The tornado twisted across the plain.|||tomato,torpedo,volcano
+snowman|⛄|a figure made of rolled balls of snow|The snowman has a carrot nose.|||snowball,showman,fireman
+fountain|⛲|a structure that sprays water into the air|We tossed a coin in the fountain.|||mountain,found,captain
+
+anchor|⚓|a heavy hook that keeps a ship from drifting|The sailor dropped the anchor.|||banker,anger,acorn
+tractor|🚜|a strong farm machine with big back wheels|The farmer drove the tractor.|||trailer,doctor,factory
+helicopter|🚁|a flying machine with spinning blades on top|A helicopter hovered overhead.|||hippopotamus,elevator,bulldozer
+ambulance|🚑|a vehicle that rushes sick people to the hospital|The ambulance turned on its siren.|||ambush,balance,alphabet
+wheel|🛞|a round part that turns so something can roll|One wheel of the wagon is loose.|||whale,well,while
+magnet|🧲|an object that pulls iron toward itself|The magnet picked up the clips.|||magic,market,napkin
+cactus|🌵|a desert plant covered in sharp needles|Do not touch the cactus.|||captain,cattle,carpet
+mushroom|🍄|a small plant-like thing shaped like an umbrella|A red mushroom grew by the stump.|||mushy,bathroom,classroom
+bucket|🪣|a round container with a handle for carrying water|Fill the bucket at the tap.|||basket,pocket,blanket
+broom|🧹|a long brush for sweeping the floor|Grab the broom and sweep.|||brain,boom,bloom

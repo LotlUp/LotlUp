@@ -70,3 +70,58 @@ box|📦|a container with flat sides and a lid|The toys are in a big box.|||fox,
 snow|❄️|soft white flakes that fall when it is cold|We made a man out of snow.|||slow,snap,show|||n
 fire|🔥|the hot orange flames that burn wood|We sat by the warm fire.|||tire,five,fine
 web|🕸️|the sticky net a spider makes|A fly got stuck in the web.|||wet,wed,bed
+
+horse|🐴|a big animal that people can ride|The horse ran across the field.|||house,hose,force
+lion|🦁|a big wild cat with a mane and a loud roar|The lion slept in the shade.|||line,iron,loan
+zebra|🦓|an animal like a horse with black and white stripes|A zebra stood by the water.|||zero,zipper,cobra
+snake|🐍|a long animal with no legs that slithers|The snake hid under a rock.|||snack,shake,lake
+whale|🐳|a huge animal that swims in the ocean and blows water|We saw a whale from the ship.|||while,wheel,well
+owl|🦉|a bird with big eyes that hoots at night|The owl sat in the dark tree.|||oil,all,howl
+crab|🦀|a sea animal with claws that walks sideways|A crab scuttled over the sand.|||cab,grab,crib
+snail|🐌|a slow little animal that carries a shell|The snail left a shiny trail.|||nail,sail,snow
+deer|🦌|a forest animal that may have antlers|The deer leaped over the log.|||deep,deal,cheer
+wolf|🐺|a wild animal like a large dog that howls|The wolf howled at night.|||wool,golf,woof
+
+pear|🍐|a sweet fruit that is wide at the bottom|I packed a pear for snack.|||bear,hair,peach
+banana|🍌|a long yellow fruit you peel|The monkey wants a banana.|||bandana,panda,savanna
+grape|🍇|a small round fruit that grows in a bunch|I popped a grape in my mouth.|||gray,cape,gripe
+lemon|🍋|a yellow fruit that tastes very sour|The lemon made me pucker.|||lesson,melon,linen
+carrot|🥕|a long orange vegetable that grows in the ground|The rabbit ate a carrot.|||parrot,carpet,cart
+cheese|🧀|a yellow food made from milk|The mouse sniffed the cheese.|||chess,cheer,chief
+cookie|🍪|a small flat sweet baked treat|May I have one more cookie?|||rookie,cooker,cocoa
+candy|🍬|a very sweet treat made of sugar|He saved a candy for later.|||sandy,handy,canoe
+soup|🥣|a warm liquid food you eat from a bowl|The soup is too hot to sip.|||soap,scoop,suit
+rice|🍚|small white grains that you cook and eat|We had rice with beans.|||race,ripe,mice|||n
+
+juice|🧃|a drink squeezed from fruit|I drank apple juice at lunch.|||goose,moose,June
+glove|🧤|a cover for your hand with a place for each finger|I lost one glove in the park.|||love,globe,clove
+coat|🧥|warm clothing with sleeves that you wear outside|Zip up your coat.|||cot,goat,coal|||n
+dress|👗|a piece of clothing that is a top and skirt in one|She spun around in her new dress.|||drip,press,drum
+cap|🧢|a soft hat with a flat part in front|His cap kept the sun out of his eyes.|||cab,cup,map
+boot|🥾|a strong shoe that covers your ankle|There is mud on my boot.|||boat,book,boom
+bag|🎒|something with straps that you carry things in|Put your lunch in the bag.|||bug,bat,big|||n
+block|🧱|a hard brick shape that you can stack|She put one more block on top.|||black,clock,lock
+phone|📱|a thing you use to call someone far away|Grandma called me on the phone.|||foam,bone,cone
+lamp|💡|something that gives light in a room|Turn on the lamp so we can read.|||lap,camp,limp|||n
+
+van|🚐|a tall car with room for many people|We rode to the zoo in a van.|||fan,can,pan
+truck|🚚|a big vehicle that carries heavy loads|The truck brought the new couch.|||duck,track,trick
+jet|✈️|a fast machine that flies high in the sky|A jet left a white line in the sky.|||net,get,pet
+ship|🚢|a very large boat that crosses the sea|The ship blew its loud horn.|||shop,sip,chip
+rock|🪨|a hard lump of stone|I sat on a big flat rock.|||sock,rake,lock
+shell|🐚|the hard cover you find on a beach|I held a shell to my ear.|||bell,shelf,shall
+rose|🌹|a flower with soft petals and sharp thorns|The rose smells sweet.|||nose,rope,hose
+seed|🌱|the tiny thing a plant grows from|We planted a seed in the pot.|||seat,seal,weed
+nest|🪺|a home that a bird builds for its eggs|There are three eggs in the nest.|||net,west,next
+eye|👁️|the part of your body that sees|I closed one eye and looked.|||ear,egg,ice
+
+leg|🦵|the part of your body you use to walk|He scraped his leg on the step.|||log,egg,peg
+arm|💪|the part of your body between shoulder and hand|She waved her arm at me.|||art,farm,aim
+bone|🦴|a hard white part inside your body|The puppy chewed a bone.|||phone,cone,bun
+hug|🤗|to wrap your arms around someone|I hug my mom every night.|||bug,hum,rug
+run|🏃|to move very fast on your feet|We run to the slide.|||sun,rug,ran
+fork|🍴|a tool with points that you eat with|Use a fork for your noodles.|||pork,fort,work
+soap|🧼|a thing that makes bubbles and gets you clean|Wash your hands with soap.|||soup,rope,soak
+bath|🛁|a tub of water you sit in to get clean|The dog needs a bath.|||bat,path,math
+baby|👶|a very young child|The baby shook the rattle.|||bay,body,navy
+king|🤴|a man who rules a land and wears a crown|The king sat on his throne.|||ring,kin,kick

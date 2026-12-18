@@ -70,3 +70,58 @@ propitious||likely to lead to success|The clear sky was a propitious sign.|auspi
 temerity||reckless boldness|He had the temerity to interrupt the judge.|audacity|caution|||b|n
 unctuous||flattering in an oily, insincere way|The unctuous salesman praised my shoes.|ingratiating|sincere||unct=oil|b
 vicissitude||an unwelcome change in circumstances or fortune|The family weathered every vicissitude of war.|upheaval|stability||viciss=change|n
+
+mawkish||sentimental in a sickly or exaggerated way|The ending was too mawkish for me.|maudlin|unsentimental|||b
+multifarious||having great variety and many parts|Her duties are multifarious.|manifold|uniform|||n
+noisome||having a very offensive smell|A noisome vapor rose from the drain.|foul|fragrant|||b
+ossify||to become rigid and unable to change|Old institutions can ossify.|harden|adapt|||b
+palliate||to ease symptoms without curing the cause|Drugs can palliate the pain.|soothe|aggravate|||n
+paradigm||a model or pattern that shapes how people think|The discovery created a new paradigm.|framework||||n
+parochial||narrow in outlook and interests|His parochial views ignored the wider world.|insular|cosmopolitan|||b
+pathos||a quality that stirs pity or sadness|The scene is full of pathos.|poignancy||||n
+pedagogue||a strict or formal teacher|The old pedagogue corrected every vowel.|instructor|pupil|||n
+plaintive||sounding sad and mournful|We heard the plaintive cry of a gull.|sorrowful|joyful|||n
+
+portent||a sign that something important is about to happen|They saw the comet as a portent.|omen||||n
+precipitate||to cause something to happen suddenly|The scandal may precipitate an election.|trigger|forestall|||n
+predilection||a special liking for something|She has a predilection for mysteries.|preference|dislike|||n
+prescient||knowing what will happen before it does|The prescient warning was ignored.|farsighted|shortsighted|||g
+presumptuous||going beyond what is proper or polite|It would be presumptuous to answer for him.|forward|modest|||b
+profligate||spending wildly and wastefully|The profligate ruler emptied the treasury.|extravagant|frugal|||b
+proliferate||to increase rapidly in number|Cheap imitations proliferate online.|multiply|dwindle|||n
+promulgate||to announce a law or idea officially|The council will promulgate new rules.|decree|suppress|||n
+protean||able to change shape or role easily|She is a protean performer.|versatile|unchanging|||g
+quintessential||being the most typical example of something|A picnic is the quintessential summer meal.|archetypal|atypical|||n
+
+redress||to set right a wrong|The law aims to redress past injustice.|remedy|compound|||g
+restive||unable to keep still from boredom or impatience|The restive crowd began to shout.|fidgety|calm|||b
+sacrosanct||too important to be changed or questioned|Her morning walk is sacrosanct.|inviolable|open to question|||n
+salutary||having a good effect, often after something unpleasant|The loss was a salutary lesson.|beneficial|harmful|||g
+sanctimonious||making a show of being morally better than others|Spare us the sanctimonious lecture.|self-righteous|humble|||b
+scintillating||brilliantly clever and lively|They enjoyed a scintillating conversation.|sparkling|tedious|||g
+sedition||speech or action urging rebellion against authority|The pamphleteer was charged with sedition.|insurrection|allegiance|||b|n
+sinecure||a paid job that requires little work|The post was a comfortable sinecure.|||||n
+solicitous||showing anxious concern for someone|The solicitous host refilled every glass.|attentive|indifferent|||g
+stolid||calm and showing little emotion|The stolid guard did not flinch.|impassive|excitable|||n
+
+strident||loud, harsh and unpleasant|A strident voice cut through the hall.|shrill|soft|||b
+stultify||to make someone dull or bored through routine|Endless drills can stultify eager minds.|stifle|stimulate|||b
+supine||lying face upward, or too passive to act|The council remained supine as costs rose.|passive|assertive|||b
+supplant||to take the place of something|Screens may supplant paper.|replace||||n
+surfeit||an excessive amount of something|A surfeit of choices can paralyze.|glut|shortage|||n
+tenable||able to be defended against objection|That argument is no longer tenable.|defensible|indefensible|||g
+toady||a person who flatters others to gain advantage|The manager was surrounded by every toady in town.|flatterer||||b
+tractable||easy to manage or control|The new puppy proved tractable.|compliant|stubborn|||g
+trenchant||sharp, forceful and effective in expression|She wrote a trenchant critique.|incisive|feeble|||g
+turpitude||wickedness or moral corruption|He was dismissed for moral turpitude.|depravity|virtue|||b|n
+
+umbrage||a feeling of offense or annoyance|She took umbrage at the remark.|resentment|delight|||b
+untenable||not able to be maintained or defended|His position became untenable.|indefensible|sound|||b
+veracity||the quality of being truthful or accurate|No one doubted the veracity of her account.|truthfulness|falsehood|||g
+verdant||green with healthy plants|The valley was verdant after the rains.|lush|barren|||g
+vestige||a small remaining trace of something|Only a vestige of the wall survives.|remnant||||n
+visceral||coming from deep feelings rather than reason|He had a visceral dislike of crowds.|instinctive|reasoned|||n
+vitriol||bitter and cruel criticism|The column dripped with vitriol.|venom|praise|||b|n
+voluble||talking a great deal and fluently|The voluble guide never paused.|talkative|taciturn|||n
+wanton||deliberate and without any good reason|We deplore wanton destruction.|senseless|justified|||b
+winsome||charming in a fresh, innocent way|She gave a winsome smile.|endearing|repellent|||g
