@@ -27,11 +27,18 @@ Decide
 1. ~~Push the `phase-1-build` branch and open a pull request.~~ Done (pull request 2).
 2. ~~Apply migrations 0001–0004 to LotlUp's project.~~ Done.
 3. `npm run seed`, then load `supabase/seed.sql` into the same project.
-4. Supabase → Authentication: keep "Confirm email" on; make the sign-up, reset and resend emails show the 6-digit code
-   (`{{ .Token }}`); set the site URL; add a real email sender (the built-in one is heavily rate limited).
+4. Supabase → Authentication: keep "Confirm email" on and add a real email sender (see Sign-in emails below).
 5. Set the two `NEXT_PUBLIC_SUPABASE_*` values in Vercel and test the preview: sign-up, code email, a child profile, a
    lesson, the grown-ups area, a class join, and deleting an account.
 6. Merge.
+
+## Sign-in emails
+
+- The free plan's built-in sender only delivers to members of the Supabase organization, sends very few emails an hour,
+  and its wording can't be edited. The app accepts the link in that default email for sign-up and password reset.
+- Before anyone else can sign up: set up a custom SMTP sender (needs a domain and an email-provider account), then
+  uncomment the templates in `supabase/config.toml` and run `supabase config push`.
+- Auth settings (site address, 6-digit codes, 8-character passwords) are kept in `supabase/config.toml`.
 
 ## Database notes
 

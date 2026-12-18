@@ -1,2 +1,21 @@
-# Supabase CLI config for LotlUp (local settings only; nothing here is pushed to the hosted project).
+# Settings pushed to LotlUp's Supabase project with `supabase config push`.
+# Only what is written here is changed; everything else keeps its dashboard value. No secrets in this file.
 project_id = "lotlup"
+
+[auth]
+site_url = "https://lotlup.vercel.app"
+additional_redirect_urls = ["https://lotlup.vercel.app/**"]
+minimum_password_length = 8
+
+[auth.email]
+otp_length = 6
+
+# The free plan can't change email wording with Supabase's built-in sender. After a custom SMTP sender is set up,
+# uncomment these so the emails show a 6-digit code, then push again.
+# [auth.email.template.confirmation]
+# subject = "Your LotlUp code"
+# content_path = "./supabase/templates/confirmation.html"
+#
+# [auth.email.template.recovery]
+# subject = "Your LotlUp password reset code"
+# content_path = "./supabase/templates/recovery.html"

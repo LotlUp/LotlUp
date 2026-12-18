@@ -30,9 +30,9 @@ export default function SignUp() {
     setBusy(true)
     setError('')
     const address = normalizeEmail(email)
-    const { data, error } = await supabase().auth.signUp({ email: address, password: pw })
+    const { data, error } = await supabase().auth.signUp({ email: address, password: pw, options: { emailRedirectTo: `${location.origin}/verify` } })
     if (error) { setError(authMessage(error)); setBusy(false); return }
-    // With email confirmation on there is no session yet: Supabase emailed a 6-digit code. An email that already has an
+    // With email confirmation on there is no session yet: Supabase emailed a link (or a code). An email that already has an
     // account gets the same screen (Supabase creates nothing and sends nothing), so this form never reveals who signed up.
     if (data.session) return router.replace('/profiles')
     savePendingEmail(address)

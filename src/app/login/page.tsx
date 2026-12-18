@@ -24,8 +24,8 @@ function Login() {
     const address = normalizeEmail(email)
     const { error } = await supabase().auth.signInWithPassword({ email: address, password: pw })
     if (error?.code === 'email_not_confirmed') {
-      // Never verified: send a fresh code and finish on the code screen.
-      await supabase().auth.resend({ type: 'signup', email: address })
+      // Never verified: send the email again and finish on the check-your-email screen.
+      await supabase().auth.resend({ type: 'signup', email: address, options: { emailRedirectTo: `${location.origin}/verify` } })
       savePendingEmail(address)
       try { sessionStorage.setItem('code-sent-at', String(Date.now())) } catch {}
       return router.push('/verify')

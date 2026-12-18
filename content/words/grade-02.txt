@@ -10,7 +10,7 @@ enormous|🐘|very, very big|An enormous whale swam by the boat.|huge|tiny|anony
 gather|🧺|to bring things together|We gather shells on the beach.|collect|scatter|gutter,father,rather
 quiet|🤐|making very little noise|The class was quiet during the story.|silent|loud|quite,quit,quilt
 speedy|🐆|moving very fast|The speedy cheetah ran past us.|quick|slow|spooky,seedy,steady
-chilly|🥶|a little bit cold|It was chilly, so I wore a sweater.|cool|warm|chili,silly,hilly
+chilly|🥶|a little bit cold|It was chilly, so I wore a sweater.|cool|warm|silly,hilly,chalk
 repair|🔧|to fix something that is broken|Grandpa can repair my bike.|mend|break|repeat,prepare,despair
 gloomy|🌫️|dark and a bit sad|The gloomy sky looked like rain.|dim|bright|glossy,groomed,roomy
 delicious|😋|tasting very good|The soup smells delicious.|tasty|awful|delirious,decision,delightful
@@ -18,19 +18,19 @@ journey|🧭|a long trip from one place to another|The journey to the mountains 
 
 ancient|🏺|very, very old|We saw an ancient pot in the museum.|old|new|accent,agent,anchor
 damp|💧|a little bit wet|My socks are damp from the grass.|moist|dry|dump,lamp,dam
-discover|🔍|to find something for the first time|Did you discover a secret path?|find|lose|disappear,cover,discuss
+discover|🔍|to find something for the first time|Did you discover a secret path?|find|hide|disappear,cover,discuss
 fragile|🥚|easy to break|Hold the fragile glass with care.|delicate|strong|agile,freckle,fertile
 grin|😁|a big wide smile|He showed a silly grin.|beam|frown|grim,green,pin
-pause|⏸️|to stop for a short time|Let's pause the game for lunch.|stop|continue|paws,pose,pass
+pause|⏸️|to stop for a short time|Let's pause the game for lunch.|stop|continue|purse,pose,pass
 shiver|🧊|to shake because you are cold or afraid|The wet dog began to shiver.|tremble||river,silver,shimmer
 crowd|👥|a large group of people|A crowd cheered at the parade.|group||crown,cloud,crow
 empty|🫙|having nothing inside|The cookie jar is empty.|bare|full|entry,envy,emptier
-borrow|📚|to use something and then give it back|May I borrow your crayon?|use|lend|burrow,barrow,bottom
+borrow|📚|to use something and then give it back|May I borrow your crayon?||lend|burrow,barrow,bottom
 
 curious|🤔|wanting to know or learn about something|The curious kitten peeked in the box.|interested|bored|furious,serious,cautious
 exhausted|🥱|very tired|After the long hike we were exhausted.|weary|rested|exhibited,excited,expected
 fierce|🐯|wild and strong in a scary way|A fierce storm bent the trees.|savage|gentle|pierce,field,force
-freeze|❄️|to turn into ice|Water will freeze when it gets very cold.|harden|melt|free,breeze,frees
+freeze|❄️|to turn into ice|Water will freeze when it gets very cold.|harden|melt|free,breeze,fries
 nibble|🐭|to take tiny bites|The mouse likes to nibble cheese.|munch|gulp|nimble,pebble,noble
 proud|🏅|feeling good about something you did|I was proud of my painting.|pleased|ashamed|prod,cloud,pride
 rescue|🛟|to save someone from danger|Firefighters rescue people.|save|abandon|recess,rescind,refuse

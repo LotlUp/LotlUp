@@ -17,6 +17,14 @@ export async function start(appOrigin: string) {
   const users = new Map<string, User>()
   const tokens = new Map<string, User>()
   let queue: Promise<unknown> = Promise.resolve() // PGlite has one connection: run one request at a time
+  // The "emails" sent so far. Each link works once, like Supabase's. Read them at /dev/mail.
+  const mail: { code: string; user: User; kind: 'signup' | 'recovery'; to: string; used: boolean; followed: boolean }[] = []
+  const send = (user: User, kind: 'signup' | 'recovery', to: string | null) =>
+    mail.unshift({ code: crypto.randomUUID(), user, kind, to: to?.startsWith(`${appOrigin}/`) ? to : appOrigin, used: false, followed: false })
+  const confirm = async (u: User) => {
+    u.confirmed ??= new Date().toISOString()
+    await db.query('update auth.users set email_confirmed_at = now() where id = $1', [u.id])
+  }
 
   for (const email of [DEMO.parent, DEMO.teacher]) {
     const id = await newUser(db)
@@ -45,7 +53,7 @@ export async function start(appOrigin: string) {
   const fail = (status: number, error_code: string, msg: string) => ({ status, body: { code: status, error_code, msg } })
   const alive = async (u?: User) => u && (await db.query('select 1 from auth.users where id = $1', [u.id])).rows.length ? u : undefined
 
-  async function handle(req: IncomingMessage, body: Record<string, unknown>): Promise<{ status: number; body?: unknown }> {
+  async function handle(req: IncomingMessage, body: Record<string, unknown>): Promise<{ status: number; body?: unknown; headers?: Record<string, string> }> {
     const url = new URL(req.url!, 'http://local')
     const bearer = req.headers.authorization?.replace(/^Bearer /i, '') ?? ''
     const me = await alive(tokens.get(bearer))
@@ -58,15 +66,21 @@ export async function start(appOrigin: string) {
         const user = { id: crypto.randomUUID(), email, password: String(body.password), confirmed: null }
         users.set(email, user)
         await db.query('insert into auth.users (id) values ($1)', [user.id])
+        send(user, 'signup', url.searchParams.get('redirect_to'))
         return { status: 200, body: publicUser(user) }
       }
       case 'POST /auth/v1/verify': {
         if (!known || body.token !== CODE) return fail(403, 'otp_expired', 'Token has expired or is invalid')
-        known.confirmed ??= new Date().toISOString()
-        await db.query('update auth.users set email_confirmed_at = now() where id = $1', [known.id])
+        await confirm(known)
         return { status: 200, body: session(known) }
       }
       case 'POST /auth/v1/token': {
+        if (url.searchParams.get('grant_type') === 'pkce') {
+          const m = mail.find((x) => x.code === body.auth_code && x.followed && !x.used)
+          if (!m || !body.code_verifier) return fail(400, 'flow_state_not_found', 'Invalid flow state')
+          m.used = true
+          return { status: 200, body: session(m.user) }
+        }
         if (url.searchParams.get('grant_type') === 'refresh_token') {
           const user = await alive(tokens.get(String(body.refresh_token)))
           return user ? { status: 200, body: session(user) } : fail(400, 'refresh_token_not_found', 'Invalid Refresh Token')
@@ -82,7 +96,24 @@ export async function start(appOrigin: string) {
         return { status: 200, body: publicUser(me) }
       case 'POST /auth/v1/logout': tokens.delete(bearer); return { status: 204 }
       case 'POST /auth/v1/resend':
-      case 'POST /auth/v1/recover': return { status: 200, body: {} }
+        if (known && !known.confirmed) send(known, 'signup', url.searchParams.get('redirect_to'))
+        return { status: 200, body: {} }
+      case 'POST /auth/v1/recover':
+        if (known) send(known, 'recovery', url.searchParams.get('redirect_to'))
+        return { status: 200, body: {} }
+      case 'GET /dev/mail': {
+        const text = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`)
+        const rows = mail.map((m) => `<li><p>To ${text(m.user.email)}</p><p><a href="/dev/follow?code=${m.code}">${m.kind === 'signup' ? 'Confirm your signup' : 'Reset password'}</a></p></li>`)
+        return { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' }, body: `<!doctype html><title>Local inbox</title><h1>Local inbox</h1><ul>${rows.join('') || '<li>No email yet.</li>'}</ul>` }
+      }
+      case 'GET /dev/follow': {
+        const m = mail.find((x) => x.code === url.searchParams.get('code'))
+        if (!m) return { status: 404, body: { message: 'not found' } }
+        const to = new URL(m.to)
+        if (m.followed) to.search = 'error=access_denied&error_code=otp_expired'
+        else { m.followed = true; await confirm(m.user); to.searchParams.set('code', m.code) }
+        return { status: 303, headers: { location: to.href } }
+      }
     }
 
     const fn = /^\/rest\/v1\/rpc\/([a-z_]+)$/.exec(url.pathname)?.[1]
@@ -112,7 +143,8 @@ export async function start(appOrigin: string) {
     req.on('end', () => {
       queue = queue.then(async () => {
         const out = await handle(req, raw ? JSON.parse(raw) : {})
-        res.writeHead(out.status, headers).end(out.body === undefined ? undefined : JSON.stringify(out.body))
+        const html = out.headers?.['content-type']?.startsWith('text/html')
+        res.writeHead(out.status, { ...headers, ...out.headers }).end(out.body === undefined ? undefined : html ? String(out.body) : JSON.stringify(out.body))
       }).catch((e) => { console.error(e); if (!res.headersSent) res.writeHead(500, headers).end(JSON.stringify({ message: 'local backend error' })) })
     })
   })
