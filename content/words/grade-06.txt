@@ -68,5 +68,5 @@ turbulent||full of sudden rough movement|The plane flew through turbulent air.|c
 collision||a crash between moving things|The collision dented both carts.|crash|
 persevere||to keep trying despite difficulty|If you persevere, you will learn the song.|persist|quit
 sustain||to keep something going over time|The soil can no longer sustain crops.|support|abandon
-pioneer||one of the first people to do something|She was a pioneer of space travel.|trailblazer|follower
+pioneer||one of the first people to do something|She was a pioneer of space travel.|trailblazer|follower||||n
 inherit||to receive something from someone who has died|He will inherit his aunt's watch.|receive|bequeath

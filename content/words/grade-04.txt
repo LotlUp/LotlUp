@@ -7,20 +7,20 @@
 # word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
 abundant||more than enough of something|Berries were abundant this summer.|plentiful|scarce
 analyze||to study something closely to understand it|We will analyze the results of the test.|examine|overlook
-benefit||something that helps you|One benefit of walking is better health.|advantage|drawback
-compare||to look at how things are alike and different|Compare the two maps before you choose.|contrast
+benefit||something that helps you|One benefit of walking is better health.|advantage|drawback||||n
+compare||to look at how things are alike and different|Compare the two maps before you choose.|liken
 conclude||to decide something after thinking about the facts|From the wet ground, I conclude it rained.|infer
 decline||to become smaller or weaker|The number of frogs began to decline.|decrease|increase
 essential||completely necessary|Water is essential for living things.|vital|unnecessary
 frequent||happening often|We make frequent trips to the library.|regular|rare
-hazard||something that could cause harm|A wet floor is a hazard.|danger|safeguard
+hazard||something that could cause harm|A wet floor is a hazard.|danger|safeguard||||n
 migrate||to move from one region to another with the seasons|Many birds migrate south in autumn.|travel|remain
 
 approximate||close to exact but not exactly|The approximate time of arrival is noon.|rough|precise
-barrier||something that blocks the way|A fallen tree made a barrier on the trail.|obstacle|opening
+barrier||something that blocks the way|A fallen tree made a barrier on the trail.|obstacle|opening||||n
 consequence||a result of something that happened|Missing the bus was a consequence of sleeping late.|result|cause
 demonstrate||to show clearly how something works|The chef will demonstrate how to knead dough.|show|hide
-evidence||facts that help prove something|The footprints were evidence of a deer.|proof
+evidence||facts that help prove something|The footprints were evidence of a deer.|proof|||||n
 generate||to produce or create|Windmills generate electricity.|produce|destroy
 inhabit||to live in a place|Penguins inhabit icy coasts.|occupy|leave
 persuade||to get someone to agree by giving reasons|I tried to persuade Mom to get a puppy.|convince|discourage
@@ -50,7 +50,7 @@ merge||to join together into one|The two small streams merge near the mill.|unit
 drought||a long time with little or no rain|The drought dried up the pond.|dryness|flood
 
 durable||able to last a long time without wearing out|Canvas is a durable cloth.|long-lasting|fragile
-effort||hard work used to do something|With some effort, we moved the sofa.|exertion|
+effort||hard work used to do something|With some effort, we moved the sofa.|exertion|||||n
 expand||to make or become larger|The shop will expand next year.|enlarge|shrink
 glimpse||a very quick look|I caught a glimpse of a deer.|peek|
 habitat||the natural home of a plant or animal|A pond is a good habitat for frogs.|environment|

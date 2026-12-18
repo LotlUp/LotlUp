@@ -8,9 +8,9 @@
 cat|🐱|a small furry pet that says meow|The cat sat on the mat.|||hat,bat,can
 dog|🐶|a pet that barks and wags its tail|My dog likes to run.|||log,dot,dig
 sun|☀️|the bright star that warms the day|The sun is hot today.|||bun,run,sad
-hat|🎩|something you wear on your head|Dad put on a tall hat.|||cat,hot,ham
+hat|🎩|something you wear on your head|Dad put on a tall hat.|||cat,hot,ham|||n
 bed|🛏️|a soft place where you sleep|I hop into bed at night.|||red,bad,beg
-cup|🥤|something you drink from|The cup is full of juice.|||cap,pup,cut
+cup|🥤|something you drink from|The cup is full of juice.|||cap,pup,cut|||n
 fish|🐟|an animal that swims and breathes in water|The fish swims in the pond.|||dish,fist,wish
 ball|⚽|a round thing you kick or throw|Kick the ball to me.|||bell,tall,bull
 tree|🌳|a tall plant with a trunk and leaves|A bird sits in the tree.|||three,tea,free
@@ -22,8 +22,8 @@ egg|🥚|a hen lays this oval thing|I ate an egg for breakfast.|||leg,beg,edge
 bee|🐝|a buzzing insect that makes honey|A bee landed on the flower.|||bed,tea,see
 car|🚗|a vehicle with four wheels that a grown-up drives|The car is parked outside.|||jar,cat,far
 moon|🌙|the thing that glows in the night sky|The moon is round tonight.|||spoon,noon,mood
-book|📕|pages with words and pictures to read|Read me the book, please.|||look,cook,boot
-shoe|👟|something you wear on your foot|I lost one shoe.|||blue,show,she
+book|📕|pages with words and pictures to read|Read me the book, please.|||look,cook,boot|||n
+shoe|👟|something you wear on your foot|I lost one shoe.|||blue,show,she|||n
 duck|🦆|a water bird that says quack|The duck paddles across the pond.|||truck,dock,luck
 cake|🎂|a sweet baked treat for birthdays|We had cake at the party.|||lake,cape,bake
 
@@ -31,7 +31,7 @@ frog|🐸|a green animal that hops and croaks|The frog jumped into the water.|||
 star|⭐|a tiny light you see in the night sky|I can see one star.|||car,stir,stop
 apple|🍎|a round fruit that grows on trees|She bit into a red apple.|||ample,ankle,April
 house|🏠|a building where a family lives|Our house has a blue door.|||mouse,horse,hose
-rain|🌧️|water drops that fall from clouds|The rain made big puddles.|||train,ran,pain
+rain|🌧️|water drops that fall from clouds|The rain made big puddles.|||train,ran,pain|||n
 bear|🐻|a big furry animal that can growl|The bear sleeps all winter.|||pear,beard,bar
 kite|🪁|a toy that flies in the wind on a string|My kite went very high.|||bite,kit,cute
 drum|🥁|an instrument you tap to make a beat|He bangs the drum loudly.|||drip,plum,gum
@@ -44,9 +44,9 @@ fox|🦊|a wild animal with a bushy orange tail|The fox ran into the woods.|||bo
 ant|🐜|a tiny insect that lives in a big group|An ant carried a crumb.|||and,act,at
 bat|🦇|a small animal that flies at night|The bat sleeps upside down.|||bag,mat,bit
 key|🔑|a small metal thing that opens a lock|Dad lost the key to the door.|||tea,knee,keep
-bell|🔔|it rings when you shake it|The bell rings at the end of class.|||ball,well,belt
+bell|🔔|it rings when you shake it|The bell rings at the end of class.|||ball,well,belt|||n
 sock|🧦|a soft cover for your foot inside a shoe|I found my other sock.|||rock,sack,soak
-boat|⛵|it floats and carries people on water|The boat sails across the lake.|||coat,goat,boot
+boat|⛵|it floats and carries people on water|The boat sails across the lake.|||coat,goat,boot|||n
 train|🚂|a long line of cars that runs on tracks|The train went through the tunnel.|||brain,tray,trail
 
 nose|👃|the part of your face that smells things|A bug sat on my nose.|||rope,note,hose
@@ -57,16 +57,16 @@ bird|🐦|an animal with wings and feathers|A bird sang outside my window.|||bid
 mouse|🐭|a tiny animal with a long tail that squeaks|The mouse hid under the chair.|||house,mouth,moose
 goat|🐐|a farm animal with horns that climbs well|The goat chewed on my bag.|||boat,coat,goal
 sheep|🐑|a woolly animal that says baa|The sheep has thick soft wool.|||ship,sleep,sheet
-corn|🌽|yellow kernels that grow on a cob|We ate sweet corn at lunch.|||cork,horn,born
+corn|🌽|yellow kernels that grow on a cob|We ate sweet corn at lunch.|||cork,horn,born|||n
 pie|🥧|a baked treat with a crust and filling|Grandma baked a cherry pie.|||tie,pig,pine
 
 bread|🍞|a baked food you slice for sandwiches|I spread jam on my bread.|||bead,broom,thread
 ring|💍|a round band you wear on a finger|She wears a shiny ring.|||king,wing,rim
-shirt|👕|clothes you wear on the top of your body|I put on a clean shirt.|||skirt,dirt,short
+shirt|👕|clothes you wear on the top of your body|I put on a clean shirt.|||skirt,dirt,short|||n
 chair|🪑|a seat with a back for one person|Please sit in your chair.|||hair,chain,cheer
-door|🚪|you open it to go into a room|Close the door behind you.|||floor,deer,more
-spoon|🥄|you use it to eat soup|I stir my cocoa with a spoon.|||moon,soon,spool
+door|🚪|you open it to go into a room|Close the door behind you.|||floor,deer,more|||n
+spoon|🥄|you use it to eat soup|I stir my cocoa with a spoon.|||moon,soon,spool|||n
 box|📦|a container with flat sides and a lid|The toys are in a big box.|||fox,bog,bow
-snow|❄️|soft white flakes that fall when it is cold|We made a man out of snow.|||slow,snap,show
+snow|❄️|soft white flakes that fall when it is cold|We made a man out of snow.|||slow,snap,show|||n
 fire|🔥|the hot orange flames that burn wood|We sat by the warm fire.|||tire,five,fine
 web|🕸️|the sticky net a spider makes|A fly got stuck in the web.|||wet,wed,bed

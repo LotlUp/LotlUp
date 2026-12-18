@@ -6,7 +6,7 @@
 # reviewed_at:
 # word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
 rocket|🚀|a machine that flies into space|The rocket zoomed into the sky.|||pocket,racket,locket
-island|🏝️|land with water all around it|We sailed to a tiny island.|||highland,icicle,iceland
+island|🏝️|land with water all around it|We sailed to a tiny island.|||highland,icicle,iceland|||n
 garden|🌻|a place where people grow plants|We planted seeds in the garden.|||harden,guard,golden
 bridge|🌉|a road built over water or a gap|The car drove across the bridge.|||fridge,brick,ridge
 castle|🏰|a huge stone home for kings and queens|The queen lives in a castle.|||candle,cattle,cast
@@ -18,14 +18,14 @@ window|🪟|an opening with glass that lets light in|The sun shines through the 
 
 forest|🌲|a large area covered with trees|Deer live deep in the forest.|||florist,forget,frost
 whisper|🤫|to speak very softly|Please whisper in the library.|||whisker,whistle,wisp
-giant|🧌|someone or something that is very big|A giant pumpkin won the prize.|||gentle,ant,giraffe
+giant|🧌|someone or something that is very big|A giant pumpkin won the prize.|||gentle,ant,giraffe|||n
 smile|😊|a happy curve of your mouth|Her smile made me feel warm.|||smell,mile,slime
 climb|🧗|to go up using your hands and feet|I like to climb the rope.|||claim,crumb,lime
 family|👨‍👩‍👧|the people who love and care for you|My family eats dinner together.|||famous,funny,fairly
 breakfast|🥞|the first meal of the day|We had pancakes for breakfast.|||breakfront,broadcast,breathless
 sneeze|🤧|a sudden burst of air from your nose|Dust can make you sneeze.|||squeeze,breeze,sleeve
-treasure|💰|gold, jewels or other precious things|The pirates buried their treasure.|||measure,pleasure,trailer
-music|🎵|sounds that make a song|We dance to the music.|||magic,museum,muscle
+treasure|💰|gold, jewels or other precious things|The pirates buried their treasure.|||measure,pleasure,trailer|||n
+music|🎵|sounds that make a song|We dance to the music.|||magic,museum,muscle|||n
 
 balloon|🎈|a bag of air or gas that floats|My red balloon floated away.|||baboon,bassoon,blooming
 camp|⛺|to sleep outdoors in a tent|We will camp by the lake.|||lamp,cap,clamp
@@ -36,10 +36,10 @@ sleepy|😴|tired and ready for bed|The sleepy puppy yawned.|||sleeve,slippery,s
 swim|🏊|to move through water with your body|Ducks can swim very well.|||swing,slim,swan
 thunder|⛈️|the loud boom during a storm|The thunder made the windows shake.|||thumb,under,wonder
 farmer|🧑‍🌾|a person who grows food or raises animals|The farmer feeds the hens.|||former,warmer,hammer
-clock|🕒|something that shows the time|The clock says it is three.|||lock,cluck,click
+clock|🕒|something that shows the time|The clock says it is three.|||lock,cluck,click|||n
 
-river|🏞️|water that flows across the land to a lake or sea|We fished in the river.|||liver,driver,rider
-mountain|⛰️|land that rises very high into the sky|Snow covers the top of the mountain.|||fountain,maintain,mitten
+river|🏞️|water that flows across the land to a lake or sea|We fished in the river.|||liver,driver,rider|||n
+mountain|⛰️|land that rises very high into the sky|Snow covers the top of the mountain.|||fountain,maintain,mitten|||n
 beach|🏖️|the sandy land beside the sea|We dug holes at the beach.|||peach,bench,bleach
 volcano|🌋|a mountain that can erupt with hot rock|The volcano sent up a cloud of ash.|||tornado,volume,potato
 penguin|🐧|a black and white bird that swims but cannot fly|The penguin slid on the ice.|||pumpkin,pigeon,pelican
@@ -47,23 +47,23 @@ monkey|🐒|a playful animal that swings through trees|The monkey ate a banana.|
 rabbit|🐇|a hopping animal with long ears|The rabbit nibbled a carrot.|||habit,rapid,ribbon
 spider|🕷️|a small creature with eight legs that spins silk|A spider hung from the ceiling.|||slider,cider,speeder
 butterfly|🦋|an insect with large colorful wings|A butterfly rested on my arm.|||buttercup,dragonfly,butterscotch
-doctor|🧑‍⚕️|someone who helps you get well when you are sick|The doctor checked my ears.|||dollar,daughter,dancer
+doctor|🧑‍⚕️|someone who helps you get well when you are sick|The doctor checked my ears.|||dollar,daughter,dancer|||n
 
-teacher|🧑‍🏫|someone who helps you learn at school|Our teacher read us a story.|||reacher,cheater,feature
+teacher|🧑‍🏫|someone who helps you learn at school|Our teacher read us a story.|||reacher,cheater,feature|||n
 robot|🤖|a machine that can move and do jobs|The robot picked up the blocks.|||rowboat,rocket,ribbon
 crown|👑|a gold circle that a king or queen wears|The queen wore a shiny crown.|||clown,brown,crow
 candle|🕯️|a stick of wax that burns to give light|She blew out the candle.|||handle,cradle,camel
-ladder|🪜|steps you climb to reach high places|Dad went up the ladder.|||letter,lantern,ladle
+ladder|🪜|steps you climb to reach high places|Dad went up the ladder.|||letter,lantern,ladle|||n
 hammer|🔨|a tool for hitting nails|He used a hammer to fix the fence.|||hummer,hamper,ham
 basket|🧺|a woven container with a handle|The apples are in the basket.|||blanket,bucket,biscuit
-mirror|🪞|glass that shows your own face|I saw myself in the mirror.|||mirage,nearer,minor
+mirror|🪞|glass that shows your own face|I saw myself in the mirror.|||mirage,nearer,minor|||n
 circle|⭕|a perfectly round shape|Draw a circle on your paper.|||circus,purple,cycle
 heart|❤️|the part inside your chest that pumps blood|My heart beats fast when I run.|||harp,hard,hurt
 
 cloud|☁️|a white or gray puff that floats in the sky|A big cloud hid the sun.|||crowd,clown,loud
-feather|🪶|one of the soft light things covering a bird|I found a blue feather.|||weather,father,leather
+feather|🪶|one of the soft light things covering a bird|I found a blue feather.|||weather,father,leather|||n
 pumpkin|🎃|a big orange vegetable that grows on a vine|We carved a face into the pumpkin.|||puppy,penguin,napkin
-umbrella|☂️|you hold it over your head to stay dry|Take an umbrella in case it pours.|||umpire,vanilla,gorilla
+umbrella|☂️|you hold it over your head to stay dry|Take an umbrella in case it pours.|||umpire,vanilla,gorilla|||n
 bicycle|🚲|a vehicle with two wheels and pedals|I ride my bicycle to the park.|||tricycle,icicle,bucket
 guitar|🎸|an instrument with strings that you strum|She plays the guitar and sings.|||sitar,cigar,gutter
 trophy|🏆|a prize shaped like a cup for winning|Our team won a gold trophy.|||trolley,toffee,tropic

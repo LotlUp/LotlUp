@@ -60,12 +60,12 @@ honest||always telling the truth|An honest answer is best.|truthful|dishonest|ho
 include||to make something or someone part of a group|Please include me in your game.|contain|exclude|incline,enclose,conclude
 journal|📔|a book where you write about your days|I wrote about the trip in my journal.|diary||journey,kernel,turtle
 
-knowledge||what you know and understand|Reading adds to your knowledge.|learning|ignorance|college,knuckle,porridge
+knowledge||what you know and understand|Reading adds to your knowledge.|learning|ignorance|college,knuckle,porridge|||n
 limit||the most that is allowed|The speed limit is thirty here.|maximum||lemon,linen,limber
 lonely||sad because you are alone|The new boy felt lonely at lunch.|lonesome||lovely,lowly,lanky
 modern||new and up to date|They live in a modern building.|current|old-fashioned|model,moderate,mitten
 patient|⏳|able to wait calmly|Be patient while the cake bakes.|calm|impatient|patent,parent,passion
-opinion||what someone thinks or believes about something|In my opinion, soup is best.|view|fact|onion,pinion,opening
+opinion||what someone thinks or believes about something|In my opinion, soup is best.|view|fact|onion,pinion,opening|||n
 recall||to remember something|Can you recall the name of the song?|remember|forget|recoil,regal,repeal
 separate||to move things apart|Separate the red beads from the blue.|divide|join|desperate,celebrate,severe
 dwell||to live in a certain place|Bats dwell in the dark cave.|reside|depart|smell,twelve,dwarf

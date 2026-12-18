@@ -6,12 +6,12 @@
 # reviewed_at:
 # word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
 altruistic||caring about others' good more than your own|Her altruistic act saved the shelter.|selfless|selfish||altru=other|g
-candor||open honesty|I admire your candor.|frankness|deceit||cand=white|g
+candor||open honesty|I admire your candor.|frankness|deceit||cand=white|g|n
 complacent||so satisfied that you stop trying or noticing danger|Winning early made the team complacent.|smug|vigilant||plac=please|b
 diplomatic||tactful in dealing with people|He gave a diplomatic reply to the critic.|tactful|blunt|||g
 emulate||to try to equal or copy someone you admire|Young players emulate their heroes.|imitate|||emul=rival|g
 frivolous||not serious or worth much attention|The court dismissed the frivolous claim.|trivial|serious|||b
-meander||to follow a winding course|Rivers meander across the plain.|wind|||||n
+meander||to follow a winding course|Rivers meander across the plain.|wind||||n
 pragmatic||dealing with things in a practical way|We need a pragmatic solution.|practical|idealistic||pragma=deed|g
 skeptical||doubting that something is true|Scientists were skeptical of the claim.|doubtful|trusting||skept=examine|n
 zealous||showing great energy for a cause|She is a zealous supporter of the library.|fervent|apathetic||zeal=ardor|n
@@ -30,16 +30,16 @@ verbose||using more words than needed|The verbose report could be half as long.|
 austere||plain and without comfort or decoration|The monks lived in austere rooms.|stark|lavish|||n
 bolster||to support or strengthen|New data bolster the theory.|reinforce|undermine|||g
 capricious||changing suddenly without reason|The capricious weather ruined our plans.|fickle|steady||capr=goat|b
-duplicity||deliberate deception; being two-faced|His duplicity was finally exposed.|deceit|honesty||dupl=double|b
+duplicity||deliberate deception; being two-faced|His duplicity was finally exposed.|deceit|honesty||dupl=double|b|n
 erudite||having great knowledge from study|The erudite professor quoted from memory.|learned|ignorant||e-=out|g
 fortuitous||happening by lucky chance|A fortuitous meeting led to her first job.|lucky|unfortunate||fort=chance|g
 insipid||lacking flavor or interest|The soup was thin and insipid.|bland|flavorful||in-=not|b
 placate||to calm someone who is angry|A sincere apology may placate him.|appease|enrage||plac=please|g
 sagacious||wise and showing good judgment|The sagacious elder settled the dispute.|wise|foolish||sag=wise|g
-trepidation||fear about something that might happen|We opened the letter with trepidation.|dread|calm||trepid=alarmed|b
+trepidation||fear about something that might happen|We opened the letter with trepidation.|dread|calm||trepid=alarmed|b|n
 
 acumen||the ability to make quick, good judgments|Her business acumen saved the company.|shrewdness|ineptitude||acu=sharp|g
-alacrity||cheerful readiness to act|He accepted the invitation with alacrity.|eagerness|reluctance|||g
+alacrity||cheerful readiness to act|He accepted the invitation with alacrity.|eagerness|reluctance|||g|n
 apathy||a lack of interest or feeling|Voter apathy led to a low turnout.|indifference|enthusiasm||path=feeling|b
 arduous||requiring great effort|The climb was long and arduous.|grueling|effortless|||n
 frugal||careful about spending money or food|Her frugal habits helped her save.|thrifty|wasteful|||g
@@ -55,7 +55,7 @@ elicit||to draw out a response from someone|The joke failed to elicit a smile.|e
 enumerate||to name things one by one|Let me enumerate the reasons.|list|||numer=number|n
 exonerate||to officially clear someone of blame|New evidence helped exonerate the suspect.|absolve|convict||oner=burden|g
 extol||to praise very highly|Reviewers extol the author's imagination.|laud|criticize|||g
-fervor||intense and passionate feeling|She campaigned with great fervor.|passion|coolness||ferv=boil|g
+fervor||intense and passionate feeling|She campaigned with great fervor.|passion|coolness||ferv=boil|g|n
 gratuitous||done without good reason and not needed|The film was full of gratuitous noise.|unwarranted|justified|||b
 haughty||proud in a way that looks down on others|The haughty prince ignored the villagers.|arrogant|humble|||b
 immutable||never changing|The speed of light is treated as immutable.|unalterable|changeable||mut=change|n

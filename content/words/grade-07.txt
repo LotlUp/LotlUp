@@ -16,7 +16,7 @@ notorious||famous for something bad|The road is notorious for accidents.|infamou
 objective||based on facts rather than feelings|Scientists try to remain objective.|impartial|subjective
 resilient||able to recover quickly from trouble|Children are often remarkably resilient.|tough|fragile||re-=back
 
-adversity||serious difficulty or bad luck|The team stayed calm in the face of adversity.|hardship|fortune||ad=against
+adversity||serious difficulty or bad luck|The team stayed calm in the face of adversity.|hardship|fortune||ad=against||n
 chronic||lasting a long time or returning often|He has a chronic cough.|persistent|temporary||chron=time
 deficient||not having enough of something needed|The soil is deficient in iron.|lacking|ample||de-=down
 eloquent||able to speak or write powerfully and well|She gave an eloquent speech.|articulate|tongue-tied||loqu=speak
@@ -28,7 +28,7 @@ obsolete||no longer used because something newer exists|Floppy disks are now obs
 synthesize||to combine parts into a whole|The essay must synthesize three sources.|combine|separate||syn-=together
 
 arbitrary||based on chance or whim rather than reason|The rule seemed completely arbitrary.|random|reasoned||arbitr=judge
-catalyst||something that causes change to happen faster|The protest was a catalyst for reform.|trigger|hindrance||cata-=down
+catalyst||something that causes change to happen faster|The protest was a catalyst for reform.|trigger|hindrance||cata-=down||n
 discrepancy||a difference between things that should match|There is a discrepancy in the two totals.|mismatch|agreement||dis-=apart
 exemplary||so good that it serves as a model|Her behavior was exemplary.|outstanding|poor||exempl=example
 innate||natural from birth|Ducklings have an innate ability to swim.|inborn|learned||nat=born
@@ -45,7 +45,7 @@ anonymous||made by someone whose name is not known|The museum received an anonym
 benign||gentle and not harmful|The growth turned out to be benign.|harmless|harmful||ben=good
 chronicle||a record of events in the order they happened|The diary is a chronicle of the voyage.|account|||chron=time
 concede||to admit that something is true, often unwillingly|He had to concede that she was right.|admit|deny
-consensus||general agreement among a group|The committee reached a consensus.|agreement|disagreement||con=together
+consensus||general agreement among a group|The committee reached a consensus.|agreement|disagreement||con=together||n
 composure||a calm state of mind|She kept her composure during the speech.|poise|panic
 dormant||not active for a period of time|The volcano has been dormant for centuries.|inactive|active||dorm=sleep
 
