@@ -37,3 +37,36 @@ landmark||an easy-to-see object that helps you find your way|The clock tower is 
 reveal||to make something known or seen|The curtain rose to reveal the stage.|uncover|conceal
 solitary||alone, without others|A solitary tree stood in the field.|lone|crowded
 triumph||a great victory or success|Winning the final was a triumph.|victory|defeat
+
+abandon||to leave something behind and not return|The sailors had to abandon the sinking ship.|desert|keep
+capable||able to do something well|She is capable of finishing the job alone.|competent|unable
+community||the people who live or work in the same area|Our community built a new playground.|neighborhood|
+conflict||a serious disagreement|The two friends solved their conflict calmly.|clash|agreement
+construct||to build something|Workers will construct a new bridge.|build|demolish
+portion||a part of a larger whole|I saved a portion of my lunch.|share|whole
+courteous||polite and showing good manners|A courteous driver waved us through.|mannerly|rude
+debate||a discussion where people argue different sides|The class held a debate about homework.|discussion|
+merge||to join together into one|The two small streams merge near the mill.|unite|divide
+drought||a long time with little or no rain|The drought dried up the pond.|dryness|flood
+
+durable||able to last a long time without wearing out|Canvas is a durable cloth.|long-lasting|fragile
+effort||hard work used to do something|With some effort, we moved the sofa.|exertion|
+expand||to make or become larger|The shop will expand next year.|enlarge|shrink
+glimpse||a very quick look|I caught a glimpse of a deer.|peek|
+habitat||the natural home of a plant or animal|A pond is a good habitat for frogs.|environment|
+jubilant||full of great joy|The jubilant fans filled the street.|joyful|miserable
+loyal||faithful to a friend or group|A loyal friend stands by you.|faithful|disloyal
+obtain||to get something|You can obtain a library card today.|get|lose
+preserve||to keep something safe from harm or decay|We want to preserve the old forest.|conserve|destroy
+recognize||to know someone or something you have seen before|I did not recognize you with short hair.|identify|
+
+rigid||stiff and not able to bend|The frame is made of rigid plastic.|stiff|flexible
+sincere||honest and meaning what you say|He gave a sincere apology.|heartfelt|fake
+summarize||to tell the main points briefly|Summarize the story in two sentences.|recap|
+vast||very large in size or amount|A vast desert lay before them.|enormous|tiny
+wilderness||a wild area where few or no people live|They hiked deep into the wilderness.|wild|city
+schedule||a plan that shows when things will happen|The schedule says gym is at noon.|timetable|
+predator||an animal that hunts other animals for food|The hawk is a skilled predator.|hunter|prey
+arid||very dry with little rain|Cacti grow well in arid land.|parched|humid
+survive||to stay alive through danger or hardship|Camels can survive for days without water.|live|perish
+immigrant||a person who moves to a new country to live|My grandmother was an immigrant from Peru.|newcomer|native

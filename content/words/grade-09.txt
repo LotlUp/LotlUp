@@ -5,11 +5,11 @@
 # reviewed_by:
 # reviewed_at:
 # word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
-altruistic||caring about others' good more than your own|Her altruistic act saved the shelter.|selfless|selfish||alter=other|g
+altruistic||caring about others' good more than your own|Her altruistic act saved the shelter.|selfless|selfish||altru=other|g
 candor||open honesty|I admire your candor.|frankness|deceit||cand=white|g
 complacent||so satisfied that you stop trying or noticing danger|Winning early made the team complacent.|smug|vigilant||plac=please|b
 diplomatic||tactful in dealing with people|He gave a diplomatic reply to the critic.|tactful|blunt|||g
-emulate||to try to equal or copy someone you admire|Young players emulate their heroes.|imitate|||aemul=rival|g
+emulate||to try to equal or copy someone you admire|Young players emulate their heroes.|imitate|||emul=rival|g
 frivolous||not serious or worth much attention|The court dismissed the frivolous claim.|trivial|serious|||b
 meander||to follow a winding course|Rivers meander across the plain.|wind|||||n
 pragmatic||dealing with things in a practical way|We need a pragmatic solution.|practical|idealistic||pragma=deed|g
@@ -23,7 +23,7 @@ deleterious||harmful|Lack of sleep has deleterious effects.|damaging|beneficial|
 exuberant||full of lively energy and joy|The exuberant puppy bounced around the room.|ebullient|subdued||ex-=out|g
 hackneyed||used so often that it has lost its force|Avoid hackneyed phrases in your essay.|clichéd|fresh|||b
 impede||to slow or block progress|Mud will impede the hikers.|hinder|assist||ped=foot|b
-lethargic||sluggish and without energy|The heat made everyone lethargic.|listless|energetic||lethe=forgetting|b
+lethargic||sluggish and without energy|The heat made everyone lethargic.|listless|energetic||leth=forgetting|b
 novel||new and unusual|They tried a novel approach to the problem.|original|familiar||nov=new|g
 verbose||using more words than needed|The verbose report could be half as long.|wordy|concise||verb=word|b
 
@@ -37,3 +37,36 @@ insipid||lacking flavor or interest|The soup was thin and insipid.|bland|flavorf
 placate||to calm someone who is angry|A sincere apology may placate him.|appease|enrage||plac=please|g
 sagacious||wise and showing good judgment|The sagacious elder settled the dispute.|wise|foolish||sag=wise|g
 trepidation||fear about something that might happen|We opened the letter with trepidation.|dread|calm||trepid=alarmed|b
+
+acumen||the ability to make quick, good judgments|Her business acumen saved the company.|shrewdness|ineptitude||acu=sharp|g
+alacrity||cheerful readiness to act|He accepted the invitation with alacrity.|eagerness|reluctance|||g
+apathy||a lack of interest or feeling|Voter apathy led to a low turnout.|indifference|enthusiasm||path=feeling|b
+arduous||requiring great effort|The climb was long and arduous.|grueling|effortless|||n
+frugal||careful about spending money or food|Her frugal habits helped her save.|thrifty|wasteful|||g
+caustic||bitterly sarcastic or able to burn|His caustic remark hurt her feelings.|biting|gentle||caust=burn|b
+conciliatory||intended to make peace and reduce anger|She spoke in a conciliatory tone.|appeasing|antagonistic|||g
+convoluted||very complicated and hard to follow|The plot was too convoluted to explain.|tangled|simple||volu=roll|b
+debacle||a complete and embarrassing failure|The launch turned into a debacle.|fiasco|success|||b
+diffident||shy and lacking confidence|The diffident speaker avoided eye contact.|timid|confident||fid=trust|n
+
+discern||to notice or tell apart with careful thought|I could barely discern a shape in the fog.|detect|overlook||cern=separate|n
+eclectic||drawing from many different sources|Her eclectic taste ranges from jazz to folk.|varied|uniform|||n
+elicit||to draw out a response from someone|The joke failed to elicit a smile.|evoke|suppress|||n
+enumerate||to name things one by one|Let me enumerate the reasons.|list|||numer=number|n
+exonerate||to officially clear someone of blame|New evidence helped exonerate the suspect.|absolve|convict||oner=burden|g
+extol||to praise very highly|Reviewers extol the author's imagination.|laud|criticize|||g
+fervor||intense and passionate feeling|She campaigned with great fervor.|passion|coolness||ferv=boil|g
+gratuitous||done without good reason and not needed|The film was full of gratuitous noise.|unwarranted|justified|||b
+haughty||proud in a way that looks down on others|The haughty prince ignored the villagers.|arrogant|humble|||b
+immutable||never changing|The speed of light is treated as immutable.|unalterable|changeable||mut=change|n
+
+incessant||continuing without stopping|The incessant drip kept us awake.|unceasing|intermittent|||b
+innocuous||not likely to harm or offend|It seemed an innocuous question.|harmless|harmful||noc=harm|n
+lavish||very generous or expensive|They threw a lavish wedding feast.|sumptuous|meager|||n
+tacit||understood without being said|They had a tacit agreement.|unspoken|explicit||tac=silent|n
+nefarious||extremely wicked|The villain had a nefarious scheme.|villainous|virtuous|||b
+ostracize||to shut someone out of a group on purpose|It is cruel to ostracize a new student.|shun|welcome|||b
+palpable||so strong that it can almost be felt|The tension in the hall was palpable.|tangible|imperceptible||palp=touch|n
+pensive||deeply or seriously thoughtful|He gazed out the window in a pensive mood.|reflective|carefree||pens=weigh|n
+quell||to put an end to something by force or calm|The mayor tried to quell the rumors.|suppress|incite|||n
+wistful||feeling a gentle, sad longing|He gave a wistful smile at the old photo.|yearning|content|||n

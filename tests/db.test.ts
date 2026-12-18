@@ -155,15 +155,16 @@ describe('lessons', () => {
   })
   it('unlocks the next unit at 80% mastered, then the next level', async () => {
     const { uid, learner } = await placed(4)
+    const units = (await one(db, 'select max(unit)::int as n from app.words where grade = 4')).n
     let ups = 0, levelUp = false
-    for (let i = 0; i < 60 && !levelUp; i++) {
+    for (let i = 0; i < units * 20 && !levelUp; i++) {
       const end = await play(uid, learner, await call(db, uid, 'start_lesson', { p_learner: learner }))
       if (end.summary.unit_up) ups++
       levelUp = end.summary.level_up
     }
-    expect(ups).toBe(2)
+    expect(ups).toBe(units - 1)
     expect((await call(db, uid, 'get_home', { p_learner: learner })).level).toBe(5)
-  }, 30_000)
+  }, 90_000)
   it('can build every question type at every grade', async () => {
     const rows = await db.query<{ id: string; t: string }>('select w.id, t from app.words w, unnest(app.types_for(w)) t')
     expect(rows.rows.length).toBeGreaterThan(1000)

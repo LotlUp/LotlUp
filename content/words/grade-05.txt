@@ -37,3 +37,36 @@ prosper||to succeed, often with money or health|The town began to prosper after 
 restore||to bring back to how it was before|Workers will restore the old painting.|renew|damage
 tedious||long and boring|Sorting the screws was a tedious job.|dull|exciting
 vulnerable||able to be easily hurt|Young turtles are vulnerable to birds.|exposed|protected
+
+acquire||to come to own or have something|The museum hopes to acquire the painting.|gain|forfeit
+allocate||to set something aside for a certain use|We allocate an hour each day to reading.|assign|withhold
+boundary||a line that marks where one area ends|The river forms the boundary between the farms.|border|
+clarify||to make something easier to understand|Can you clarify the last instruction?|explain|confuse
+collaborate||to work together on a task|The two classes will collaborate on a mural.|partner|
+comprehend||to understand fully|It took me a while to comprehend the rules.|grasp|misunderstand
+consecutive||following one after another without a break|It rained for five consecutive days.|successive|scattered
+crucial||extremely important|Timing is crucial in a relay race.|vital|trivial
+deteriorate||to become worse over time|The old roof will deteriorate without repairs.|worsen|improve
+emphasize||to give special importance to something|The coach will emphasize teamwork.|stress|downplay
+
+estimate||to make a careful guess about an amount|Estimate how many beans are in the jar.|guess|
+evaluate||to judge the value or quality of something|The judges will evaluate each project.|assess|
+excavate||to dig out and remove earth|Scientists excavate the site for fossils.|unearth|bury
+fatigue||extreme tiredness|Fatigue set in after the long march.|exhaustion|energy
+hinder||to make it harder for something to happen|Heavy snow may hinder the rescue.|obstruct|assist
+isolate||to keep something apart from others|The nurse will isolate the sick patient.|separate|connect
+justify||to give a good reason for something|Can you justify your answer?|defend|
+lenient||not strict when punishing or judging|The referee was lenient with the new players.|forgiving|strict
+navigate||to find the way from one place to another|Sailors used stars to navigate.|steer|
+negotiate||to talk in order to reach an agreement|The leaders met to negotiate peace.|bargain|
+
+omit||to leave something out|Do not omit your name from the form.|exclude|include
+prohibit||to officially forbid something|The rules prohibit running in the hall.|ban|permit
+resemble||to look like someone or something|You resemble your older sister.|mirror|differ
+simulate||to imitate how something works or feels|The machine can simulate a space flight.|mimic|
+spontaneous||done suddenly without planning|They broke into spontaneous applause.|unplanned|planned
+fascinate||to hold someone's strong interest|Volcanoes fascinate my little brother.|captivate|bore
+verify||to check that something is true|Please verify the date before you print.|confirm|disprove
+wary||careful because something might be dangerous|The deer was wary of the hikers.|cautious|trusting
+expedition||a journey made for a special purpose|The team planned an expedition to the pole.|voyage|
+consistent||acting or happening the same way every time|Her consistent practice paid off.|steady|erratic
