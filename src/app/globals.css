@@ -189,3 +189,16 @@ body {
   outline: 3px solid var(--color-focus);
   outline-offset: 2px;
 }
+
+/* Text buttons and stand-alone text links are tapped by children: give them a full-size target.
+   Links inside a sentence stay inline. */
+button.underline:not(.absolute), a.underline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+}
+p a.underline {
+  display: inline;
+  min-height: 0;
+}
