@@ -39,7 +39,7 @@ export async function proxy(request: NextRequest) {
   }
   if (!signedIn && !isPublic(pathname)) return to(`/login?${dead ? 'expired=1&' : ''}next=${encodeURIComponent(pathname + search)}`)
   // Signed-in learners skip the landing page and the sign-in/sign-up screens.
-  if (signedIn && ['/', '/login', '/signup'].includes(pathname)) return to(safeNext(searchParams.get('next')))
+  if (signedIn && ['/', '/start', '/login', '/signup'].includes(pathname)) return to(safeNext(searchParams.get('next')))
   return response
 }
 

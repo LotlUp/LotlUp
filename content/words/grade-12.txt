@@ -1,0 +1,39 @@
+# grade: 12
+# status: draft
+# source: AI-drafted (Claude)
+# license: original
+# reviewed_by:
+# reviewed_at:
+# word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
+apocryphal||widely told but probably not true|The story about his first words is likely apocryphal.|doubtful|authentic||apo-=away|n
+ascetic||living with strict self-denial|He followed an ascetic routine of work and fasting.|austere|indulgent||asket=exercise|n
+egregious||shockingly bad|The report contained an egregious error.|glaring|minor||e-=out|b
+equanimity||calmness under stress|She received the news with equanimity.|composure|agitation||equ=even|g
+hegemony||dominance of one group over others|The empire's hegemony lasted a century.|dominance|||hegemon=leader|n
+inchoate||only just begun and not fully formed|The plan was still inchoate.|rudimentary|developed||in-=in|n
+paucity||too small an amount|A paucity of data limits the study.|scarcity|abundance||pauc=few|b
+prevaricate||to avoid telling the truth directly|Do not prevaricate; answer the question.|evade|||varic=straddle|b
+solipsistic||concerned only with oneself|The memoir feels narrow and solipsistic.|self-absorbed|||sol=alone|b
+vitiate||to spoil or weaken the quality of something|One flaw can vitiate the whole argument.|impair|improve||viti=fault|b
+
+antediluvian||extremely old-fashioned|The office still uses antediluvian equipment.|archaic|modern||ante-=before|b
+calumny||a false statement made to damage someone|The candidate denounced the calumny.|slander|praise||calumni=false accusation|b
+desultory||lacking purpose or a clear plan|They made desultory conversation while waiting.|aimless|focused||de-=down|b
+indefatigable||never seeming to tire|The indefatigable volunteer worked all night.|tireless|weary||in-=not|g
+lugubrious||looking or sounding very sad|A lugubrious tune played on the radio.|mournful|cheerful||lug=mourn|b
+maudlin||sentimental in a tearful, silly way|The speech turned maudlin at the end.|mawkish|||||b
+pellucid||very clear in meaning or appearance|Her pellucid prose makes hard ideas simple.|transparent|opaque||per-=through|g
+pusillanimous||showing a lack of courage|The pusillanimous leader avoided every decision.|timid|courageous||anim=spirit|b
+serendipity||finding something good by chance|Finding that café was pure serendipity.|luck|misfortune|||g
+truculent||quick to argue or fight|The truculent teenager glared at everyone.|defiant|agreeable||truc=fierce|b
+
+bowdlerize||to remove parts of a text considered offensive|Editors used to bowdlerize classic plays.|censor|||-ize=to make|n
+circumlocution||using many words to avoid saying something directly|His circumlocution confused the audience.|wordiness|directness||loqu=speak|b
+excoriate||to criticize very harshly|Critics will excoriate the sequel.|denounce|praise||cor=skin|b
+impecunious||having little or no money|The impecunious artist traded paintings for meals.|poor|wealthy||pecu=money|n
+jejune||simplistic and dull|The essay offered only jejune observations.|naive|sophisticated||jejun=fasting|b
+obstreperous||noisy and difficult to control|The obstreperous crowd ignored the officials.|unruly|docile||strep=noise|b
+perfidious||disloyal and untrustworthy|The perfidious ally changed sides.|treacherous|loyal||fid=faith|b
+quiescent||quiet and inactive for a time|The volcano has been quiescent for decades.|dormant|active||quies=rest|n
+supercilious||behaving as if others are beneath you|He gave a supercilious smile.|haughty|humble||super-=above|b
+tendentious||promoting a particular point of view|The documentary was criticized as tendentious.|partisan|impartial||tend=stretch|b

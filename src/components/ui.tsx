@@ -24,26 +24,11 @@ export function ProgressBar({ value, max, label }: { value: number; max: number;
   )
 }
 
-/** Daily-goal ring (decorative: the number beside it carries the value). */
-export function GoalRing({ value, goal, size = 40 }: { value: number; goal: number; size?: number }) {
-  const r = 16, c = 2 * Math.PI * r, f = Math.min(1, value / goal)
-  return (
-    <svg width={size} height={size} viewBox="0 0 40 40" aria-hidden>
-      <circle cx="20" cy="20" r={r} fill="none" strokeWidth="5" className="stroke-track" />
-      <circle cx="20" cy="20" r={r} fill="none" strokeWidth="5" strokeLinecap="round" className="stroke-ring-progress"
-        strokeDasharray={c} strokeDashoffset={c * (1 - f)} transform="rotate(-90 20 20)" />
-    </svg>
-  )
-}
-
 export const Check = ({ className = '' }: { className?: string }) => (
   <svg viewBox="0 0 24 24" className={className} aria-hidden fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
 )
 export const XIcon = ({ className = '' }: { className?: string }) => (
   <svg viewBox="0 0 24 24" className={className} aria-hidden fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round"><path d="M6 6l12 12M18 6L6 18" /></svg>
-)
-export const Lock = ({ className = '' }: { className?: string }) => (
-  <svg viewBox="0 0 24 24" className={className} aria-hidden fill="currentColor"><path d="M7 10V8a5 5 0 0110 0v2h1a1 1 0 011 1v9a1 1 0 01-1 1H6a1 1 0 01-1-1v-9a1 1 0 011-1h1zm2 0h6V8a3 3 0 00-6 0v2z" /></svg>
 )
 export const Flame = ({ className = '' }: { className?: string }) => (
   <svg viewBox="0 0 24 24" className={className} aria-hidden fill="currentColor"><path d="M12 2c1 4 5 5.5 5 11a5 5 0 01-10 0c0-2.5 1.2-4 2.5-5 0 2 1 3 2 3 0-3-1.5-5.5.5-9z" /></svg>
@@ -65,3 +50,8 @@ export function Alert({ title, children }: { title: string; children?: ReactNode
     </div>
   )
 }
+
+export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
+  return <section className={`rounded-2xl border-2 border-border bg-surface p-4 ${className}`}>{children}</section>
+}
+export const linkButton = 'grid min-h-12 place-items-center rounded-xl px-5 text-center font-semibold uppercase tracking-wide'

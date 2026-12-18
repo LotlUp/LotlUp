@@ -2,16 +2,15 @@ import { describe, expect, it } from 'vitest'
 import { authMessage, cooldownLeft, isPublic, normalizeEmail, safeNext } from '../src/lib/auth'
 
 describe('route rules', () => {
-  it('keeps only the landing, onboarding and account screens public', () => {
-    for (const p of ['/', '/onboarding', '/signup', '/verify', '/login', '/forgot', '/legal/terms']) expect(isPublic(p), p).toBe(true)
-    for (const p of ['/learn', '/start', '/session/abc', '/practice', '/mock', '/mock/1', '/leaderboards', '/quests', '/shop',
-      '/profile', '/progress', '/account', '/settings', '/help', '/admin', '/loginx']) expect(isPublic(p), p).toBe(false)
+  it('keeps only the landing, age, account, legal and help screens public', () => {
+    for (const p of ['/', '/start', '/signup', '/verify', '/login', '/forgot', '/legal/terms', '/help']) expect(isPublic(p), p).toBe(true)
+    for (const p of ['/learn', '/lesson', '/profiles', '/grownups', '/teach', '/shop', '/league', '/loginx']) expect(isPublic(p), p).toBe(false)
   })
 
   it('only returns to internal app pages after signing in', () => {
-    expect(safeNext('/practice?x=1')).toBe('/practice?x=1')
+    expect(safeNext('/learn?x=1')).toBe('/learn?x=1')
     for (const bad of [null, '', 'https://evil.example', '//evil.example', '/\\evil.example', 'javascript:alert(1)', '/learn\r\nX: y', '/\t/evil.example', '/\n/evil.example', '/\\/evil.example',
-      '/login', '/signup', '/verify', '/forgot']) expect(safeNext(bad), String(bad)).toBe('/learn')
+      '/login', '/signup', '/verify', '/forgot']) expect(safeNext(bad), String(bad)).toBe('/profiles')
   })
 })
 

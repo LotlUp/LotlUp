@@ -46,7 +46,7 @@ export default function Forgot() {
     const { error } = await supabase().auth.verifyOtp({ email: normalizeEmail(email), token: code.trim(), type: 'recovery' })
     const result = error ? { error } : await supabase().auth.updateUser({ password: pw })
     if (result.error) { setError(authMessage(result.error)); setBusy(false); return }
-    router.replace('/learn')
+    router.replace('/profiles')
   }
 
   const back = <Link href="/login" className="underline">Back to log in</Link>

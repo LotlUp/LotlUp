@@ -1,31 +1,35 @@
 'use client'
-import { useEffect, useState } from 'react'
-import { QuestList, type Quest } from '@/components/Quests'
-import { Alert, Screen } from '@/components/ui'
-import { CURRENCY } from '@/lib/config'
-import { nextMidnight, timeLeft, utcDate } from '@/lib/dates'
-import { requireUser, rpc } from '@/lib/supabase'
+import { useState } from 'react'
+import { useLearner } from '@/components/Learner'
+import { Alert, Button, Card, ProgressBar, Screen } from '@/components/ui'
+import { nextMidnight, timeLeft } from '@/lib/dates'
+import { rpc } from '@/lib/supabase'
 
-type Weekly = { week_end: string; quests: Quest[] }
+const TEXT: Record<string, (n: number) => string> = {
+  lesson: (n) => `Finish ${n} lesson`, correct: (n) => `Get ${n} answers right`, review: (n) => `Review ${n} words`,
+}
 
-export default function QuestsPage() {
-  const [daily, setDaily] = useState<Quest[] | null>(null)
-  const [weekly, setWeekly] = useState<Weekly | null>(null)
+export default function Quests() {
+  const { id, home, refresh } = useLearner()
   const [error, setError] = useState('')
-
-  useEffect(() => {
-    requireUser().then(() => Promise.all([rpc<Quest[]>('get_quests'), rpc<Weekly>('get_weekly_quests')]))
-      .then(([d, w]) => { setDaily(d); setWeekly(w) }).catch((e) => setError(e.message))
-  }, [])
-
-  if (error) return <Screen wide><Alert title="Couldn’t load quests">{error}</Alert></Screen>
-  if (!daily || !weekly) return <Screen wide><p aria-live="polite">Loading…</p></Screen>
+  async function claim(code: string) {
+    setError('')
+    try { await rpc('claim_quest', { p_learner: id, p_code: code }) } catch (e) { setError((e as Error).message) }
+    await refresh()
+  }
   return (
-    <Screen wide className="space-y-4">
-      <h1 className="text-2xl font-bold">Quests</h1>
-      <p className="text-text-muted">Finish quests to open their chests: {CURRENCY} for the shop, plus 5 bonus points for each daily quest.</p>
-      <QuestList quests={daily} reward={5} note={`Resets in ${timeLeft(nextMidnight())}`} />
-      <QuestList quests={weekly.quests} title="Weekly quests" id="weekly" reward={30} note={`Resets in ${timeLeft(utcDate(weekly.week_end))}`} />
+    <Screen className="space-y-3">
+      <h1 className="text-2xl font-bold">Today’s quests</h1>
+      <p className="text-text-muted">New quests in {timeLeft(nextMidnight())}.</p>
+      {error && <Alert title="Couldn’t collect">{error}</Alert>}
+      {home.quests.map((q) => (
+        <Card key={q.code} className="space-y-2">
+          <div className="flex justify-between gap-2 font-semibold"><span>{TEXT[q.code]?.(q.goal) ?? q.code}</span><span>🪙 {q.coins}</span></div>
+          <ProgressBar value={q.have} max={q.goal} label={TEXT[q.code]?.(q.goal) ?? q.code} />
+          <p className="text-sm text-text-muted">{q.have} of {q.goal}</p>
+          {q.claimed ? <p className="font-semibold">✓ Collected</p> : q.have >= q.goal && <Button variant="success" className="w-full" onClick={() => claim(q.code)}>Collect</Button>}
+        </Card>
+      ))}
     </Screen>
   )
 }

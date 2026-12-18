@@ -1,0 +1,39 @@
+# grade: 1
+# status: draft
+# source: AI-drafted (Claude)
+# license: original
+# reviewed_by:
+# reviewed_at:
+# word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
+rocket|🚀|a machine that flies into space|The rocket zoomed into the sky.|||pocket,racket,locket
+island|🏝️|land with water all around it|We sailed to a tiny island.|||highland,icicle,iceland
+garden|🌻|a place where people grow plants|We planted seeds in the garden.|||harden,guard,golden
+bridge|🌉|a road built over water or a gap|The car drove across the bridge.|||fridge,brick,ridge
+castle|🏰|a huge stone home for kings and queens|The queen lives in a castle.|||candle,cattle,cast
+turtle|🐢|a slow animal with a hard shell|The turtle hid inside its shell.|||purple,turkey,title
+rainbow|🌈|an arch of colors in the sky|A rainbow came after the storm.|||raincoat,raindrop,rowboat
+blanket|🛌|a warm cover you use on a bed|I pulled the blanket up to my chin.|||basket,bracket,blank
+pencil|✏️|a tool you use to write or draw|Sharpen your pencil before the test.|||pension,puddle,penny
+window|🪟|an opening with glass that lets light in|The sun shines through the window.|||widow,winter,willow
+
+forest|🌲|a large area covered with trees|Deer live deep in the forest.|||florist,forget,frost
+whisper|🤫|to speak very softly|Please whisper in the library.|||whisker,whistle,wisp
+giant|🧌|someone or something that is very big|A giant pumpkin won the prize.|||gentle,ant,giraffe
+smile|😊|a happy curve of your mouth|Her smile made me feel warm.|||smell,mile,slime
+climb|🧗|to go up using your hands and feet|I like to climb the rope.|||claim,crumb,lime
+family|👨‍👩‍👧|the people who love and care for you|My family eats dinner together.|||famous,funny,fairly
+breakfast|🥞|the first meal of the day|We had pancakes for breakfast.|||breakfront,broadcast,breathless
+sneeze|🤧|a sudden burst of air from your nose|Dust can make you sneeze.|||squeeze,breeze,sleeve
+treasure|💰|gold, jewels or other precious things|The pirates buried their treasure.|||measure,pleasure,trailer
+music|🎵|sounds that make a song|We dance to the music.|||magic,museum,muscle
+
+balloon|🎈|a bag of air or gas that floats|My red balloon floated away.|||baboon,bassoon,blooming
+camp|⛺|to sleep outdoors in a tent|We will camp by the lake.|||lamp,cap,clamp
+dragon|🐉|a make-believe beast that breathes fire|The knight met a friendly dragon.|||wagon,drag,drain
+gift|🎁|a present you give to someone|I wrapped the gift with a bow.|||lift,give,grift
+hungry|🍽️|needing food|I am hungry after playing.|||angry,hurry,hunter
+sleepy|😴|tired and ready for bed|The sleepy puppy yawned.|||sleeve,slippery,steep
+swim|🏊|to move through water with your body|Ducks can swim very well.|||swing,slim,swan
+thunder|⛈️|the loud boom during a storm|The thunder made the windows shake.|||thumb,under,wonder
+farmer|🧑‍🌾|a person who grows food or raises animals|The farmer feeds the hens.|||former,warmer,hammer
+clock|🕒|something that shows the time|The clock says it is three.|||lock,cluck,click

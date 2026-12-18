@@ -4,10 +4,9 @@ import { useRouter } from 'next/navigation'
 import { useState, useSyncExternalStore } from 'react'
 import { AuthCard, Field, PasswordField } from '@/components/AuthCard'
 import { Alert, Button } from '@/components/ui'
-import { pendingInvite } from '@/lib/classInvite'
-import { afterSignIn } from '@/lib/account'
 import { MIN_PASSWORD, authMessage, normalizeEmail } from '@/lib/auth'
-import { savePendingEmail } from '@/lib/onboardingDraft'
+import { savePendingEmail } from '@/lib/email'
+import { pendingAccount } from '@/lib/learner'
 import { supabase } from '@/lib/supabase'
 
 export default function SignUp() {
@@ -20,9 +19,9 @@ export default function SignUp() {
   const pwError = tried && pw.length < MIN_PASSWORD ? `Use at least ${MIN_PASSWORD} characters.` : undefined
 
   const mounted = useSyncExternalStore(() => () => {}, () => true, () => false)
-  const invite = mounted && pendingInvite()
   if (!mounted) return null
-  if (invite && !invite.age) return <AuthCard title="Class registration"><Link href="/invite" className="underline">Return to the age check</Link></AuthCard>
+  // The age question comes before any typing.
+  if (!pendingAccount()) return <AuthCard title="One question first"><Link href="/start" className="text-center font-semibold underline">Start here</Link></AuthCard>
 
   async function submit(e: React.FormEvent) {
     e.preventDefault()
@@ -35,7 +34,7 @@ export default function SignUp() {
     if (error) { setError(authMessage(error)); setBusy(false); return }
     // With email confirmation on there is no session yet: Supabase emailed a 6-digit code. An email that already has an
     // account gets the same screen (Supabase creates nothing and sends nothing), so this form never reveals who signed up.
-    if (data.session) return router.replace(await afterSignIn())
+    if (data.session) return router.replace('/profiles')
     savePendingEmail(address)
     try { sessionStorage.setItem('code-sent-at', String(Date.now())) } catch {}
     router.push('/verify')
@@ -44,8 +43,10 @@ export default function SignUp() {
   return (
     <AuthCard title="Create your account" links={<p>Already have an account? <Link href="/login" className="font-semibold underline">Sign in</Link></p>}>
       <form onSubmit={submit} className="space-y-3">
+        <p className="text-center text-sm text-text-muted">{pendingAccount()?.kind === 'self' ? 'Use your own email.' : 'Use the grown-up’s email.'}</p>
         <Field label="Email" type="email" required autoComplete="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)} />
         <PasswordField autoComplete="new-password" value={pw} onChange={setPw} error={pwError} hint={`At least ${MIN_PASSWORD} characters.`} />
+        <p className="text-center text-sm">By creating an account you agree to the <Link href="/legal/terms" className="underline">terms</Link> and <Link href="/legal/privacy" className="underline">privacy notice</Link>.</p>
         {error && <Alert title="Couldn’t create your account">{error}</Alert>}
         <Button type="submit" className="w-full" disabled={busy}>{busy ? 'Creating…' : 'Create account'}</Button>
       </form>

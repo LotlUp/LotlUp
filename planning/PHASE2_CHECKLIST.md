@@ -21,6 +21,13 @@ Add an item whenever a Phase 1 session creates something legal will need to hand
 - No full birth dates, real names, photos, voice recordings, location, or free text.
 - [ ] Is a preset nickname + avatar on leaderboards OK for under-13s? Option to hide.
 
+## Added in the Phase 1 build
+- [ ] Picture code: stored as a salted hash of three pictures (only 1,728 combinations); it keeps siblings apart, it is
+      not account security. Five wrong tries lock the profile for five minutes.
+- [ ] A time zone is stored per account (for daily streaks).
+- [ ] The age screen remembers an under-13 answer only for the browser tab; decide whether that is enough.
+- [ ] Words are read aloud by the device's speech engine; some browser voices send text to their maker.
+
 ## Third parties
 - [ ] Supabase, Vercel (hosting/analytics off?), TTS vendor, any fonts/CDNs — review each.
 - [ ] No ads, no third-party trackers, no analytics SDKs on child pages.
@@ -29,8 +36,6 @@ Add an item whenever a Phase 1 session creates something legal will need to hand
       Speed Insights off (none are installed).
 - [ ] Fonts: Nunito + Andika via `next/font/google` are downloaded at build time and served from our own domain
       (no runtime request to Google). Both are SIL Open Font License; confirm and keep the notice.
-- [ ] Inherited Desmos calculator (`NEXT_PUBLIC_DESMOS_API_KEY`, SAT math tools) loads a third-party script.
-      Removed with SAT features in Session 2; confirm it's gone.
 - [ ] Supabase Auth emails (6-digit code) are sent by Supabase's default mailer until a custom SMTP provider is
       chosen; review sender, template wording to parents/teens, and the SMTP vendor's terms.
 
@@ -40,11 +45,10 @@ Add an item whenever a Phase 1 session creates something legal will need to hand
 - [ ] Picture set license + attribution (ShareAlike implications if CC BY-SA).
 - [ ] TTS vendor terms (commercial use, children's content).
 - [ ] AI-generated content review records.
-- [ ] Inherited Crimsprint material still in the repo after Session 1: raccoon art (`public/mascot/`, `src/app/icon.png`),
-      SAT question seed (`supabase/seed.sql`, `seed-items.json`), and `reference/crimsprint/`. Confirm all
-      SAT/raccoon content is removed or replaced before launch, and decide whether `reference/` stays in the repo.
-- [ ] Teacher mode (inherited `ClassPilot`) lets any user self-declare as a teacher with no verification. Ties into
-      the school-authorization question above; revisit in the teacher-accounts session.
+- [x] Raccoon art and SAT question seed removed (Phase 1 build). `reference/crimsprint/` is still in the repo: decide.
+- [ ] Teacher accounts let any adult self-declare as a teacher with no verification. Ties into the school-authorization
+      question above.
+- [ ] Word lists are AI-drafted (30 per grade) and unreviewed; keep the review record in each file's header.
 
 ## Other
 - [ ] Terms of service. Accessibility statement.

@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  agentRules: false, // don't let the dev server rewrite AGENTS.md / CLAUDE.md
   cacheComponents: true,
   partialPrefetching: true,
   headers: async () => [{
@@ -9,9 +9,11 @@ const nextConfig: NextConfig = {
     headers: [
       { key: "Content-Security-Policy", value: "frame-ancestors 'none'" },
       { key: "X-Frame-Options", value: "DENY" },
+      { key: "X-Content-Type-Options", value: "nosniff" },
+      { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+      { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
     ],
   }],
-  redirects: async () => [{ source: "/leagues", destination: "/leaderboards", permanent: true }],
   turbopack: {
     rules: {
       "*.css": {

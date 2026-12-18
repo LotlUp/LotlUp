@@ -1,0 +1,39 @@
+# grade: 6
+# status: draft
+# source: AI-drafted (Claude)
+# license: original
+# reviewed_by:
+# reviewed_at:
+# word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
+advocate||to speak in support of an idea or person|Students advocate for a longer lunch break.|support|oppose||ad=toward
+biography||the story of a real person's life written by someone else|I read a biography of a famous astronaut.|life story|||bio=life
+chronological||arranged in the order that things happened|List the events in chronological order.|sequential|random||chron=time
+credible||able to be believed|We need a credible source for the report.|believable|doubtful||cred=believe
+dictate||to say words aloud for someone to write down|The manager will dictate a letter.|recite|||dict=say
+inaudible||impossible to hear|His whisper was inaudible from the back row.|silent|loud||in-=not
+predecessor||a person who held a job before someone else|The new captain thanked her predecessor.|forerunner|successor||pre-=before
+revive||to bring back to life or strength|Water helped revive the drooping plant.|refresh|weaken||viv=live
+transport||to carry from one place to another|Trucks transport goods across the country.|carry|||trans-=across
+versatile||able to be used in many ways|A tarp is a versatile piece of gear.|adaptable|limited||vers=turn
+
+ambiguous||having more than one possible meaning|The note was ambiguous, so we asked again.|unclear|definite||ambi-=both
+benevolent||kind and wanting to help others|A benevolent neighbor paid for the repairs.|generous|cruel||bene-=good
+circumference||the distance around a circle|Measure the circumference of the trunk.|perimeter|||circum-=around
+contradict||to say the opposite of something|The new data contradict the old theory.|oppose|confirm||contra-=against
+exclude||to keep someone or something out|Do not exclude anyone from the game.|omit|include||ex-=out
+interrupt||to break in while something is going on|Please do not interrupt the speaker.|disrupt|continue||inter-=between
+portable||easy to carry around|We packed a portable radio.|movable|fixed||port=carry
+submerge||to put something completely under water|Submerge the eggs in cold water.|sink|raise||sub-=under
+telescope||a tool for seeing distant objects|We viewed Saturn through a telescope.||||tele-=far
+unanimous||agreed on by everyone|The vote to adopt the puppy was unanimous.|united|divided||uni-=one
+
+abrupt||sudden and unexpected|The bus came to an abrupt stop.|sudden|gradual||rupt=break
+autonomy||the freedom to make your own decisions|The club wants more autonomy.|independence|control||auto-=self
+concise||giving information in few words|Write a concise summary.|brief|wordy||con-=thoroughly
+disregard||to pay no attention to something|Never disregard a warning sign.|ignore|heed||dis-=not
+equivalent||equal in value or meaning|One kilometer is equivalent to 1,000 meters.|equal|unequal||equi-=equal
+inevitable||certain to happen|Change is inevitable.|unavoidable|preventable||in-=not
+magnify||to make something look larger|A lens can magnify tiny letters.|enlarge|shrink||magn=great
+monotonous||dull because it never changes|The monotonous hum made me drowsy.|repetitive|varied||mono-=one
+novice||a person who is new at something|Even a novice can learn this recipe.|beginner|expert||nov=new
+scrutinize||to examine very carefully|Inspectors scrutinize every part.|inspect|glance

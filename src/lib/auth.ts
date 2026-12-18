@@ -1,17 +1,17 @@
 // Account rules shared by the proxy and the auth screens (no browser or server APIs here).
 
-/** Pages anyone can open: landing, onboarding (answers stay in the browser), and the account screens. */
+/** Pages anyone can open: landing, age screen, account screens, legal pages and help. */
 export function isPublic(path: string) {
-  return path === '/' || path === '/invite' || ['/onboarding', '/signup', '/verify', '/login', '/forgot', '/legal'].some((p) => path === p || path.startsWith(`${p}/`))
+  return path === '/' || ['/start', '/signup', '/verify', '/login', '/forgot', '/legal', '/help'].some((p) => path === p || path.startsWith(`${p}/`))
 }
 
-/** Where to go after signing in: an internal path only (never another site), otherwise /learn. */
+/** Where to go after signing in: an internal path only (never another site), otherwise the profile picker. */
 export function safeNext(next: string | null | undefined) {
   // Browsers drop tabs and newlines and read "\" as "/", so "/\t/evil.example" is another site: refuse them, then make
   // sure the path really resolves on this origin.
-  if (!next || !next.startsWith('/') || /[\u0000-\u001f\u007f\\]/.test(next)) return '/learn'
-  if (new URL(next, 'https://x.invalid').origin !== 'https://x.invalid') return '/learn'
-  if (isPublic(next.split('?')[0]) && next !== '/onboarding') return '/learn' // never back into the sign-in screens
+  if (!next || !next.startsWith('/') || /[\u0000-\u001f\u007f\\]/.test(next)) return '/profiles'
+  if (new URL(next, 'https://x.invalid').origin !== 'https://x.invalid') return '/profiles'
+  if (isPublic(next.split('?')[0])) return '/profiles' // never back into the sign-in screens
   return next
 }
 

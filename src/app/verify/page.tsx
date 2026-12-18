@@ -4,9 +4,8 @@ import { useRouter } from 'next/navigation'
 import { useEffect, useState, useSyncExternalStore } from 'react'
 import { AuthCard, Field } from '@/components/AuthCard'
 import { Alert, Button } from '@/components/ui'
-import { afterSignIn } from '@/lib/account'
 import { authMessage, cooldownLeft } from '@/lib/auth'
-import { pendingEmail } from '@/lib/onboardingDraft'
+import { pendingEmail } from '@/lib/email'
 import { supabase } from '@/lib/supabase'
 
 const sentAt = () => { try { return Number(sessionStorage.getItem('code-sent-at') ?? 0) } catch { return 0 } }
@@ -34,7 +33,7 @@ export default function Verify() {
     setError('')
     const { error } = await supabase().auth.verifyOtp({ email, token: code.trim(), type: 'signup' })
     if (error) { setError(authMessage(error)); setBusy(false); return }
-    try { router.replace(await afterSignIn()) } catch (e) { setError((e as Error).message); setBusy(false) }
+    router.replace('/profiles')
   }
 
   async function resend() {
@@ -50,7 +49,7 @@ export default function Verify() {
   const mounted = useSyncExternalStore(() => () => {}, () => true, () => false)
   if (!mounted) return <AuthCard title="Check your email"><p aria-live="polite" className="text-center">Loading…</p></AuthCard>
   if (!email) return (
-    <AuthCard title="Verify your email" links={<Link href="/signup" className="font-semibold underline">Create an account</Link>}>
+    <AuthCard title="Verify your email" links={<Link href="/start" className="font-semibold underline">Create an account</Link>}>
       <p className="text-center">Start by creating your account, and we’ll email you a code.</p>
     </AuthCard>
   )

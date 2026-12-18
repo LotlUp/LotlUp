@@ -1,14 +1,13 @@
 'use client'
-import Image from 'next/image'
 import { useId, useState, type ReactNode } from 'react'
-import { brand } from '@/config/brand'
+import { Axolotl } from './Axolotl'
 
 // Sign-in, sign-up, code and reset screens: one narrow centered card, the same on phone and desktop.
 export function AuthCard({ title, children, links }: { title: string; children: ReactNode; links?: ReactNode }) {
   return (
     <main className="mx-auto flex w-full max-w-[380px] flex-1 flex-col justify-center gap-6 px-4 py-10">
       <div className="flex flex-col items-center gap-3 text-center">
-        <Image src="/mascot/raccoon-head.png" alt={`${brand.appName} mascot`} width={72} height={72} priority className="size-18" />
+        <Axolotl size={88} still />
         <h1 className="text-2xl font-bold">{title}</h1>
       </div>
       {children}

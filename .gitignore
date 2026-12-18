@@ -47,3 +47,6 @@ next-env.d.ts
 
 # supabase CLI local state (holds the linked project ref)
 supabase/.temp/
+
+# Draft words for local testing only
+supabase/seed.dev.sql

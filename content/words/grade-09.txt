@@ -1,0 +1,39 @@
+# grade: 9
+# status: draft
+# source: AI-drafted (Claude)
+# license: original
+# reviewed_by:
+# reviewed_at:
+# word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
+altruistic||caring about others' good more than your own|Her altruistic act saved the shelter.|selfless|selfish||alter=other|g
+candor||open honesty|I admire your candor.|frankness|deceit||cand=white|g
+complacent||so satisfied that you stop trying or noticing danger|Winning early made the team complacent.|smug|vigilant||plac=please|b
+diplomatic||tactful in dealing with people|He gave a diplomatic reply to the critic.|tactful|blunt|||g
+emulate||to try to equal or copy someone you admire|Young players emulate their heroes.|imitate|||aemul=rival|g
+frivolous||not serious or worth much attention|The court dismissed the frivolous claim.|trivial|serious|||b
+meander||to follow a winding course|Rivers meander across the plain.|wind|||||n
+pragmatic||dealing with things in a practical way|We need a pragmatic solution.|practical|idealistic||pragma=deed|g
+skeptical||doubting that something is true|Scientists were skeptical of the claim.|doubtful|trusting||skept=examine|n
+zealous||showing great energy for a cause|She is a zealous supporter of the library.|fervent|apathetic||zeal=ardor|n
+
+adamant||refusing to change your mind|He was adamant that he had locked the door.|unyielding|flexible||a-=not|n
+banal||so ordinary that it is boring|The film's banal dialogue lost the audience.|trite|original|||b
+cogent||clear, logical and convincing|She made a cogent case for the change.|persuasive|weak||co-=together|g
+deleterious||harmful|Lack of sleep has deleterious effects.|damaging|beneficial|||b
+exuberant||full of lively energy and joy|The exuberant puppy bounced around the room.|ebullient|subdued||ex-=out|g
+hackneyed||used so often that it has lost its force|Avoid hackneyed phrases in your essay.|clichéd|fresh|||b
+impede||to slow or block progress|Mud will impede the hikers.|hinder|assist||ped=foot|b
+lethargic||sluggish and without energy|The heat made everyone lethargic.|listless|energetic||lethe=forgetting|b
+novel||new and unusual|They tried a novel approach to the problem.|original|familiar||nov=new|g
+verbose||using more words than needed|The verbose report could be half as long.|wordy|concise||verb=word|b
+
+austere||plain and without comfort or decoration|The monks lived in austere rooms.|stark|lavish|||n
+bolster||to support or strengthen|New data bolster the theory.|reinforce|undermine|||g
+capricious||changing suddenly without reason|The capricious weather ruined our plans.|fickle|steady||capr=goat|b
+duplicity||deliberate deception; being two-faced|His duplicity was finally exposed.|deceit|honesty||dupl=double|b
+erudite||having great knowledge from study|The erudite professor quoted from memory.|learned|ignorant||e-=out|g
+fortuitous||happening by lucky chance|A fortuitous meeting led to her first job.|lucky|unfortunate||fort=chance|g
+insipid||lacking flavor or interest|The soup was thin and insipid.|bland|flavorful||in-=not|b
+placate||to calm someone who is angry|A sincere apology may placate him.|appease|enrage||plac=please|g
+sagacious||wise and showing good judgment|The sagacious elder settled the dispute.|wise|foolish||sag=wise|g
+trepidation||fear about something that might happen|We opened the letter with trepidation.|dread|calm||trepid=alarmed|b

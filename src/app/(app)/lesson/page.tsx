@@ -1,0 +1,138 @@
+'use client'
+import Link from 'next/link'
+import { useSearchParams } from 'next/navigation'
+import { Suspense, useEffect, useRef, useState } from 'react'
+import { Axolotl } from '@/components/Axolotl'
+import { useLearner } from '@/components/Learner'
+import { Alert, Button, Check, ProgressBar, Screen, XIcon, linkButton } from '@/components/ui'
+import type { Lesson, Reply } from '@/lib/learner'
+import { soundOn, speak } from '@/lib/speak'
+import { rpc } from '@/lib/supabase'
+
+const emojiOnly = (s: string) => /^[^A-Za-z0-9]+$/.test(s)
+
+function Play() {
+  const { id, home, look, refresh } = useLearner()
+  const mode = useSearchParams().get('mode')
+  const [lesson, setLesson] = useState<Lesson>()
+  const [reply, setReply] = useState<Reply>()
+  const [picked, setPicked] = useState<number>()
+  const [error, setError] = useState('')
+  const heading = useRef<HTMLHeadingElement>(null)
+  const young = home.level <= 3
+
+  // Next keeps hidden pages alive, so each visit starts a fresh lesson and leaving one forgets it.
+  useEffect(() => {
+    let live = true
+    const request = mode === 'placement' ? rpc<Lesson>('start_placement', { p_learner: id }) : rpc<Lesson>('start_lesson', { p_learner: id, p_review: mode === 'review' })
+    request.then((l) => { if (live) setLesson(l) }, (e) => { if (live) setError(e.message) })
+    return () => {
+      live = false
+      setLesson(undefined)
+      setReply(undefined)
+      setPicked(undefined)
+      setError('')
+    }
+  }, [id, mode])
+
+  const q = lesson?.question
+  useEffect(() => {
+    if (q && !reply && soundOn() && q.say) speak(q.say)
+    if (q && !reply) heading.current?.focus()
+  }, [q, reply])
+
+  async function answer(choice: number) {
+    if (!lesson || picked !== undefined) return
+    setPicked(choice)
+    try {
+      const r = await rpc<Reply>('submit_answer', { p_learner: id, p_lesson: lesson.id, p_pos: lesson.pos, p_choice: choice })
+      // The starting check never says right or wrong: it just moves on.
+      if (lesson.kind === 'placement' && !r.summary) { setPicked(undefined); setLesson(r.lesson) } else setReply(r)
+      if (r.summary) void refresh()
+    } catch (e) { setError((e as Error).message); setPicked(undefined) }
+  }
+  function next() {
+    setLesson(reply!.lesson)
+    setReply(undefined)
+    setPicked(undefined)
+  }
+
+  if (error) return (
+    <Screen className="space-y-4">
+      <Alert title="Couldn’t continue">{error}</Alert>
+      <Link href="/learn" className={`${linkButton} border-2 border-border bg-surface`}>Back</Link>
+    </Screen>
+  )
+  if (!lesson) return <Screen><p role="status">Getting your words ready…</p></Screen>
+
+  // Finished: the summary replaces the question once the last answer's feedback is dismissed.
+  const summary = reply?.summary
+  if (summary && (lesson.done || lesson.kind === 'placement')) return (
+    <Screen className="flex flex-col items-center justify-center gap-4 text-center">
+      <Axolotl size={180} color={look.color} outfit={look.outfit} pose="celebrating" />
+      <h1 className="text-3xl font-bold">{summary.placed ? 'All set!' : summary.level_up ? 'Level up!' : summary.unit_up ? 'New unit unlocked!' : 'Lesson complete!'}</h1>
+      {summary.placed ? <p>Your words are ready.</p> : (
+        <ul className="space-y-1 text-lg font-semibold">
+          <li>⭐ {summary.xp} XP</li>
+          <li>🪙 {summary.coins} coins</li>
+          <li>✅ {summary.correct} of {summary.correct + summary.wrong} answers right</li>
+          <li>🔥 {summary.streak} day streak{summary.freeze_used ? ' (a streak freeze saved it)' : ''}</li>
+        </ul>
+      )}
+      <Link href="/learn" className={`${linkButton} w-full bg-primary text-on-primary`}>Keep going</Link>
+    </Screen>
+  )
+  if (!q) return <Screen><Link href="/learn" className={linkButton}>Back</Link></Screen>
+
+  const pictures = q.choices.every(emojiOnly)
+  const long = q.choices.some((c) => c.length > 18)
+  const big = emojiOnly(q.prompt)
+
+  return (
+    <Screen className="flex flex-col gap-5">
+      <div className="flex items-center gap-3">
+        <Link href="/learn" aria-label="Leave the lesson" className="grid size-11 shrink-0 place-items-center rounded-full border-2 border-border bg-surface"><XIcon className="size-4" /></Link>
+        <ProgressBar value={lesson.pos + (reply ? 1 : 0)} max={lesson.kind === 'placement' ? lesson.total : lesson.length} label="Lesson progress" />
+      </div>
+      <div className="flex items-start gap-3">
+        <h1 ref={heading} tabIndex={-1} className={`flex-1 whitespace-pre-line font-word font-bold ${big ? 'text-center text-8xl' : 'text-2xl'}`}>{q.prompt}</h1>
+        {q.say && <button onClick={() => speak(q.say)} aria-label="Hear the question" className="grid size-12 shrink-0 place-items-center rounded-full border-2 border-border bg-surface text-2xl">🔊</button>}
+      </div>
+      <ul className={`grid gap-3 ${long ? 'grid-cols-1' : 'grid-cols-2'}`}>
+        {q.choices.map((c, i) => {
+          const right = reply && i === reply.answer, wrong = reply && i === picked && !right
+          return (
+            <li key={`${lesson.pos}-${i}`} className="relative">
+              <button onClick={() => answer(i)} disabled={picked !== undefined}
+                aria-label={pictures ? `Picture ${i + 1}: ${c}` : undefined}
+                className={`flex w-full items-center justify-center gap-2 rounded-2xl border-4 bg-surface p-4 font-word font-bold ${pictures ? 'min-h-32 text-6xl' : 'min-h-20 text-xl'} ${
+                  right ? 'border-success' : wrong ? 'border-danger' : 'border-border'}`}>
+                {right && <span className="grid size-7 shrink-0 place-items-center rounded-full bg-success text-on-success"><Check className="size-4" /><span className="sr-only">Correct answer:</span></span>}
+                {wrong && <span className="grid size-7 shrink-0 place-items-center rounded-full bg-danger text-on-danger"><XIcon className="size-4" /><span className="sr-only">Your answer, not right:</span></span>}
+                <span>{c}</span>
+              </button>
+              {young && !pictures && <button onClick={() => speak(c)} aria-label={`Hear ${c}`} className="absolute right-1 top-1 grid size-9 place-items-center rounded-full text-lg">🔊</button>}
+            </li>
+          )
+        })}
+      </ul>
+      <div aria-live="polite" className="mt-auto">
+        {reply && (
+          <div className="space-y-3 rounded-2xl border-2 border-border bg-surface p-4">
+            <p className="text-xl font-bold">{reply.correct ? 'Yes! 🎉' : 'Not quite. You’ll see it again.'}</p>
+            {reply.word && (
+              <p><b className="font-word text-lg">{reply.word.emoji} {reply.word.word}</b>: {reply.word.definition}<br /><span className="text-text-muted">{reply.word.sentence}</span></p>
+            )}
+            <Button variant={reply.correct ? 'success' : 'primary'} className="w-full" autoFocus onClick={reply.summary ? () => setLesson(reply.lesson) : next}>
+              {reply.summary ? 'See results' : 'Continue'}
+            </Button>
+          </div>
+        )}
+      </div>
+    </Screen>
+  )
+}
+
+export default function LessonPage() {
+  return <Suspense><Play /></Suspense>
+}

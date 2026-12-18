@@ -1,81 +1,78 @@
 'use client'
-import { useEffect, useState } from 'react'
-import Link from 'next/link'
-import { NavIcon } from '@/components/AppShell'
-import { Alert, Button, Flame, Screen } from '@/components/ui'
-import { CURRENCY } from '@/lib/config'
-import { requireUser, rpc, type Profile } from '@/lib/supabase'
+import { useCallback, useEffect, useState } from 'react'
+import { Axolotl, COLORS } from '@/components/Axolotl'
+import { useLearner } from '@/components/Learner'
+import { Alert, Button, Card, Screen } from '@/components/ui'
+import type { Outfit } from '@/lib/learner'
+import { rpc } from '@/lib/supabase'
 
-// Rules mirror buy_item: freezes max 2 and consumables max 3.
-const POWER_UPS = [
-  { item: 'streak_freeze', name: 'Streak freeze', what: 'Covers one missed day so your streak survives.', icon: <Flame className="size-7" /> },
-  { item: 'mistake_boost', name: 'Mistake boost', what: '+3 mistakes on your next lesson.', icon: <span className="text-2xl font-bold" aria-hidden>+3</span> },
-  { item: 'timer_pass', name: 'Timer pass', what: '+50% time on your next timed drill.', icon: <NavIcon name="practice" className="size-7" /> },
-]
+type Item = { code: string; slot: keyof Outfit | 'freeze'; price: number; owned: boolean }
+type Shop = { coins: number; freezes: number; color: string; outfit: Outfit; items: Item[] }
+const SLOTS = [['hat', 'Hats'], ['face', 'Glasses and masks'], ['neck', 'Neckwear'], ['background', 'Backgrounds']] as const
+const label = (code: string) => code.split('_').reverse().join(' ').replace(/^./, (c) => c.toUpperCase())
+const NAMES: Record<string, string> = { party_hat: 'Party hat', crown_flowers: 'Flower crown', wizard_hat: 'Wizard hat', pirate_hat: 'Pirate hat',
+  round_glasses: 'Round glasses', star_glasses: 'Star glasses', snorkel: 'Snorkel', bow_tie: 'Bow tie', scarf: 'Scarf', medal: 'Medal',
+  bubbles: 'Bubbles', seaweed: 'Seaweed', night_sky: 'Night sky' }
 
 export default function ShopPage() {
-  const [p, setP] = useState<Profile | null>(null)
+  const { id, refresh } = useLearner()
+  const [shop, setShop] = useState<Shop>()
   const [error, setError] = useState('')
-  const [status, setStatus] = useState('')
-  const [busy, setBusy] = useState(false)
-  const [version, setVersion] = useState(0)
+  const load = useCallback(() => rpc<Shop>('get_shop', { p_learner: id }).then(setShop, (e) => setError(e.message)), [id])
+  useEffect(() => { void load() }, [load])
 
-  useEffect(() => {
-    requireUser().then(() => rpc<Profile>('get_profile')).then(setP).catch((e) => setError(e.message))
-  }, [version])
-
-  async function buy(item: string, name: string) {
-    setBusy(true)
+  async function act(fn: string, args: Record<string, unknown>) {
     setError('')
-    try {
-      const left = await rpc<number>('buy_item', { p_item: item })
-      setStatus(`Bought ${name}. ${left} ${CURRENCY} left.`)
-      setVersion((v) => v + 1)
-    } catch (e) { setError((e as Error).message) }
-    setBusy(false)
+    try { await rpc(fn, { p_learner: id, ...args }) } catch (e) { setError((e as Error).message) }
+    await Promise.all([load(), refresh()])
   }
+  if (!shop) return <Screen>{error ? <Alert title="Couldn’t open the shop">{error}</Alert> : <p role="status">Loading…</p>}</Screen>
 
-  if (!p) return <Screen wide>{error ? <Alert title="Couldn’t load the shop">{error}</Alert> : <p aria-live="polite">Loading…</p>}</Screen>
-
-  const held = (item: string) => (item === 'streak_freeze' ? p.freezes : p.inventory[item] ?? 0)
-  const limit = (item: string) => (item === 'streak_freeze' ? 2 : 3)
   return (
-    <Screen wide className="space-y-6">
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h1 className="text-2xl font-bold">Shop</h1>
-        <p className="text-lg font-bold">{p.coins} {CURRENCY}</p>
+    <Screen className="space-y-4">
+      <div className="flex flex-col items-center gap-2">
+        <Axolotl size={200} color={shop.color} outfit={shop.outfit} />
+        <p className="text-xl font-bold">🪙 {shop.coins} coins</p>
+        <p className="text-sm text-text-muted">Coins are earned by learning. Nothing here costs real money.</p>
       </div>
-      <p className="text-text-muted">Earn {CURRENCY} from unit chests and quests. Everything here is bought with {CURRENCY}; there is nothing to buy with real money.</p>
-      {error && <Alert title="Couldn’t buy that">{error}</Alert>}
-      <p role="status" className={status ? 'rounded-xl bg-success p-3 font-semibold text-on-success' : 'sr-only'}>{status}</p>
-
-      <section aria-labelledby="power" className="space-y-3">
-        <h2 id="power" className="text-xl font-bold">Power-ups</h2>
-        <ul className="grid gap-3 sm:grid-cols-3">
-          {POWER_UPS.map((u) => {
-            const price = p.prices[u.item], full = held(u.item) >= limit(u.item)
-            return (
-              <li key={u.item} className="flex flex-col gap-3 rounded-2xl border-2 border-border bg-surface p-4">
-                <span className="grid size-12 place-items-center rounded-xl bg-primary text-on-primary">{u.icon}</span>
-                <div className="flex-1">
-                  <h3 className="font-semibold">{u.name}</h3>
-                  <p className="text-sm text-text-muted">{u.what}</p>
-                  <p className="mt-1 text-sm">{price} {CURRENCY} · you have {held(u.item)} of {limit(u.item)}</p>
-                </div>
-                <Button disabled={busy || full || p.coins < price} onClick={() => buy(u.item, u.name)}>
-                  {full ? 'Full' : p.coins < price ? `Need ${price - p.coins} more` : `${price} ${CURRENCY}`}<span className="sr-only">: {u.name}, {price} {CURRENCY}</span>
-                </Button>
-              </li>
-            )
-          })}
-        </ul>
-      </section>
-
-      <section aria-labelledby="wardrobe" className="space-y-2 rounded-2xl border-2 border-border bg-surface p-4">
-        <h2 id="wardrobe" className="text-xl font-bold">Avatar items</h2>
-        <p className="text-text-muted">Try on clothes and accessories in the dressing room.</p>
-        <Link href="/dressing-room" className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Open dressing room</Link>
-      </section>
+      {error && <Alert title="That didn’t work">{error}</Alert>}
+      <Card>
+        <h2 className="mb-2 font-bold">Color</h2>
+        <div className="flex flex-wrap gap-3">
+          {Object.keys(COLORS).map((c) => (
+            <button key={c} onClick={() => act('set_look', { p_slot: 'color', p_value: c })} aria-pressed={shop.color === c} aria-label={c}
+              className={`size-12 rounded-full border-4 ${shop.color === c ? 'border-text' : 'border-transparent'}`} style={{ background: `var(--${COLORS[c][0]})` }} />
+          ))}
+        </div>
+      </Card>
+      {SLOTS.map(([slot, title]) => (
+        <section key={slot}>
+          <h2 className="mb-2 text-lg font-bold">{title}</h2>
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+            {shop.items.filter((i) => i.slot === slot).map((i) => {
+              const on = shop.outfit[slot] === i.code
+              return (
+                <li key={i.code}>
+                  <Card className="flex h-full flex-col items-center gap-2 text-center">
+                    <Axolotl size={90} color={shop.color} outfit={{ [slot]: i.code }} still label="" />
+                    <p className="font-semibold">{NAMES[i.code] ?? label(i.code)}</p>
+                    {i.owned
+                      ? <Button variant={on ? 'success' : 'secondary'} className="mt-auto w-full" aria-pressed={on} onClick={() => act('set_look', { p_slot: slot, p_value: on ? null : i.code })}>{on ? 'Wearing' : 'Wear'}</Button>
+                      : <Button className="mt-auto w-full" disabled={shop.coins < i.price} onClick={() => act('buy_item', { p_code: i.code })}>🪙 {i.price}</Button>}
+                  </Card>
+                </li>
+              )
+            })}
+          </ul>
+        </section>
+      ))}
+      <Card className="space-y-2">
+        <h2 className="font-bold">❄️ Streak freeze</h2>
+        <p className="text-text-muted">Keeps your streak if you miss one day. You have {shop.freezes} of 2.</p>
+        {shop.items.filter((i) => i.slot === 'freeze').map((i) => (
+          <Button key={i.code} disabled={shop.freezes >= 2 || shop.coins < i.price} onClick={() => act('buy_item', { p_code: i.code })}>Get one for 🪙 {i.price}</Button>
+        ))}
+      </Card>
     </Screen>
   )
 }

@@ -1,0 +1,39 @@
+# grade: 0
+# status: draft
+# source: AI-drafted (Claude)
+# license: original
+# reviewed_by:
+# reviewed_at:
+# word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
+cat|🐱|a small furry pet that says meow|The cat sat on the mat.|||hat,bat,can
+dog|🐶|a pet that barks and wags its tail|My dog likes to run.|||log,dot,dig
+sun|☀️|the bright star that warms the day|The sun is hot today.|||bun,run,sad
+hat|🎩|something you wear on your head|Dad put on a tall hat.|||cat,hot,ham
+bed|🛏️|a soft place where you sleep|I hop into bed at night.|||red,bad,beg
+cup|🥤|something you drink from|The cup is full of juice.|||cap,pup,cut
+fish|🐟|an animal that swims and breathes in water|The fish swims in the pond.|||dish,fist,wish
+ball|⚽|a round thing you kick or throw|Kick the ball to me.|||bell,tall,bull
+tree|🌳|a tall plant with a trunk and leaves|A bird sits in the tree.|||three,tea,free
+milk|🥛|a white drink that comes from cows|I pour milk on my cereal.|||silk,mild,mill
+
+pig|🐷|a farm animal with a curly tail|The pig rolls in the mud.|||big,peg,pin
+bus|🚌|a big vehicle that carries many people|We ride the bus to school.|||bug,bun,us
+egg|🥚|a hen lays this oval thing|I ate an egg for breakfast.|||leg,beg,edge
+bee|🐝|a buzzing insect that makes honey|A bee landed on the flower.|||be,tea,see
+car|🚗|a vehicle with four wheels that a grown-up drives|The car is parked outside.|||jar,cat,far
+moon|🌙|the thing that glows in the night sky|The moon is round tonight.|||spoon,noon,mood
+book|📕|pages with words and pictures to read|Read me the book, please.|||look,cook,boot
+shoe|👟|something you wear on your foot|I lost one shoe.|||blue,show,she
+duck|🦆|a water bird that says quack|The duck paddles across the pond.|||truck,dock,luck
+cake|🎂|a sweet baked treat for birthdays|We had cake at the party.|||lake,cape,bake
+
+frog|🐸|a green animal that hops and croaks|The frog jumped into the water.|||fog,dog,flag
+star|⭐|a tiny light you see in the night sky|I can see one star.|||car,stir,stop
+apple|🍎|a round fruit that grows on trees|She bit into a red apple.|||ample,ankle,April
+house|🏠|a building where a family lives|Our house has a blue door.|||mouse,horse,hose
+rain|🌧️|water drops that fall from clouds|The rain made big puddles.|||train,ran,rein
+bear|🐻|a big furry animal that can growl|The bear sleeps all winter.|||pear,beard,bare
+kite|🪁|a toy that flies in the wind on a string|My kite went very high.|||bite,kit,cute
+drum|🥁|an instrument you tap to make a beat|He bangs the drum loudly.|||drip,plum,gum
+hand|✋|the part of your body with five fingers|Raise your hand to ask.|||sand,band,had
+leaf|🍃|a flat green part of a plant|A leaf fell from the branch.|||leap,lean,loaf

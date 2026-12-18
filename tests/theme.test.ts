@@ -31,8 +31,8 @@ const pairs: [string, string, number][] = [
 ]
 
 describe('theme tokens', () => {
-  it('keeps UI colors in globals.css and avatar illustration colors in the artwork', () => {
-    const colorSources = ['src/app/globals.css', 'src/app/manifest.ts', 'src/components/Avatar.tsx', 'src/lib/avatar.ts']
+  it('keeps UI colors in globals.css', () => {
+    const colorSources = ['src/app/globals.css', 'src/app/manifest.ts', 'src/app/icon.svg']
     const hits = execSync(`grep -rnE "#[0-9A-Fa-f]{3,8}\\b" src --include=*.ts --include=*.tsx --include=*.css || true`, { encoding: 'utf8' })
       .split('\n').filter((l) => l && !colorSources.some((path) => l.startsWith(path + ':')))
     expect(hits).toEqual([])
