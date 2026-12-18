@@ -35,7 +35,7 @@ export default function Landing() {
           Supabase isn’t configured yet. Copy <code>.env.example</code> to <code>.env.local</code>, fill it in, then restart the server.
         </p>
       )}
-      <p className="flex justify-center gap-4 text-sm"><Link href="/legal/privacy" className="underline">Privacy</Link><Link href="/legal/terms" className="underline">Terms</Link><Link href="/help" className="underline">Help</Link></p>
+      <p className="flex flex-wrap justify-center gap-4 text-sm"><Link href="/legal/privacy" className="underline">Privacy</Link><Link href="/legal/terms" className="underline">Terms</Link><Link href="/legal/accessibility" className="underline">Accessibility</Link><Link href="/help" className="underline">Help</Link></p>
     </Screen>
   )
 }
