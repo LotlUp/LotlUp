@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { authMessage, cooldownLeft, isPublic, normalizeEmail, safeNext } from '../src/lib/auth'
+import { authMessage, cooldownLeft, isPublic, normalizeEmail, safeNext, linkArrival } from '../src/lib/auth'
 
 describe('route rules', () => {
   it('keeps only the landing, age, account, legal and help screens public', () => {
@@ -29,5 +29,14 @@ describe('account rules', () => {
     expect(authMessage({ code: 'invalid_credentials', message: 'Invalid login credentials' })).toBe('Email or password is incorrect.')
     expect(authMessage({ code: 'otp_expired', message: 'Token has expired or is invalid' })).toMatch(/wrong or has expired/)
     expect(authMessage({ message: 'Database error: users_email_key for x@y.com' })).toBe('Something went wrong. Please try again.')
+  })
+})
+
+describe('arriving from an email link', () => {
+  it('tells a fresh link, a dead link and an ordinary visit apart', () => {
+    expect(linkArrival('?code=abc123')).toBe('link')
+    expect(linkArrival('?error=access_denied&error_code=otp_expired')).toBe('expired')
+    expect(linkArrival('?next=%2Flearn')).toBeNull()
+    expect(linkArrival('')).toBeNull()
   })
 })

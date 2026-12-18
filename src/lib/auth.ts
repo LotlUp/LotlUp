@@ -21,14 +21,22 @@ export const normalizeEmail = (email: string) => email.trim().toLowerCase()
 export const MIN_PASSWORD = 8 // also set in Supabase Auth, so the server enforces it
 export const RESEND_SECONDS = 60
 
-/** Seconds until another code may be sent. */
+/** What the address says about arriving from a link in one of our emails: a one-time code to redeem, a link that no
+ *  longer works, or neither. */
+export function linkArrival(search: string): 'link' | 'expired' | null {
+  const q = new URLSearchParams(search)
+  if (q.get('error')) return 'expired'
+  return q.get('code') ? 'link' : null
+}
+
+/** Seconds until another email may be sent. */
 export const cooldownLeft = (sentAt: number, now = Date.now()) => Math.max(0, Math.ceil((sentAt + RESEND_SECONDS * 1000 - now) / 1000))
 
 /** Supabase Auth errors in plain words. Sign-in failures never say whether the email has an account. */
 export function authMessage(error: { code?: string; message: string }) {
   switch (error.code) {
     case 'invalid_credentials': return 'Email or password is incorrect.'
-    case 'email_not_confirmed': return 'Verify your email first: we can send you a new code.'
+    case 'email_not_confirmed': return 'Verify your email first: we can send it again.'
     case 'otp_expired':
     case 'invalid_otp': return 'That code is wrong or has expired. Check it, or send a new one.'
     case 'weak_password': return `Choose a stronger password: at least ${MIN_PASSWORD} characters.`

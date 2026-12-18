@@ -4,7 +4,7 @@ import { CODE, PORT, start } from './local-backend.ts'
 
 const appPort = process.env.PORT ?? '3100'
 await start(`http://localhost:${appPort}`)
-console.log(`Local backend on http://127.0.0.1:${PORT}. The email code is always ${CODE}.`)
+console.log(`Local backend on http://127.0.0.1:${PORT}. Email links: http://127.0.0.1:${PORT}/dev/mail (the code is always ${CODE}).`)
 
 const app = spawn('npx', ['next', 'dev', '-p', appPort, '-H', 'localhost'], {
   stdio: 'inherit',

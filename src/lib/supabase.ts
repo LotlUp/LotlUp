@@ -16,15 +16,26 @@ if (typeof window !== 'undefined') {
 }
 
 let client: SupabaseClient | null = null
+let fromResetLink = false // set only by a genuine password-reset link, never by an ordinary sign-in
 /** Browser client. The session lives in cookies, so src/proxy.ts can see it and guard routes. */
 export function supabase(): SupabaseClient {
   if (!configured) throw new Error('Supabase is not configured. Copy .env.example to .env.local and fill it in.')
   if (!client) {
     client = createBrowserClient(url!, key!)
-    client.auth.onAuthStateChange((event) => { if (event === 'SIGNED_OUT') setActiveLearner(null) })
+    client.auth.onAuthStateChange((event) => {
+      if (event === 'SIGNED_OUT') { setActiveLearner(null); fromResetLink = false }
+      if (event === 'PASSWORD_RECOVERY') fromResetLink = true
+    })
   }
   return client
 }
+
+/** True when this visit came from the password-reset email, once the link has been checked. */
+export async function resetLinkArrived() {
+  await supabase().auth.getSession()
+  return fromResetLink
+}
+export const resetLinkUsed = () => { fromResetLink = false }
 
 /** For signed-in pages. Never creates an account: the proxy already sends visitors without one to /login. */
 export async function requireUser(): Promise<User> {
