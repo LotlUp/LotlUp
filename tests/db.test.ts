@@ -169,11 +169,12 @@ describe('lessons', () => {
     const rows = await db.query<{ id: string; t: string }>('select w.id, t from app.words w, unnest(app.types_for(w)) t')
     expect(rows.rows.length).toBeGreaterThan(1000)
     const bad = await db.query(`select w.id, t, q from app.words w, unnest(app.types_for(w)) t, lateral (select app.question(w.id, t) as q) x
-      where (q ->> 'a') is null or jsonb_array_length(q -> 'choices') < 3
+      where (q ->> 'a') is null or jsonb_array_length(q -> 'choices') <> (case when t = 'feel' then 3 else 4 end)
         or (select count(distinct c) from jsonb_array_elements_text(q -> 'choices') c) <> jsonb_array_length(q -> 'choices')
-        or q -> 'choices' @> 'null'`)
+        or q -> 'choices' @> 'null' or coalesce(q ->> 'prompt', '') = ''
+        or (t = 'blank' and strpos(q ->> 'prompt', '_____') = 0)`)
     expect(bad.rows).toEqual([])
-  }, 60_000)
+  }, 240_000)
   it('places a learner lower when they miss and higher when they do not', async () => {
     const low = await parent(6), high = await parent(6)
     const run = async (p: { uid: string; learner: string }, right: boolean) =>
