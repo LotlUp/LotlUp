@@ -35,3 +35,31 @@ describe('wrong answers', () => {
     }
   }, 90_000)
 })
+
+describe('near-identical words', () => {
+  it('are never offered against each other, so there is one right answer', async () => {
+    const db = await freshDb()
+    const words = load().flatMap((f) => f.words)
+    const alike = (a: (typeof words)[number], b: (typeof words)[number]) => a.id !== b.id && a.grade === b.grade &&
+      [[a.synonym, b.synonym], [a.antonym, b.antonym], [a.synonym, b.word], [b.synonym, a.word]].some(([x, y]) => !!x && x === y)
+    let checked = 0
+    for (const w of words.filter((w) => w.grade >= 4)) {
+      const close = words.filter((x) => alike(x, w))
+      if (!close.length) continue
+      const near = new Set(close.flatMap((x) => [x.word, x.synonym]).filter(Boolean))
+      const opposites = new Set(close.map((x) => x.antonym).filter(Boolean))
+      const types = ['definition', 'blank', ...(w.synonym ? ['synonym'] : []), ...(w.antonym ? ['antonym'] : [])]
+      for (const type of types) {
+        const { rows } = await db.query<{ q: { choices: string[]; a: number } }>('select app.question($1, $2) as q', [w.id, type])
+        const { choices, a } = rows[0].q
+        expect(choices, `${w.word} ${type}`).toHaveLength(4)
+        for (const c of choices.filter((_, i) => i !== a)) {
+          if (type !== 'antonym') expect(near.has(c), `${w.word} ${type}: ${c}`).toBe(false) // a synonym is a fair wrong opposite
+          if (type === 'antonym') expect(opposites.has(c), `${w.word} ${type}: ${c}`).toBe(false)
+        }
+      }
+      checked++
+    }
+    expect(checked).toBeGreaterThan(50)
+  }, 120_000)
+})
