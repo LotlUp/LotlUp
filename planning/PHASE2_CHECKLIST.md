@@ -51,5 +51,5 @@ Add an item whenever a Phase 1 session creates something legal will need to hand
 - [ ] Word lists are AI-drafted (about 110 per grade) and unreviewed; keep the review record in each file's header.
 
 ## Other
-- [ ] Terms of service. Accessibility statement.
+- [ ] Terms of service. Accessibility statement (a plain page is at `/legal/accessibility`; audit still to do).
 - [ ] Non-US users: GDPR (child consent ages), UK Age Appropriate Design Code, US state laws.
