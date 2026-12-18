@@ -19,11 +19,11 @@ export default function Landing() {
         <h1 className="text-4xl font-bold">{brand.appName}</h1>
         <p className="text-lg">{brand.tagline}</p>
       </div>
-      <ul className="space-y-2">
-        <li>📚 Short word lessons for kindergarten to grade 12</li>
-        <li>🔁 Words come back just when they are about to be forgotten</li>
-        <li>🎩 Earn coins and dress up {brand.mascotName} the {brand.mascotSpecies}</li>
-        <li>🛡️ No ads, no chat, no in-app purchases</li>
+      <ul className="space-y-2 pl-7 -indent-7 [&_span]:mr-2">
+        <li><span aria-hidden>📚</span>Short word lessons for kindergarten to grade 12</li>
+        <li><span aria-hidden>🔁</span>Words come back just when they are about to be forgotten</li>
+        <li><span aria-hidden>🎩</span>Earn coins and dress up {brand.mascotName} the {brand.mascotSpecies}</li>
+        <li><span aria-hidden>🛡️</span>No ads, no chat, no in-app purchases</li>
       </ul>
       {configured ? (
         <div className="space-y-3">

@@ -4,7 +4,7 @@ import { useRouter } from 'next/navigation'
 import { useCallback, useEffect, useState } from 'react'
 import { Axolotl } from '@/components/Axolotl'
 import { Alert, Button, Card, Screen, linkButton } from '@/components/ui'
-import { ANIMALS, className, gradeName, nickname } from '@/lib/names'
+import { ANIMALS, className, gradeName, nickname, plural } from '@/lib/names'
 import { requireUser, rpc, signOut } from '@/lib/supabase'
 
 type Student = { learner: string; adj: number; animal: number; color: string; level: number; unit: number; last_active: string | null; xp_week: number; mastered: number }
@@ -68,7 +68,7 @@ export default function Teach() {
           <label className="block"><span className="font-semibold">Grade</span>
             <select value={grade} onChange={(e) => setGrade(Number(e.target.value))} className={select}>{Array.from({ length: 13 }, (_, g) => <option key={g} value={g}>{gradeName(g)}</option>)}</select></label>
           <label className="block"><span className="font-semibold">Class animal</span>
-            <select value={name} onChange={(e) => setName(Number(e.target.value))} className={select}>{ANIMALS.map((a, i) => <option key={a} value={i}>{a}s</option>)}</select></label>
+            <select value={name} onChange={(e) => setName(Number(e.target.value))} className={select}>{ANIMALS.map((a, i) => <option key={a} value={i}>{plural(a)}</option>)}</select></label>
           <Button type="submit" className="w-full">Create class</Button>
         </form>
       </Card>

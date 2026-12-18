@@ -1,5 +1,5 @@
 'use client'
-// Keeps children out of the grown-up area: asks for the account password again, for ten minutes at a time.
+// Keeps children out of the grown-up area: asks for the account password on every visit.
 import Link from 'next/link'
 import { useEffect, useState, type ReactNode } from 'react'
 import { authMessage } from '@/lib/auth'
@@ -7,19 +7,16 @@ import { requireUser, supabase } from '@/lib/supabase'
 import { AuthCard, PasswordField } from './AuthCard'
 import { Alert, Button } from './ui'
 
-const KEY = 'grownup-until'
-
 export function PasswordGate({ children }: { children: ReactNode }) {
   const [state, setState] = useState<{ email: string; open: boolean }>()
   const [pw, setPw] = useState('')
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
   useEffect(() => {
-    requireUser().then((u) => {
-      let until = 0
-      try { until = Number(sessionStorage.getItem(KEY)) } catch {}
-      setState({ email: u.email!, open: until > Date.now() })
-    })
+    let live = true
+    requireUser().then((u) => { if (live) setState({ email: u.email!, open: false }) })
+    // Leaving the grown-up area locks it again (Next keeps hidden pages alive, so this is done on the way out).
+    return () => { live = false; setState(undefined); setPw(''); setError('') }
   }, [])
   if (!state) return <AuthCard title="Grown-ups"><p role="status" className="text-center">Loading…</p></AuthCard>
   if (state.open) return children
@@ -30,7 +27,6 @@ export function PasswordGate({ children }: { children: ReactNode }) {
     const { error } = await supabase().auth.signInWithPassword({ email: state!.email, password: pw })
     setBusy(false)
     if (error) return setError(authMessage(error))
-    try { sessionStorage.setItem(KEY, String(Date.now() + 10 * 60_000)) } catch {}
     setState({ ...state!, open: true })
   }
   return (

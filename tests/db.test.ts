@@ -48,6 +48,37 @@ describe('access', () => {
     await expect(db.query('select * from app.words')).rejects.toThrow(/permission denied/)
     await db.exec('reset role')
   })
+  it('pins the search path of every definer function', async () => {
+    const loose = await db.query(`select p.oid::regprocedure::text from pg_proc p join pg_namespace n on n.oid = p.pronamespace
+      where n.nspname in ('public', 'app') and p.prosecdef and not coalesce('search_path=""' = any (p.proconfig), false)`)
+    expect(loose.rows).toEqual([])
+  })
+  it('refuses another family’s profile in every function that takes one', async () => {
+    const a = await placed(), b = await parent()
+    const fns = await db.query<{ name: string; args: string[]; types: string[] }>(`select p.proname as name, p.proargnames as args,
+        array(select format_type(t, null) from unnest(p.proargtypes) with ordinality u(t, i) order by i) as types
+      from pg_proc p join pg_namespace n on n.oid = p.pronamespace where n.nspname = 'public' and 'p_learner' = any (p.proargnames)`)
+    expect(fns.rows.length).toBeGreaterThan(12)
+    const some: Record<string, unknown> = { uuid: crypto.randomUUID(), text: 'x', integer: 0, boolean: false, 'integer[]': [0, 0, 0] }
+    for (const f of fns.rows) {
+      // manage_class is a teacher's call about their own class, checked below.
+      if (f.name === 'manage_class') continue
+      const args = Object.fromEntries(f.args.map((n, i) => [n, n === 'p_learner' ? a.learner : some[f.types[i]]]))
+      await expect(call(db, b.uid, f.name, args), f.name).rejects.toThrow(/profile not found/)
+    }
+  })
+  it('keeps one teacher out of another’s class', async () => {
+    const make = async () => {
+      const uid = await newUser(db)
+      await call(db, uid, 'setup_account', { p_kind: 'teacher' })
+      return uid
+    }
+    const owner = await make(), other = await make()
+    const id = await call<string>(db, owner, 'create_class', { p_grade: 2, p_name: 1 })
+    for (const action of ['delete', 'new_code', 'remove'])
+      await expect(call(db, other, 'manage_class', { p_class: id, p_action: action, p_learner: null }), action).rejects.toThrow()
+    expect(await call(db, other, 'list_classes')).toEqual([])
+  })
   it('keeps one family out of another', async () => {
     const a = await placed(), b = await placed()
     for (const fn of ['get_home', 'start_lesson', 'get_words', 'get_shop', 'get_league', 'delete_learner'])

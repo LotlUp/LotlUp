@@ -44,7 +44,7 @@ create function app.add_league_xp(p_learner uuid, p_xp int) returns void languag
 create function public.submit_answer(p_learner uuid, p_lesson uuid, p_pos int, p_choice int) returns jsonb
 language plpgsql security definer set search_path = '' as $$
 declare l app.learners := app.learner(p_learner); today date := app.today(l.account_id); s app.lessons; q jsonb; w app.words;
-  p app.progress; ok boolean; again boolean; gained int := 0; earned int := 0; nbox int; g int; nq jsonb; low int; top int;
+  p app.progress; ok boolean; again boolean; gained int := 0; earned int := 0; nbox int; g int; nq jsonb; settled int;
   unit_up boolean := false; level_up boolean := false; freeze_used boolean := false; run int; total_words int; good int; reviewed int := 0;
 begin
   select * into s from app.lessons where id = p_lesson and learner_id = l.id for update;
@@ -68,7 +68,7 @@ begin
     select * into p from app.progress where learner_id = l.id and word_id = w.id;
     if not found then
       insert into app.progress (learner_id, word_id, due) values (l.id, w.id, today) returning * into p;
-    elsif p.box > 0 and p.seen > 0 and p.due <= today then
+    elsif not again and p.box > 0 and p.seen > 0 and p.due <= today then
       reviewed := 1;
     end if;
     if ok then
@@ -88,9 +88,10 @@ begin
   run := l.streak;
 
   if s.done and s.kind = 'placement' then
-    select min((e ->> 'g')::int) filter (where not (e ->> 'ok')::boolean), max((e ->> 'g')::int)
-      into low, top from jsonb_array_elements(s.queue) e;
-    g := least(12, l.grade + 1, greatest(0, coalesce(low - 1, top)));
+    -- Where the up-and-down steps settled (the last six questions), so one slip or one lucky guess doesn't decide it.
+    select floor(avg((e ->> 'g')::int))::int into settled
+      from jsonb_array_elements(s.queue) with ordinality q2(e, n) where n > jsonb_array_length(s.queue) - 6;
+    g := least(12, l.grade + 1, greatest(0, settled));
     update app.learners set placed = true, level = g, unit = 1 where id = l.id;
   elsif s.done and s.xp + gained > 0 then
     -- Finish bonuses only for lessons that taught something today, so replaying can't farm coins.

@@ -8,7 +8,7 @@ import { AuthCard } from '@/components/AuthCard'
 import { Axolotl } from '@/components/Axolotl'
 import { NewProfile } from '@/components/NewProfile'
 import { PinPad } from '@/components/PinPad'
-import { Alert, Button, linkButton } from '@/components/ui'
+import { Alert, Button } from '@/components/ui'
 import { clearPending, pendingAccount, setActiveLearner, type Account, type Learner, type Pending } from '@/lib/learner'
 import { nickname } from '@/lib/names'
 import { requireUser, rpc, signOut } from '@/lib/supabase'
@@ -44,7 +44,8 @@ export default function Profiles() {
       if (p) return void setup(p)
       setAccount(null)
     }).catch((e) => live && setError(e.message))
-    return () => { live = false }
+    // Next keeps hidden pages alive: always come back to the list, never to someone's half-typed code.
+    return () => { live = false; setPicked(undefined); setError('') }
   }, [open, setup, attempt])
 
   const out = <button onClick={signOut} className="underline">Sign out</button>
@@ -82,7 +83,7 @@ export default function Profiles() {
       <ul className="grid grid-cols-2 gap-3">
         {account.learners.map((l) => (
           <li key={l.id}>
-            <button onClick={() => (l.has_pin ? setPicked(l) : play(l.id))} className={`${linkButton} w-full justify-items-center border-2 border-border bg-surface py-3 normal-case`}>
+            <button onClick={() => (l.has_pin ? setPicked(l) : play(l.id))} className="grid min-h-12 w-full justify-items-center rounded-xl border-2 border-border bg-surface px-3 py-3 font-semibold">
               <Axolotl size={84} color={l.color} outfit={l.outfit} still label="" />
               <span>{nickname(l.adj, l.animal)}</span>
             </button>

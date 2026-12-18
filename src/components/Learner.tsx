@@ -41,6 +41,8 @@ export function LearnerShell({ children }: { children: ReactNode }) {
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- state is set after the request returns
     void refresh()
+    // Next keeps hidden layouts alive: forget this player on leaving, so the next one never sees their screen.
+    return () => setState(undefined)
   }, [refresh])
 
   if (error) return <Screen><Alert title="Something went wrong">{error}</Alert><Button className="mt-4" onClick={refresh}>Try again</Button></Screen>

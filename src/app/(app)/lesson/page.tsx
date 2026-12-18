@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
-import { Suspense, useCallback, useEffect, useRef, useState } from 'react'
+import { Suspense, useEffect, useRef, useState } from 'react'
 import { Axolotl } from '@/components/Axolotl'
 import { useLearner } from '@/components/Learner'
 import { Alert, Button, Check, ProgressBar, Screen, XIcon, linkButton } from '@/components/ui'
@@ -18,22 +18,22 @@ function Play() {
   const [reply, setReply] = useState<Reply>()
   const [picked, setPicked] = useState<number>()
   const [error, setError] = useState('')
-  const started = useRef(false)
   const heading = useRef<HTMLHeadingElement>(null)
   const young = home.level <= 3
 
-  const start = useCallback(async () => {
-    setError('')
-    try {
-      setLesson(mode === 'placement' ? await rpc<Lesson>('start_placement', { p_learner: id }) : await rpc<Lesson>('start_lesson', { p_learner: id, p_review: mode === 'review' }))
-    } catch (e) { setError((e as Error).message) }
-  }, [id, mode])
+  // Next keeps hidden pages alive, so each visit starts a fresh lesson and leaving one forgets it.
   useEffect(() => {
-    if (started.current) return
-    started.current = true
-
-    void start()
-  }, [start])
+    let live = true
+    const request = mode === 'placement' ? rpc<Lesson>('start_placement', { p_learner: id }) : rpc<Lesson>('start_lesson', { p_learner: id, p_review: mode === 'review' })
+    request.then((l) => { if (live) setLesson(l) }, (e) => { if (live) setError(e.message) })
+    return () => {
+      live = false
+      setLesson(undefined)
+      setReply(undefined)
+      setPicked(undefined)
+      setError('')
+    }
+  }, [id, mode])
 
   const q = lesson?.question
   useEffect(() => {
@@ -75,7 +75,7 @@ function Play() {
         <ul className="space-y-1 text-lg font-semibold">
           <li>⭐ {summary.xp} XP</li>
           <li>🪙 {summary.coins} coins</li>
-          <li>✅ {summary.correct} right{summary.wrong ? `, ${summary.wrong} to practise` : ''}</li>
+          <li>✅ {summary.correct} of {summary.correct + summary.wrong} answers right</li>
           <li>🔥 {summary.streak} day streak{summary.freeze_used ? ' (a streak freeze saved it)' : ''}</li>
         </ul>
       )}
