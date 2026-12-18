@@ -4,6 +4,8 @@ const nextConfig: NextConfig = {
   agentRules: false, // don't let the dev server rewrite AGENTS.md / CLAUDE.md
   cacheComponents: true,
   partialPrefetching: true,
+  // Signed-in screens load their data in the browser, so only check instant navigation where a page asks for it (dev only).
+  experimental: { instantInsights: { validationLevel: "manual-warning" } },
   headers: async () => [{
     source: "/:path*",
     headers: [
