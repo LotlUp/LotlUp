@@ -12,6 +12,19 @@ export type WordFile = { grade: number; approved: boolean; words: Word[] }
 const root = new URL('../content/words/', import.meta.url)
 const feels: Record<string, string> = { g: 'good', b: 'bad', n: 'neutral' }
 const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+// Words that sound the same: offering one as a wrong answer to "which word did you hear?" would be unfair.
+const SAME_SOUND = `ball bawl|bare bear|be bee|beach beech|beat beet|blew blue|board bored|brake break|bury berry|cell sell|cent sent scent|
+creak creek|days daze|dear deer|die dye|eight ate|feat feet|fir fur|flea flee|flour flower|for four fore|freeze frees|gait gate|grate great|
+groan grown|hair hare|heal heel|hear here|heard herd|hole whole|hour our|idle idol|knead need|knight night|knot not|know no|
+made maid|mail male|main mane|meat meet|miner minor|missed mist|new knew|none nun|oar or ore|one won|pail pale|pain pane|pair pear pare|
+pause paws|peace piece|plain plane|pole poll|pray prey|rain reign rein|read reed|right write rite|road rode|root route|rose rows|sail sale|
+sea see|seam seem|sew so sow|sight site cite|soar sore|sole soul|some sum|son sun|stair stare|steal steel|suite sweet|tail tale|tea tee|
+there their|threw through|tide tied|to too two|toe tow|vain vein|waist waste|wait weight|way weigh|weak week|wear where|whale wail|
+which witch|wood would|wring ring|wrap rap|chili chilly|chews choose|flex flecks|raise rays|billed build|brews bruise|guessed guest|
+bread bred|air heir|allowed aloud|feet feat|in inn|peak peek|poor pour|principal principle|profit prophet|real reel|throne thrown|
+wade weighed|warn worn|which witch`.replaceAll('\n', '').split('|').map((g) => g.split(' '))
+const sameSound = (a: string, b: string) => SAME_SOUND.some((g) => g.includes(a.toLowerCase()) && g.includes(b.toLowerCase()))
+
 const has = (text: string, word: string) => new RegExp(`\\b${escapeRe(word)}\\b`, 'i').test(text)
 
 export function parse(text: string, name: string): WordFile {
@@ -35,12 +48,21 @@ export function parse(text: string, name: string): WordFile {
     if (soundList?.some((s) => s.toLowerCase() === word.toLowerCase())) fail(line, 'a sound-alike repeats the word')
     const [affix, meaning] = part ? part.split('=') : []
     if (part && (!affix || !meaning)) fail(line, 'word parts look like part=meaning')
+    if (part && !word.toLowerCase().includes(affix.replaceAll('-', '').toLowerCase())) fail(line, 'the word part must be spelled inside the word')
+    if (soundList && new Set(soundList.map((x) => x.toLowerCase())).size !== soundList.length) fail(line, 'sound-alikes must differ from each other')
+    if (soundList?.some((x) => sameSound(x, word))) fail(line, 'a sound-alike sounds exactly like the word')
+    for (const other of [synonym, antonym]) if (other && other.toLowerCase() === word.toLowerCase()) fail(line, 'a synonym or antonym repeats the word')
+    if (synonym && synonym === antonym) fail(line, 'synonym and antonym are the same')
     if (feel && !feels[feel]) fail(line, 'feel is g, b or n')
     return { id: `g${grade}-${word.toLowerCase()}`, grade, unit: i + 1, word, emoji: emoji || null, definition, sentence,
       synonym: synonym || null, antonym: antonym || null, sounds: soundList, part: affix || null, meaning: meaning || null, feel: feels[feel] ?? null }
   }))
+  units.forEach((u, i) => { if (u.length !== 10) fail(`unit ${i + 1}`, `a unit has 10 words, not ${u.length}`) })
   const emojis = words.map((w) => w.emoji).filter(Boolean)
-  if (grade <= 1 && new Set(emojis).size !== emojis.length) fail('file', 'each K–1 picture must be used once per grade')
+  if (grade <= 3 && new Set(emojis).size !== emojis.length) fail('file', 'each K–3 picture must be used once per grade')
+  const definitions = words.map((w) => w.definition.toLowerCase())
+  const twice = definitions.find((d, i) => definitions.indexOf(d) !== i)
+  if (twice) fail(twice, 'two words in a grade share a definition')
   return { grade, approved, words }
 }
 

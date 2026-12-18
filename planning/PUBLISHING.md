@@ -14,8 +14,8 @@ Legal and business
 - [ ] Vercel: the current Hobby plan is for non-commercial use only. Move to Pro before charging or running a business on it.
 
 Content
-- [ ] Review the 390 AI-drafted words and mark each grade `approved`. Until then the real app has **no words**.
-- [ ] Add more words: 30 per grade (three units of 10) is enough to test, not enough to teach a school year.
+- [ ] Review the 780 AI-drafted words and mark each grade `approved`. Until then the real app has **no words**.
+- [ ] Add more words: 60 per grade (six units of 10) is a start, not yet a full school year.
 - [ ] Decide on recorded audio and pictures. Today the device reads words aloud and pictures are emoji.
 
 Decide

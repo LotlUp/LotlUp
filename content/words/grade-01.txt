@@ -37,3 +37,36 @@ swim|🏊|to move through water with your body|Ducks can swim very well.|||swing
 thunder|⛈️|the loud boom during a storm|The thunder made the windows shake.|||thumb,under,wonder
 farmer|🧑‍🌾|a person who grows food or raises animals|The farmer feeds the hens.|||former,warmer,hammer
 clock|🕒|something that shows the time|The clock says it is three.|||lock,cluck,click
+
+river|🏞️|water that flows across the land to a lake or sea|We fished in the river.|||liver,driver,rider
+mountain|⛰️|land that rises very high into the sky|Snow covers the top of the mountain.|||fountain,maintain,mitten
+beach|🏖️|the sandy land beside the sea|We dug holes at the beach.|||peach,bench,bleach
+volcano|🌋|a mountain that can erupt with hot rock|The volcano sent up a cloud of ash.|||tornado,volume,potato
+penguin|🐧|a black and white bird that swims but cannot fly|The penguin slid on the ice.|||pumpkin,pigeon,pelican
+monkey|🐒|a playful animal that swings through trees|The monkey ate a banana.|||money,donkey,monk
+rabbit|🐇|a hopping animal with long ears|The rabbit nibbled a carrot.|||habit,rapid,ribbon
+spider|🕷️|a small creature with eight legs that spins silk|A spider hung from the ceiling.|||slider,cider,speeder
+butterfly|🦋|an insect with large colorful wings|A butterfly rested on my arm.|||buttercup,dragonfly,butterscotch
+doctor|🧑‍⚕️|someone who helps you get well when you are sick|The doctor checked my ears.|||dollar,daughter,dancer
+
+teacher|🧑‍🏫|someone who helps you learn at school|Our teacher read us a story.|||reacher,cheater,feature
+robot|🤖|a machine that can move and do jobs|The robot picked up the blocks.|||rowboat,rocket,ribbon
+crown|👑|a gold circle that a king or queen wears|The queen wore a shiny crown.|||clown,brown,crow
+candle|🕯️|a stick of wax that burns to give light|She blew out the candle.|||handle,cradle,camel
+ladder|🪜|steps you climb to reach high places|Dad went up the ladder.|||letter,lantern,ladle
+hammer|🔨|a tool for hitting nails|He used a hammer to fix the fence.|||hummer,hamper,ham
+basket|🧺|a woven container with a handle|The apples are in the basket.|||blanket,bucket,biscuit
+mirror|🪞|glass that shows your own face|I saw myself in the mirror.|||mirage,nearer,minor
+circle|⭕|a perfectly round shape|Draw a circle on your paper.|||circus,purple,cycle
+heart|❤️|the part inside your chest that pumps blood|My heart beats fast when I run.|||harp,hard,hurt
+
+cloud|☁️|a white or gray puff that floats in the sky|A big cloud hid the sun.|||crowd,clown,loud
+feather|🪶|one of the soft light things covering a bird|I found a blue feather.|||weather,father,leather
+pumpkin|🎃|a big orange vegetable that grows on a vine|We carved a face into the pumpkin.|||puppy,penguin,napkin
+umbrella|☂️|you hold it over your head to stay dry|Take an umbrella in case it pours.|||umpire,vanilla,gorilla
+bicycle|🚲|a vehicle with two wheels and pedals|I ride my bicycle to the park.|||tricycle,icicle,bucket
+guitar|🎸|an instrument with strings that you strum|She plays the guitar and sings.|||sitar,cigar,gutter
+trophy|🏆|a prize shaped like a cup for winning|Our team won a gold trophy.|||trolley,toffee,tropic
+dance|💃|to move your body to music|We like to dance in the kitchen.|||dense,chance,glance
+laugh|😂|to make happy sounds when something is funny|The joke made me laugh.|||leaf,half,lamp
+cry|😢|to have tears fall from your eyes|The baby began to cry.|||dry,fry,crow

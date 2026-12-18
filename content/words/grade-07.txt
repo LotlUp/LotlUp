@@ -37,3 +37,36 @@ nostalgia||a warm longing for the past|The old song filled him with nostalgia.|w
 prolific||producing a great amount|She was a prolific writer of short stories.|productive|unproductive||pro-=forward
 superfluous||more than is needed|Cut any superfluous words.|unnecessary|essential||super-=above
 tenacious||refusing to give up|The tenacious climber kept going.|persistent|yielding||ten=hold
+
+allude||to mention something indirectly|Did the poem allude to a famous myth?|hint|
+ambivalent||having mixed feelings about something|She felt ambivalent about moving away.|torn|certain||ambi=both
+analogy||a comparison that explains one thing using another|The teacher used an analogy of a pump to explain the heart.|comparison|
+anonymous||made by someone whose name is not known|The museum received an anonymous gift.|unnamed|identified||nym=name
+benign||gentle and not harmful|The growth turned out to be benign.|harmless|harmful||ben=good
+chronicle||a record of events in the order they happened|The diary is a chronicle of the voyage.|account|||chron=time
+concede||to admit that something is true, often unwillingly|He had to concede that she was right.|admit|deny
+consensus||general agreement among a group|The committee reached a consensus.|agreement|disagreement||con=together
+composure||a calm state of mind|She kept her composure during the speech.|poise|panic
+dormant||not active for a period of time|The volcano has been dormant for centuries.|inactive|active||dorm=sleep
+
+elusive||hard to find, catch or remember|The elusive leopard was rarely seen.|slippery|obvious
+inquisitive||eager to ask questions and learn|The inquisitive child opened every drawer.|curious|uninterested||quis=seek
+intervene||to step in to change what is happening|A teacher had to intervene in the argument.|mediate|ignore||inter=between
+lament||to express deep sorrow|The town will lament the loss of the old oak.|mourn|celebrate
+negligent||failing to take proper care|The negligent owner left the gate open.|careless|attentive
+nocturnal||active at night|Owls are nocturnal hunters.|night-time|diurnal||noct=night
+plausible||seeming likely to be true|His excuse sounded plausible.|believable|unlikely
+precede||to come before something|A flash of lightning will precede the thunder.|lead|follow||pre=before
+rebuke||to scold someone sharply|The captain had to rebuke the late crew.|reprimand|praise
+subtle||so slight that it is hard to notice|There is a subtle difference in the two colors.|faint|glaring
+
+superficial||only on the surface and not deep|The car had only superficial damage.|shallow|thorough||super=above
+vehement||showing strong and forceful feeling|She made a vehement protest.|passionate|mild
+volatile||likely to change suddenly and violently|The mood in the room was volatile.|unstable|stable
+reiterate||to say something again for emphasis|Let me reiterate the safety rules.|repeat|||re-=again
+omniscient||knowing everything|The story has an omniscient narrator.|all-knowing|||omni=all
+monologue||a long speech by one person|The actor delivered a moving monologue.|soliloquy|dialogue||mono=one
+retrospect||a looking back on past events|In retrospect, the plan had flaws.|hindsight|foresight||retro=back
+eradicate||to destroy something completely|Doctors hope to eradicate the disease.|eliminate|establish||radic=root
+proficient||skilled and able to do something well|He is proficient in sign language.|adept|clumsy
+deter||to discourage someone from doing something|A loud alarm may deter thieves.|discourage|encourage

@@ -37,3 +37,36 @@ nourish|🥗|to give food that helps something grow|Good meals nourish your body
 peculiar|👽|strange or unusual|The fruit had a peculiar smell.|odd|ordinary|particular,peculate,popular
 summit|🗻|the highest point of a mountain|We reached the summit at noon.|peak|base|submit,summer,summon
 weary|😩|very tired|The weary travelers sat down.|tired|fresh|wary,worry,wiry
+
+accurate|🎯|correct in every detail|Her count was accurate.|correct|wrong|acrobat,accent,acquire
+admire||to think well of someone or something|I admire the way you share.|respect|scorn|admit,attire,inspire
+advice||a helpful idea about what someone should do|Grandpa gave me good advice.|guidance||device,adverb,invoice
+ancestor||a family member who lived long before you|My ancestor sailed here long ago.|forebear|descendant|answer,anchor,actor
+announce||to tell something to many people|The principal will announce the winner.|declare|conceal|allowance,pronounce,ounce
+attempt||to try to do something|She will attempt the puzzle again.|try||attend,attic,tempt
+certain||completely sure|I am certain I locked the door.|sure|unsure|curtain,certify,carton
+combine||to put things together into one|Combine the flour and eggs in a bowl.|mix||confine,combat,turbine
+balance||to stay steady without falling|Can you balance on one foot?|steady|topple|ballot,palace,balcony
+decorate|🎀|to add things that make something look pretty|Let's decorate the room for the party.|adorn||dedicate,decade,desperate
+
+defend||to keep safe from attack|The goalie tried to defend the net.|guard|attack|depend,descend,offend
+describe||to tell what something is like|Can you describe your pet?|explain||inscribe,deserve,subscribe
+encourage||to give someone hope and confidence|My coach likes to encourage us.|support|discourage|engage,courage,enrage
+entire||the whole thing, with nothing left out|I read the entire book in one day.|whole|partial|attire,enter,umpire
+absorb||to soak up a liquid|A sponge can absorb spilled juice.|soak|leak|observe,absent,absurd
+frighten|😱|to make someone feel afraid|Loud thunder can frighten my dog.|scare|comfort|brighten,lighten,freighter
+generous||happy to give and share|He was generous with his snacks.|giving|selfish|general,genius,numerous
+honest||always telling the truth|An honest answer is best.|truthful|dishonest|hornet,onset,honey
+include||to make something or someone part of a group|Please include me in your game.|contain|exclude|incline,enclose,conclude
+journal|📔|a book where you write about your days|I wrote about the trip in my journal.|diary||journey,kernel,turtle
+
+knowledge||what you know and understand|Reading adds to your knowledge.|learning|ignorance|college,knuckle,porridge
+limit||the most that is allowed|The speed limit is thirty here.|maximum||lemon,linen,limber
+lonely||sad because you are alone|The new boy felt lonely at lunch.|lonesome||lovely,lowly,lanky
+modern||new and up to date|They live in a modern building.|current|old-fashioned|model,moderate,mitten
+patient|⏳|able to wait calmly|Be patient while the cake bakes.|calm|impatient|patent,parent,passion
+opinion||what someone thinks or believes about something|In my opinion, soup is best.|view|fact|onion,pinion,opening
+recall||to remember something|Can you recall the name of the song?|remember|forget|recoil,regal,repeal
+separate||to move things apart|Separate the red beads from the blue.|divide|join|desperate,celebrate,severe
+dwell||to live in a certain place|Bats dwell in the dark cave.|reside|depart|smell,twelve,dwarf
+victory||a win in a game or contest|We cheered after our victory.|triumph|defeat|factory,history,vicinity

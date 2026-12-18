@@ -6,7 +6,7 @@
 # reviewed_at:
 # word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
 aesthetic||concerned with beauty|The garden has great aesthetic appeal.|artistic|unattractive||aesthet=perceive|n
-apprehensive||worried that something bad may happen|She felt apprehensive before the interview.|anxious|confident||prehend=seize
+apprehensive||worried that something bad may happen|She felt apprehensive before the interview.|anxious|confident||prehens=seize
 connotation||a feeling or idea a word suggests|The word "cheap" has a negative connotation.|implication|||con-=with
 debilitate||to make someone very weak|The fever can debilitate a patient.|weaken|strengthen||de-=away
 epitome||a perfect example of something|He is the epitome of patience.|embodiment|||epi-=upon
@@ -29,11 +29,44 @@ venerate||to honor with great respect|Many cultures venerate their ancestors.|re
 
 anomaly||something that differs from what is normal|The warm day in January was an anomaly.|irregularity|norm||an-=not
 disparate||very different in kind|The club brings together disparate people.|dissimilar|alike||dis-=apart
-enigma||something hard to explain or understand|The stone circle remains an enigma.|mystery|||aenigm=riddle
+enigma||something hard to explain or understand|The stone circle remains an enigma.|mystery|||
 furtive||done secretly to avoid being noticed|He took a furtive glance at the clock.|sneaky|open||fur=thief
 inundate||to overwhelm with a flood or a large amount|Fans inundate the singer with letters.|swamp|drain||und=wave
 obfuscate||to make something unclear on purpose|Long words can obfuscate the point.|obscure|clarify||fusc=dark
 parsimonious||very unwilling to spend money|The parsimonious landlord refused to fix the heater.|stingy|generous||pars=spare
-reticent||not willing to share thoughts or feelings|He was reticent about his past.|reserved|talkative||tacere=be silent
+reticent||not willing to share thoughts or feelings|He was reticent about his past.|reserved|talkative||
 soporific||causing sleep|The speaker's soporific voice made us yawn.|sleep-inducing|stimulating||sopor=deep sleep
 vindicate||to show that someone was right or not guilty|New evidence may vindicate her.|clear|blame||vindic=avenge
+
+abstain||to choose not to do or have something|Some members abstain from voting.|refrain|indulge
+adversary||an opponent or enemy|The chess player studied her adversary.|rival|ally
+cumbersome||large, heavy and awkward to handle|The cumbersome trunk barely fit.|unwieldy|handy
+amicable||friendly and without argument|They reached an amicable agreement.|peaceable|hostile||amic=friend
+audacious||very bold and daring|It was an audacious plan to cross alone.|daring|timid||audac=bold
+brevity||the quality of being short in time or words|The judge praised the brevity of her speech.|shortness|length||brev=short
+cajole||to persuade someone with flattery or gentle urging|He tried to cajole his brother into helping.|coax|
+censure||strong official criticism|The senator faced censure for the remark.|condemnation|praise
+coerce||to force someone by using pressure or threats|No one should coerce you into signing.|force|
+conspicuous||very easy to see or notice|The red flag was conspicuous on the white snow.|noticeable|hidden||spic=look
+
+copious||large in amount|She took copious notes during the lecture.|plentiful|sparse||cop=plenty
+cynical||believing people act only out of self-interest|He gave a cynical reason for the gift.|distrustful|trusting
+dearth||a shortage of something|A dearth of rain hurt the crops.|scarcity|surplus
+despondent||feeling hopeless and very sad|She was despondent after losing the final.|dejected|hopeful
+disdain||a feeling that someone is not worth respect|He looked at the cheap prize with disdain.|scorn|admiration
+docile||calm and easy to control|The docile horse let the child pet it.|tame|unruly||doc=teach
+elated||extremely happy and excited|We were elated by the good news.|overjoyed|miserable
+gaudy||too bright and showy to be tasteful|He wore a gaudy orange tie.|garish|tasteful
+impertinent||rude and not showing proper respect|The impertinent question shocked the guests.|insolent|respectful
+indignant||angry about something unfair|The indignant customer demanded a refund.|offended|pleased
+
+lucrative||producing a lot of money|The small shop became a lucrative business.|profitable|unprofitable||lucr=profit
+nonchalant||calm and seeming not to care|He gave a nonchalant shrug.|casual|anxious
+ominous||suggesting that something bad is going to happen|Ominous clouds gathered over the field.|threatening|promising
+hamper||to make progress difficult|Thick mud will hamper the trucks.|hinder|help
+querulous||complaining in a whining way|The tired child grew querulous.|peevish|content
+rancor||deep and lasting bitterness|They parted without rancor.|resentment|goodwill
+succinct||clearly expressed in few words|Give a succinct summary of the chapter.|brief|wordy
+tranquil||peaceful and quiet|The lake was tranquil at dawn.|serene|chaotic
+wane||to grow smaller or weaker|Interest in the game began to wane.|dwindle|grow
+zenith||the highest point or greatest moment|The empire reached its zenith that century.|peak|nadir

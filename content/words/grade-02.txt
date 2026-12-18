@@ -37,3 +37,36 @@ rescue|🛟|to save someone from danger|Firefighters rescue people.|save|abandon
 squeeze|🍋|to press something tightly|Squeeze the lemon into the cup.|press||squeak,sneeze,breeze
 tidy|🧹|neat and in order|Please keep your desk tidy.|neat|messy|tiny,tide,tardy
 wander|🚶|to walk around without a plan|We like to wander through the park.|roam||wonder,waiter,water
+
+gentle||soft and careful, not rough|Be gentle when you hold the kitten.|mild|rough|general,genius,kettle
+clever||quick to learn and good at solving problems|The clever fox found a way out.|smart|foolish|clover,lever,collar
+narrow||not wide|We walked down a narrow path.|thin|wide|marrow,arrow,sparrow
+steep||rising or falling sharply|The hill was too steep to bike up.|sharp|flat|step,sleep,steam
+crispy||firm and easy to crunch|I love crispy toast.|crunchy|soggy|crisply,wispy,frisky
+shallow||not deep|Little ducks swim in shallow water.||deep|shadow,swallow,fellow
+explore||to travel around a place to learn about it|Let's explore the cave together.|search||explode,expose,exploit
+decide||to make a choice|I can't decide which book to read.|choose||divide,deride,decade
+improve||to get better at something|You will improve if you practice.|better|worsen|approve,remove,impose
+protect|🛡️|to keep someone or something safe from harm|A helmet will protect your head.|guard|harm|project,protest,pretend
+
+arrive||to get to a place|The bus will arrive at noon.|come|leave|alive,arise,derive
+invite|✉️|to ask someone to come to an event|I want to invite you to my party.|||invent,inside,advice
+prepare||to get ready|We prepare lunch before the trip.|ready||compare,despair,prefer
+measure|📐|to find out how big or long something is|Use a ruler to measure the desk.|||treasure,pleasure,major
+notice||to see or become aware of something|Did you notice my new haircut?|spot|ignore|notes,novice,nurse
+pretend|🎭|to act as if something is true when it is not|We pretend the sofa is a ship.|||present,prevent,pretzel
+promise||to say you will surely do something|I promise to feed the fish.|vow||primrose,problem,process
+repeat|🔁|to say or do something again|Please repeat the question.|redo||repeal,retreat,receipt
+wonder||to want to know about something|I wonder what is inside the box.|||winter,under,wander
+cheerful||happy and in good spirits|She gave a cheerful wave.|merry|gloomy|careful,fearful,earful
+
+famous||known by very many people|The painting is famous all over the world.|well-known|unknown|famine,fabulous,famish
+messy||not neat or clean|My desk is messy after art class.|untidy|neat|mossy,bossy,mushy
+sturdy||strong and not easy to break|We built a sturdy fort.|strong|flimsy|study,story,dirty
+ordinary||normal and not special|It started as an ordinary day.|usual|special|orderly,ornament,organize
+sudden||happening quickly without warning|There was a sudden loud bang.|unexpected|gradual|sodden,saddle,sunken
+distant||far away|We saw a distant light on the hill.|faraway|nearby|instant,dentist,assistant
+sticky||covered in something that clings to your fingers|The table is sticky with jam.|gooey||stocky,stinky,tricky
+wobbly||shaking and not steady|The chair has a wobbly leg.|shaky|steady|bubbly,pebbly,wiggly
+ripe||ready to be picked and eaten|The banana is ripe and sweet.|mature|raw|rope,rip,wipe
+damage||to harm something so it no longer works well|Hail can damage a car.|harm|fix|manage,cabbage,damp

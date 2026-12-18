@@ -25,7 +25,7 @@ interrupt||to break in while something is going on|Please do not interrupt the s
 portable||easy to carry around|We packed a portable radio.|movable|fixed||port=carry
 submerge||to put something completely under water|Submerge the eggs in cold water.|sink|raise||sub-=under
 telescope||a tool for seeing distant objects|We viewed Saturn through a telescope.||||tele-=far
-unanimous||agreed on by everyone|The vote to adopt the puppy was unanimous.|united|divided||uni-=one
+unanimous||agreed on by everyone|The vote to adopt the puppy was unanimous.|united|divided||anim=mind
 
 abrupt||sudden and unexpected|The bus came to an abrupt stop.|sudden|gradual||rupt=break
 autonomy||the freedom to make your own decisions|The club wants more autonomy.|independence|control||auto-=self
@@ -37,3 +37,36 @@ magnify||to make something look larger|A lens can magnify tiny letters.|enlarge|
 monotonous||dull because it never changes|The monotonous hum made me drowsy.|repetitive|varied||mono-=one
 novice||a person who is new at something|Even a novice can learn this recipe.|beginner|expert||nov=new
 scrutinize||to examine very carefully|Inspectors scrutinize every part.|inspect|glance
+
+autobiography||the story of a person's life written by that person|In her autobiography, she describes her childhood.|memoir|||auto=self
+geology||the study of rocks and how the earth formed|In geology we learned how mountains rise.||||geo=earth
+hydrate||to give water to something|Drink plenty to hydrate after the game.||dehydrate||hydr=water
+microscope||a tool that makes very small things look bigger|We viewed pond life under the microscope.||||micro=small
+thermometer||a tool that measures temperature|The thermometer showed it was freezing.||||therm=heat
+spectator||a person who watches an event|Every spectator stood for the final race.|onlooker|participant||spect=look
+manuscript||an author's text before it is printed|She mailed her manuscript to the publisher.|draft|||manu=hand
+audience||the people who gather to watch or listen|The audience clapped for an encore.|crowd|||audi=hear
+multilingual||able to speak several languages|The multilingual guide helped every visitor.|polyglot|||multi=many
+antibiotic||a medicine that kills harmful bacteria|The doctor prescribed an antibiotic for the infection.||||anti=against
+
+transparent||clear enough to see through|The frog has transparent skin on its belly.|clear|opaque||trans=across
+benefactor||a person who gives help or money|A benefactor paid for the new library.|donor|||bene=good
+illuminate||to light something up|Lanterns illuminate the garden at night.|brighten|darken||lum=light
+tangible||able to be touched or clearly seen|The team wanted tangible proof.|concrete|abstract||tang=touch
+vacate||to leave a place empty|Guests must vacate the room by noon.|leave|occupy||vac=empty
+aquatic||living or happening in water|Otters are graceful aquatic animals.||||aqua=water
+fragment||a small piece broken off something|She found a fragment of old pottery.|shard|||frag=break
+contemplate||to think about something long and carefully|He sat to contemplate his next move.|ponder|ignore
+controversy||a strong public disagreement|The new rule caused a controversy.|uproar|consensus
+deficit||an amount by which something falls short|The team overcame a ten point deficit.|shortfall|surplus
+
+fluctuate||to keep rising and falling|Prices fluctuate from week to week.|vary|stabilize||flu=flow
+indifferent||not caring one way or the other|He seemed indifferent to the result.|uninterested|eager
+meager||very small in amount|They survived on a meager supply of food.|scant|plentiful
+perplex||to confuse or puzzle someone|The strange clue will perplex them.|baffle|enlighten
+turbulent||full of sudden rough movement|The plane flew through turbulent air.|choppy|calm||turb=disturb
+collision||a crash between moving things|The collision dented both carts.|crash|
+persevere||to keep trying despite difficulty|If you persevere, you will learn the song.|persist|quit
+sustain||to keep something going over time|The soil can no longer sustain crops.|support|abandon
+pioneer||one of the first people to do something|She was a pioneer of space travel.|trailblazer|follower
+inherit||to receive something from someone who has died|He will inherit his aunt's watch.|receive|bequeath

@@ -17,7 +17,7 @@ perfunctory||done with little care or interest|He gave the report a perfunctory 
 venerable||respected because of age or wisdom|The venerable oak has stood for centuries.|esteemed|disreputable||vener=worship|g
 
 aberration||a departure from what is normal|The low score was an aberration.|anomaly|norm||ab-=away|n
-clandestine||done in secret|They held a clandestine meeting.|covert|open||clam=secretly|n
+clandestine||done in secret|They held a clandestine meeting.|covert|open|||n
 disingenuous||not sincere; pretending to know less than one does|Her surprise seemed disingenuous.|insincere|candid||dis-=not|b
 ebullient||overflowing with enthusiasm|The crowd was ebullient after the win.|exuberant|gloomy||bull=boil|g
 garrulous||talking too much, especially about trivial things|The garrulous driver never paused.|chatty|taciturn||garr=chatter|b
@@ -25,7 +25,7 @@ impetuous||acting quickly without thinking|An impetuous purchase emptied his wal
 munificent||extremely generous|A munificent gift rebuilt the school.|lavish|stingy||muni=gift|g
 obstinate||stubbornly refusing to change|The obstinate mule would not move.|stubborn|compliant||ob-=against|b
 prudent||careful and sensible about the future|It is prudent to save for emergencies.|wise|reckless||prud=foresee|g
-surreptitious||kept secret because it would not be approved|She made a surreptitious recording.|stealthy|blatant||sub-=under|b
+surreptitious||kept secret because it would not be approved|She made a surreptitious recording.|stealthy|blatant||sur-=under|b
 
 admonish||to warn or gently scold|The coach will admonish late players.|reprimand|praise||mon=warn|n
 capitulate||to give in and stop resisting|The city refused to capitulate.|surrender|resist||capit=head|b
@@ -34,6 +34,39 @@ enervate||to drain someone of energy|The humid air can enervate even athletes.|s
 fecund||able to produce a great deal|The fecund valley fed the whole region.|fertile|barren|||g
 indolent||lazy|The indolent cat slept all afternoon.|idle|industrious||dol=pain|b
 mercurial||changing mood or mind quickly|His mercurial temper made him hard to read.|volatile|steady||mercur=Mercury|n
-pernicious||causing serious harm, often gradually|Rumors can have a pernicious effect.|harmful|benign||nec=death|b
+pernicious||causing serious harm, often gradually|Rumors can have a pernicious effect.|harmful|benign||nic=death|b
 quixotic||idealistic in an unrealistic way|His quixotic plan was to end all traffic.|impractical|realistic|||n
 sanguine||cheerfully hopeful|She remains sanguine about the results.|optimistic|pessimistic||sangu=blood|g
+
+abhor||to hate something deeply|I abhor cruelty to animals.|detest|adore||ab-=away|b
+antipathy||a strong feeling of dislike|The rivals felt a deep antipathy.|aversion|affection||anti=against|b
+assuage||to make an unpleasant feeling less intense|Nothing could assuage her guilt.|soothe|intensify|||g
+avarice||extreme greed for wealth|His avarice cost him his friends.|greed|generosity|||b
+belie||to give a false impression of something|Her calm face may belie her worry.|disguise|reveal|||n
+bombastic||using grand words with little meaning|The bombastic speech bored the crowd.|pompous|plain|||b
+circuitous||longer than necessary and not direct|We took a circuitous route home.|roundabout|direct||circu=around|n
+decipher||to work out the meaning of something hard to read|Scholars tried to decipher the ancient script.|decode|encode||cipher=code|n
+decorum||proper and polite behavior|The court demands decorum.|propriety|rudeness|||g
+deride||to laugh at someone with contempt|Critics deride the idea as silly.|mock|praise||rid=laugh|b
+
+disparage||to speak of something as having little value|Do not disparage your rivals.|belittle|commend|||b
+expedient||useful for a purpose, even if not the most right|It was expedient to agree for now.|convenient|inadvisable|||n
+flagrant||obviously and shockingly bad|The referee called a flagrant foul.|blatant|subtle||flagr=burn|b
+gullible||easily fooled or tricked|A gullible buyer believed the story.|credulous|skeptical|||b
+impassive||showing no feeling or emotion|The guard stood with an impassive face.|expressionless|emotional||pass=suffer|n
+innovate||to introduce new ideas or methods|Companies must innovate to survive.|modernize|stagnate||nov=new|g
+irascible||easily made angry|The irascible old man shouted at the birds.|irritable|easygoing||ira=anger|b
+insolvent||unable to pay what is owed|The insolvent firm closed its doors.|bankrupt|solvent||solv=loosen|b
+malevolent||wishing harm to others|He gave a malevolent grin.|spiteful|kindly||mal=bad|b
+mollify||to calm someone who is angry or upset|An apology did little to mollify them.|pacify|enrage||moll=soft|g
+
+nebulous||vague and not clearly formed|The plan is still nebulous.|hazy|distinct||nebul=cloud|n
+opulent||showing great wealth and luxury|The opulent ballroom glittered with gold.|luxurious|shabby||opul=wealth|n
+paragon||a perfect example of a good quality|She is a paragon of patience.|model|||||g
+penchant||a strong liking for something|He has a penchant for spicy food.|fondness|distaste|||n
+precocious||unusually advanced for a young age|The precocious child read at three.|advanced|backward||pre=before|g
+profuse||given or poured out in great amounts|She offered profuse thanks.|abundant|scanty||fus=pour|n
+reprehensible||deserving strong blame|His conduct was reprehensible.|disgraceful|admirable|||b
+tirade||a long, angry speech|The coach launched into a tirade.|rant|compliment|||b
+vacillate||to keep changing your mind|Do not vacillate over such a small choice.|waver|decide|||b
+vociferous||loud and forceful in expressing opinions|Vociferous fans objected to the call.|clamorous|quiet||voc=voice|n

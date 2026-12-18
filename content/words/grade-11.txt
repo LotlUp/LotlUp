@@ -37,3 +37,36 @@ obdurate||refusing to be moved or persuaded|The committee remained obdurate.|inf
 panacea||a solution for all problems|Technology is not a panacea.|cure-all|||pan-=all|n
 repudiate||to reject firmly|The author chose to repudiate her early work.|disown|embrace||re-=back|n
 taciturn||saying very little by habit|The taciturn farmer merely nodded.|reserved|garrulous||tac=silent|n
+
+abrogate||to officially cancel a law or agreement|The new treaty will abrogate the old one.|repeal|enact||rog=ask|n
+ostensible||seeming to be true but perhaps not really so|The ostensible reason was repairs.|apparent|actual||tens=stretch|n
+adulation||excessive praise or admiration|The singer grew used to adulation.|flattery|contempt|||n
+anathema||something that is strongly hated|Cheating is anathema to our coach.|abomination|delight|||b
+antithesis||the exact opposite of something|Greed is the antithesis of charity.|opposite|equivalent||anti=against|n
+approbation||official approval or praise|The design won the approbation of the board.|endorsement|disapproval||prob=approve|g
+ardent||very enthusiastic or passionate|He is an ardent supporter of the arts.|fervent|indifferent||ard=burn|g
+axiom||a statement accepted as true without proof|It is an axiom that the whole exceeds the part.|principle||||n
+burgeon||to grow or increase rapidly|New cafes burgeon along the river.|flourish|wither|||g
+castigate||to criticize or punish severely|The editor will castigate careless writers.|chastise|commend|||b
+
+circumscribe||to limit something within strict bounds|Strict rules circumscribe what we may do.|restrict|broaden||scrib=write|n
+construe||to interpret the meaning of something|Do not construe silence as agreement.|interpret|misread|||n
+contrite||feeling sorry for doing wrong|A contrite driver apologized at once.|remorseful|unrepentant||trit=rub|n
+culpable||deserving blame|The report found the firm culpable.|blameworthy|innocent||culp=blame|b
+denigrate||to unfairly criticize someone's worth|Rivals tried to denigrate her work.|defame|extol||nigr=black|b
+disseminate||to spread information widely|Libraries disseminate knowledge.|circulate|withhold||semin=seed|n
+efficacy||the power to produce a wanted result|Trials will test the efficacy of the vaccine.|effectiveness|futility||fic=make|g
+elucidate||to make something clear by explaining|A diagram may elucidate the process.|clarify|obscure||luc=light|g
+exigent||needing immediate action|Exigent circumstances forced a quick decision.|pressing|trivial|||n
+ingratiate||to try to win favor by pleasing someone|He tried to ingratiate himself with the boss.|curry|alienate||grat=pleasing|b
+
+prosaic||dull and without imagination|He gave a prosaic account of the trip.|mundane|inspired|||n
+laudable||deserving praise|Their effort to recycle is laudable.|commendable|shameful||laud=praise|g
+mendacious||not telling the truth|The mendacious witness changed her story.|deceitful|truthful||mend=fault|b
+myriad||a very great number of things|The sky held a myriad of stars.|multitude|handful|||n
+pedantic||too concerned with small rules and details|His pedantic corrections annoyed everyone.|fussy|relaxed|||b
+salient||most noticeable or important|List the salient points of the article.|prominent|minor||sali=leap|n
+spurious||false and not what it claims to be|The letter proved to be spurious.|bogus|authentic|||b
+tenuous||very weak or slight|The link between the events is tenuous.|flimsy|solid||tenu=thin|n
+torpor||a state of being inactive and sluggish|The summer heat left us in a torpor.|lethargy|vigor|||b
+venal||willing to act dishonestly in return for money|The venal official accepted bribes.|corrupt|honest|||b

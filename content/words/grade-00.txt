@@ -37,3 +37,36 @@ kite|🪁|a toy that flies in the wind on a string|My kite went very high.|||bit
 drum|🥁|an instrument you tap to make a beat|He bangs the drum loudly.|||drip,plum,gum
 hand|✋|the part of your body with five fingers|Raise your hand to ask.|||sand,band,had
 leaf|🍃|a flat green part of a plant|A leaf fell from the branch.|||leap,lean,loaf
+
+cow|🐮|a farm animal that gives milk|The cow eats grass all day.|||how,cab,cot
+hen|🐔|a mother chicken that lays eggs|The hen sits on her nest.|||ten,pen,him
+fox|🦊|a wild animal with a bushy orange tail|The fox ran into the woods.|||box,fix,six
+ant|🐜|a tiny insect that lives in a big group|An ant carried a crumb.|||and,act,at
+bat|🦇|a small animal that flies at night|The bat sleeps upside down.|||bag,mat,bit
+key|🔑|a small metal thing that opens a lock|Dad lost the key to the door.|||tea,knee,keep
+bell|🔔|it rings when you shake it|The bell rings at the end of class.|||ball,well,belt
+sock|🧦|a soft cover for your foot inside a shoe|I found my other sock.|||rock,sack,soak
+boat|⛵|it floats and carries people on water|The boat sails across the lake.|||coat,goat,boot
+train|🚂|a long line of cars that runs on tracks|The train went through the tunnel.|||brain,tray,trail
+
+nose|👃|the part of your face that smells things|A bug sat on my nose.|||rope,note,hose
+ear|👂|the part of your body that hears|She whispered in my ear.|||air,eat,year
+foot|🦶|the part of your leg that you stand on|I hopped on one foot.|||food,boot,hoot
+tooth|🦷|a hard white thing in your mouth for biting|My front tooth is loose.|||booth,toot,truth
+bird|🐦|an animal with wings and feathers|A bird sang outside my window.|||bid,burn,herd
+mouse|🐭|a tiny animal with a long tail that squeaks|The mouse hid under the chair.|||house,mouth,moose
+goat|🐐|a farm animal with horns that climbs well|The goat chewed on my bag.|||boat,coat,goal
+sheep|🐑|a woolly animal that says baa|The sheep has thick soft wool.|||ship,sleep,sheet
+corn|🌽|yellow kernels that grow on a cob|We ate sweet corn at lunch.|||cork,horn,born
+pie|🥧|a baked treat with a crust and filling|Grandma baked a cherry pie.|||tie,pig,pine
+
+bread|🍞|a baked food you slice for sandwiches|I spread jam on my bread.|||bead,broom,thread
+ring|💍|a round band you wear on a finger|She wears a shiny ring.|||king,wing,rim
+shirt|👕|clothes you wear on the top of your body|I put on a clean shirt.|||skirt,dirt,short
+chair|🪑|a seat with a back for one person|Please sit in your chair.|||hair,chain,cheer
+door|🚪|you open it to go into a room|Close the door behind you.|||floor,deer,more
+spoon|🥄|you use it to eat soup|I stir my cocoa with a spoon.|||moon,soon,spool
+box|📦|a container with flat sides and a lid|The toys are in a big box.|||fox,bog,bow
+snow|❄️|soft white flakes that fall when it is cold|We made a man out of snow.|||slow,snap,show
+fire|🔥|the hot orange flames that burn wood|We sat by the warm fire.|||tire,five,fine
+web|🕸️|the sticky net a spider makes|A fly got stuck in the web.|||wet,wed,bed
