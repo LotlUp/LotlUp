@@ -42,12 +42,12 @@ export default function Teach() {
           </div>
           {c.students.length === 0 ? <p className="text-text-muted">No students yet.</p> : (
             <div className="overflow-x-auto">
-              <table className="w-full text-left text-sm">
+              <table className="w-full whitespace-nowrap text-left text-sm [&_td:not(:last-child)]:pr-4 [&_th:not(:last-child)]:pr-4">
                 <thead><tr className="border-b-2 border-border"><th className="py-2">Student</th><th>Working on</th><th>XP this week</th><th>Mastered</th><th>Last active</th><th><span className="sr-only">Remove</span></th></tr></thead>
                 <tbody>
                   {c.students.map((s) => (
                     <tr key={s.learner} className="border-b border-border">
-                      <td className="flex items-center gap-2 py-2"><Axolotl size={32} color={s.color} still label="" />{nickname(s.adj, s.animal)}</td>
+                      <td className="py-2"><span className="flex items-center gap-2"><Axolotl size={32} color={s.color} still label="" />{nickname(s.adj, s.animal)}</span></td>
                       <td>{gradeName(s.level)}, unit {s.unit}</td><td>{s.xp_week}</td><td>{s.mastered}</td><td>{s.last_active ?? 'Not yet'}</td>
                       <td><button className="font-semibold underline" onClick={() => { if (confirm('Remove this student from the class?')) void act('manage_class', { p_class: c.id, p_action: 'remove', p_learner: s.learner }) }}>Remove</button></td>
                     </tr>
