@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+/* LotlUp color tokens. Rule: light colors are fills with ink text; "-strong" colors carry white text or are
+   text on cream/white. Every allowed pair is checked in tests/theme/contrast.test.ts (WCAG AA). */
+:root {
+  --pink: #FF7EB6;
+  --pink-strong: #C2185B;
+  --lagoon: #2DD4BF;
+  --lagoon-strong: #0F766E;
+  --sunny: #FFD23F;
+  --grape: #A78BFA;
+  --grape-strong: #6D28D9;
+  --sky: #38BDF8;
+  --sky-strong: #0369A1;
+  --leaf: #4ADE80;
+  --leaf-strong: #15803D;
+  --coral: #FB7185;
+  --error-strong: #B91C1C;
+  --cream: #FFF8F1;   /* page background */
+  --surface: #FFFFFF; /* cards; also the white text on "-strong" fills */
+  --ink: #1F1B2E;     /* text */
+  --ink-soft: #4B4560;
+  /* Neutrals the semantic tokens need (not in the starting palette). */
+  --mist: #F3ECF7;    /* muted/locked/track fill (light), muted text (dark) */
+  --line: #8A7F9C;    /* borders: >= 3:1 on cream, white, ink and night */
+  --night: #2B2640;   /* dark-mode surface */
+
+  /* Dressing room surfaces and rarity labels (inherited values; restyled with the dressing room in a later session). */
+  --wardrobe-panel: light-dark(#fffaf3, #25222a);
+  --wardrobe-card: light-dark(#fffdfa, #302a34);
+  --wardrobe-edge: light-dark(#e0d5ca, #51444e);
+  --wardrobe-muted: light-dark(#665851, #cebdc5);
+  --wardrobe-selection: light-dark(#933c54, #f1aabd);
+  --wardrobe-active: light-dark(#f8e0e3, #563446);
+  --wardrobe-art: light-dark(#f0e4d5, #443543);
+  --wardrobe-coin: light-dark(#f7e5ba, #5c442e);
+  --wardrobe-coin-text: light-dark(#65441d, #ffdea3);
+  --wardrobe-common-background: light-dark(#fef6e5, #392c28);
+  --wardrobe-common-color: light-dark(#54453c, #f4dac6);
+  --wardrobe-rare-background: light-dark(#d7e8df, #253d36);
+  --wardrobe-rare-color: light-dark(#2b513d, #c0ecd6);
+  --wardrobe-epic-background: light-dark(#eddef4, #4b335b);
+  --wardrobe-epic-color: light-dark(#633c73, #f1ceed);
+  color-scheme: light;
+}
+
+@theme {
+  --color-*: initial; /* disable Tailwind's default palette so only tokens exist */
+  /* Palette, for components that pick a fun color directly (fills: pair with text-ink; strong: pair with text-white). */
+  --color-pink: var(--pink);
+  --color-pink-strong: var(--pink-strong);
+  --color-lagoon: var(--lagoon);
+  --color-lagoon-strong: var(--lagoon-strong);
+  --color-sunny: var(--sunny);
+  --color-grape: var(--grape);
+  --color-grape-strong: var(--grape-strong);
+  --color-sky: var(--sky);
+  --color-sky-strong: var(--sky-strong);
+  --color-leaf: var(--leaf);
+  --color-leaf-strong: var(--leaf-strong);
+  --color-coral: var(--coral);
+  --color-ink: var(--ink);
+  --color-white: var(--surface);
+  /* Semantic tokens used by components. */
+  --color-bg: var(--cream);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--mist);
+  --color-text: var(--ink);
+  --color-text-muted: var(--ink-soft);
+  --color-border: var(--line);
+  --color-track: var(--mist);
+  --color-primary: var(--pink-strong);      /* fills only, never text */
+  --color-on-primary: var(--surface);
+  --color-success: var(--leaf-strong);
+  --color-on-success: var(--surface);
+  --color-danger: var(--error-strong);      /* always paired with an icon + label */
+  --color-on-danger: var(--surface);
+  --color-locked: var(--ink-soft);
+  --color-locked-bg: var(--mist);
+  --color-on-locked: var(--ink);
+  --color-accent: var(--grape-strong);      /* achievement badges */
+  --color-on-accent: var(--surface);
+  --color-focus: var(--ink);
+  --color-node-current-bg: var(--surface);
+  --color-node-current-ring: var(--pink-strong);
+  --color-sidebar: var(--surface);
+  --color-nav-active: var(--mist);
+  --color-nav-active-border: var(--pink-strong);
+  --color-ring-progress: var(--lagoon-strong);
+  --color-scrim: var(--ink);
+  --color-zone-up: var(--leaf-strong);      /* league divider lines; each also carries a text label */
+  --color-zone-down: var(--ink-soft);
+  --color-chart-1: var(--pink-strong);
+  --color-chart-2: var(--lagoon-strong);
+  --color-chart-3: var(--grape-strong);
+  --color-chart-4: var(--sunny);
+  --color-chart-5: var(--sky-strong);
+  --animate-bob: bob 2.4s ease-in-out infinite;
+  --animate-cheer: cheer 0.9s ease-in-out 3;
+  --animate-nod: nod 1.2s ease-in-out 2;
+  --animate-breathe: breathe 4s ease-in-out infinite;
+  --animate-drift: drift 3s ease-in-out infinite;
+  --animate-pop: pop 1.6s ease-out 2 both;
+  --font-sans: var(--font-nunito);
+  --font-word: var(--font-andika);          /* displayed vocabulary words */
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Dark mode: OS preference unless the user picked light; or an explicit dark pick. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --color-bg: var(--ink);
+    --color-surface: var(--night);
+    --color-surface-muted: var(--ink-soft);
+    --color-text: var(--surface);
+    --color-text-muted: var(--mist);
+    --color-track: var(--ink-soft);
+    --color-locked: var(--mist);
+    --color-locked-bg: var(--ink-soft);
+    --color-on-locked: var(--surface);
+    --color-focus: var(--surface);
+    --color-node-current-bg: var(--pink-strong);
+    --color-node-current-ring: transparent;
+    --color-sidebar: var(--ink);
+    --color-nav-active: var(--night);
+    --color-nav-active-border: var(--pink);
+    --color-ring-progress: var(--lagoon);
+    --color-zone-up: var(--leaf);
+    --color-zone-down: var(--mist);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: var(--ink);
+  --color-surface: var(--night);
+  --color-surface-muted: var(--ink-soft);
+  --color-text: var(--surface);
+  --color-text-muted: var(--mist);
+  --color-track: var(--ink-soft);
+  --color-locked: var(--mist);
+  --color-locked-bg: var(--ink-soft);
+  --color-on-locked: var(--surface);
+  --color-focus: var(--surface);
+  --color-node-current-bg: var(--pink-strong);
+  --color-node-current-ring: transparent;
+  --color-sidebar: var(--ink);
+  --color-nav-active: var(--night);
+  --color-nav-active-border: var(--pink);
+  --color-ring-progress: var(--lagoon);
+  --color-zone-up: var(--leaf);
+  --color-zone-down: var(--mist);
+}
+
+/* Reduced motion: stop non-essential animation and transitions everywhere. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes cheer {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  25% { transform: translateY(-14px) rotate(-6deg); }
+  75% { transform: translateY(-14px) rotate(6deg); }
+}
+
+@keyframes nod {
+  0%, 100% { transform: rotate(0); }
+  30% { transform: rotate(-5deg) translateY(2px); }
+  60% { transform: rotate(3deg); }
+}
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+/* Sleeping "z": rises and fades. */
+@keyframes drift {
+  0% { transform: translate(0, 0); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translate(18px, -40px); opacity: 0; }
+}
+/* Confetti: bursts out from the center and fades. */
+@keyframes pop {
+  0% { transform: scale(0.2); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: scale(1.15); opacity: 0; }
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .avatar-aura-motion {
+    animation: avatar-aura-pulse 5s ease-in-out infinite;
+  }
+}
+
+@keyframes avatar-aura-pulse {
+  0%, 100% { opacity: .84; }
+  50% { opacity: 1; }
+}

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(//Users/legend/Desktop/Claude Projects/SAT PREP Platform/**)",
+      "Write(//Users/legend/Desktop/Claude Projects/SAT PREP Platform/**)",
+      "Bash(git push origin main*)",
+      "Bash(git push -f*)",
+      "Bash(git push --force*)"
+    ]
+  }
+}

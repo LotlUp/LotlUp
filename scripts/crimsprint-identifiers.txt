@@ -1,0 +1,8 @@
+# Crimsprint identifiers (refs/IDs/URLs only — no keys). Used by scripts/check-no-crimsprint.sh.
+# Recorded read-only in Session 1 (2026-12-01).
+SUPABASE_REF=ekcetjxbxqmaiiiukhml
+# SRC/supabase/.temp/project-ref: not present
+# SRC/.vercel/project.json: not present
+VERCEL_PROJECT_ID=prj_DHoOz7R08ZvJg22tIOETY0OVN8o1
+GITHUB_REMOTE=https://github.com/Crimsprint/Crimsprint.git
+GITHUB_SLUG=Crimsprint/Crimsprint
