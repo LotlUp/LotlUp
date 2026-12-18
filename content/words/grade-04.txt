@@ -1,0 +1,39 @@
+# grade: 4
+# status: draft
+# source: AI-drafted (Claude)
+# license: original
+# reviewed_by:
+# reviewed_at:
+# word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
+abundant||more than enough of something|Berries were abundant this summer.|plentiful|scarce
+analyze||to study something closely to understand it|We will analyze the results of the test.|examine|overlook
+benefit||something that helps you|One benefit of walking is better health.|advantage|drawback
+compare||to look at how things are alike and different|Compare the two maps before you choose.|contrast
+conclude||to decide something after thinking about the facts|From the wet ground, I conclude it rained.|infer
+decline||to become smaller or weaker|The number of frogs began to decline.|decrease|increase
+essential||completely necessary|Water is essential for living things.|vital|unnecessary
+frequent||happening often|We make frequent trips to the library.|regular|rare
+hazard||something that could cause harm|A wet floor is a hazard.|danger|safeguard
+migrate||to move from one region to another with the seasons|Many birds migrate south in autumn.|travel|remain
+
+approximate||close to exact but not exactly|The approximate time of arrival is noon.|rough|precise
+barrier||something that blocks the way|A fallen tree made a barrier on the trail.|obstacle|opening
+consequence||a result of something that happened|Missing the bus was a consequence of sleeping late.|result|cause
+demonstrate||to show clearly how something works|The chef will demonstrate how to knead dough.|show|hide
+evidence||facts that help prove something|The footprints were evidence of a deer.|proof
+generate||to produce or create|Windmills generate electricity.|produce|destroy
+inhabit||to live in a place|Penguins inhabit icy coasts.|occupy|leave
+persuade||to get someone to agree by giving reasons|I tried to persuade Mom to get a puppy.|convince|discourage
+reluctant||not wanting to do something|He was reluctant to jump into the cold pool.|unwilling|eager
+significant||large or important enough to matter|There was a significant change in the weather.|important|minor
+
+adapt||to change to fit a new situation|Animals adapt to their surroundings.|adjust|resist
+cooperate||to work together|If we cooperate, we can finish quickly.|collaborate|compete
+distinct||clearly different or easy to notice|Each bird has a distinct song.|separate|similar
+emerge||to come out into view|The butterfly will emerge from its case.|appear|vanish
+exaggerate||to say something is bigger or better than it is|Fishermen often exaggerate the size of their catch.|overstate|understate
+feeble||very weak|The baby bird gave a feeble chirp.|frail|sturdy
+landmark||an easy-to-see object that helps you find your way|The clock tower is a famous landmark.|marker
+reveal||to make something known or seen|The curtain rose to reveal the stage.|uncover|conceal
+solitary||alone, without others|A solitary tree stood in the field.|lone|crowded
+triumph||a great victory or success|Winning the final was a triumph.|victory|defeat

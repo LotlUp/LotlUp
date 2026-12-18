@@ -1,213 +1,197 @@
-// Runs the real migrations + seed in PGlite (in-process Postgres); see tests/harness.ts.
+import type { PGlite } from '@electric-sql/pglite'
 import { beforeAll, describe, expect, it } from 'vitest'
-import { answer, as, db, one, qlen, rpc, setup } from './harness'
+import { call, freshDb, newUser, one } from './harness'
 
-const A = '00000000-0000-0000-0000-00000000000a'
-const B = '00000000-0000-0000-0000-00000000000b'
+let db: PGlite
+beforeAll(async () => { db = await freshDb() }, 60_000)
 
-beforeAll(async () => {
-  await setup()
-  await db.exec(`insert into auth.users values ('${A}'), ('${B}');`)
-  await db.exec(`update public.profiles set timezone = 'America/Los_Angeles';`)
-}, 60_000)
+async function parent(grade = 4) {
+  const uid = await newUser(db)
+  await call(db, uid, 'setup_account', { p_kind: 'parent', p_timezone: 'America/Los_Angeles' })
+  const learner = await call<string>(db, uid, 'create_learner_profile', { p_adj: 1, p_animal: 2, p_grade: grade, p_pin: [1, 2, 3] })
+  return { uid, learner }
+}
 
-describe('spr_correct (Bluebook entry rules)', () => {
-  const ok = (input: string, n: number, d: number) => rpc<boolean>('spr_correct', [input, JSON.stringify([[n, d]])])
-  it.each(['3.5', '3.50', '7/2'])('accepts %s for 7/2', async (s) => expect(await ok(s, 7, 2)).toBe(true))
-  it.each(['31/2', '3 1/2', '$3.5', '3.5%'])('rejects %s for 7/2', async (s) => expect(await ok(s, 7, 2)).toBe(false))
-  it.each(['2/3', '.6666', '.6667', '0.666', '0.667'])('accepts %s for 2/3', async (s) => expect(await ok(s, 2, 3)).toBe(true))
-  it.each(['0.66', '.66', '0.67', '.67', '0.6667'])('rejects %s for 2/3', async (s) => expect(await ok(s, 2, 3)).toBe(false))
-  it.each(['-1/3', '-.3333', '-0.333'])('accepts %s for -1/3', async (s) => expect(await ok(s, -1, 3)).toBe(true))
-  it.each(['-.33', '-0.33', '1/3'])('rejects %s for -1/3', async (s) => expect(await ok(s, -1, 3)).toBe(false))
-  it('rejects division by zero and empty input', async () => {
-    expect(await ok('1/0', 1, 0 || 1)).toBe(false)
-    expect(await ok('', 0, 1)).toBe(false)
-  })
-})
+const answerOf = async (lesson: string, pos: number) =>
+  (await one<{ a: number }>(db, `select (queue -> ${pos} ->> 'a')::int as a from app.lessons where id = $1`, [lesson])).a
 
-describe('row-level security', () => {
-  it('hides answer keys and other users’ data', async () => {
-    const s = await as(A, () => rpc<string>('start_session', ['lesson', 'math.alg.lin1', 'easy']))
-    await as(B, async () => {
-      expect((await db.query('select * from public.items')).rows).toHaveLength(0)
-      expect((await db.query('select * from public.sessions where id = $1', [s])).rows).toHaveLength(0)
-      await expect(rpc('next_item', [s])).rejects.toThrow(/session not found/)
-      await expect(db.query(`insert into public.mastery values ('${B}', 'math.alg.lin1', 5, 0)`)).rejects.toThrow()
-    })
-  })
-  it('never sends the answer with an item', async () => {
-    const s = await as(A, () => rpc<string>('start_session', ['lesson', 'math.alg.lin2', 'easy']))
-    const next = await as(A, () => rpc('next_item', [s]))
-    expect(JSON.stringify(next)).not.toMatch(/"answer"|explanation|rationale/)
-    expect(next.item.choices).toHaveLength(4)
-  })
-  it('blocks anonymous (no-JWT) callers from RPCs', async () => {
-    await db.exec('set role anon;')
-    await expect(rpc('get_home')).rejects.toThrow()
-    await db.exec('reset role;')
-  })
-})
-
-describe('lesson flow, mastery and level unlock', () => {
-  it('locks medium until easy is passed', async () => {
-    await as(B, async () => {
-      await expect(rpc('start_session', ['lesson', 'math.alg.linfn', 'medium'])).rejects.toThrow(/locked/)
-    })
-  })
-
-  it('a perfect easy lesson passes, scores 2/item + 3 and moves mastery up', async () => {
-    const s = await as(B, () => rpc<string>('start_session', ['lesson', 'math.alg.linfn', 'easy']))
-    const L = await qlen(s)
-    let res: any
-    for (let i = 0; i < L; i++) res = await answer(B, s, true)
-    expect(res.done).toBe(true)
-    const sum = await as(B, () => rpc('complete_session', [s]))
-    expect(sum).toMatchObject({ passed: true, correct: L, total: L, points: 2 * L + 3, streak: 1 })
-    expect(sum.mastery_after).toBeGreaterThan(sum.mastery_before)
-    // Idempotent: completing twice changes nothing.
-    expect(await as(B, () => rpc('complete_session', [s]))).toEqual(sum)
-    await as(B, () => rpc('start_session', ['lesson', 'math.alg.linfn', 'medium']))
-  })
-
-  it('first answer on an easy item from θ=0 follows the Elo update exactly', async () => {
-    const C = '00000000-0000-0000-0000-00000000000c'
-    await db.exec(`insert into auth.users values ('${C}')`)
-    const s = await as(C, () => rpc<string>('start_session', ['lesson', 'math.alg.ineq', 'easy']))
-    await answer(C, s, true)
-    const m = await one<{ theta: number; n: number }>(`select theta, n from public.mastery where user_id = $1`, [C])
-    // K = 0.8, P = σ(0 − (−1)) → θ = 0.8 · (1 − σ(1))
-    expect(m.theta).toBeCloseTo(0.8 * (1 - 1 / (1 + Math.exp(-1))), 10)
-    expect(m.n).toBe(1)
-  })
-
-  it('a miss is re-asked once at the end without moving mastery again', async () => {
-    const D = '00000000-0000-0000-0000-00000000000d'
-    await db.exec(`insert into auth.users values ('${D}')`)
-    const s = await as(D, () => rpc<string>('start_session', ['lesson', 'math.alg.systems', 'easy']))
-    const L = await qlen(s)
-    const r = await answer(D, s, false)
-    expect(r).toMatchObject({ correct: false, mistakes_left: 4 })
-    expect(r.explanation.length).toBeGreaterThan(10)
-    const q = await one<{ len: number; first: string; last: string }>('select cardinality(queue) len, queue[1] first, queue[cardinality(queue)] last from public.sessions where id = $1', [s])
-    expect(q.len).toBe(L + 1)
-    expect(q.last).toBe(q.first)
-    for (let i = 0; i < L - 1; i++) await answer(D, s, true)
-    const n1 = (await one<{ n: number }>(`select n from public.mastery where user_id = $1`, [D])).n
-    await answer(D, s, true) // the re-ask
-    expect((await one<{ n: number }>(`select n from public.mastery where user_id = $1`, [D])).n).toBe(n1)
-    expect(await one(`select count(*)::int c from public.review_items where user_id = $1`, [D])).toEqual({ c: 1 })
-    const sum = await as(D, () => rpc('complete_session', [s]))
-    expect(sum).toMatchObject({ correct: L - 1, total: L, missed: 1, passed: L - 1 >= Math.ceil(0.75 * L), points: (L - 1) * 2 + 1 + 3 })
-  })
-
-  it('five misses end the lesson (mistake budget) without passing', async () => {
-    const E = '00000000-0000-0000-0000-00000000000e'
-    await db.exec(`insert into auth.users values ('${E}')`)
-    const s = await as(E, () => rpc<string>('start_session', ['lesson', 'math.alg.lin2', 'easy']))
-    let r: any
-    for (let i = 0; i < 5; i++) r = await answer(E, s, false)
-    expect(r).toMatchObject({ done: true, mistakes_left: 0 })
-    const sum = await as(E, () => rpc('complete_session', [s]))
-    expect(sum).toMatchObject({ status: 'failed', passed: false })
-    expect(await one(`select count(*)::int c from public.level_progress where user_id = $1`, [E])).toEqual({ c: 0 })
-  })
-
-  it('refuses to complete an unfinished session', async () => {
-    const s = await as(A, () => rpc<string>('start_session', ['lesson', 'math.alg.lin1', 'easy']))
-    await expect(as(A, () => rpc('complete_session', [s]))).rejects.toThrow(/not finished/)
-  })
-})
-
-describe('diagnostic', () => {
-  it('serves 3 adaptive items per domain, gives no feedback, and seeds all skills', async () => {
-    const F = '00000000-0000-0000-0000-00000000000f'
-    await db.exec(`insert into auth.users values ('${F}')`)
-    const s = await as(F, () => rpc<string>('start_session', ['diagnostic']))
-    const tiers: string[] = []
-    for (let i = 0; i < 24; i++) {
-      const n = await as(F, () => rpc('next_item', [s]))
-      expect(n).toMatchObject({ done: false, index: i, total: 24 })
-      tiers.push(n.item.tier)
-      const r = await answer(F, s, i % 3 === 0) // right on the first item of each domain, then wrong
-      expect(r).toEqual({ done: i === 23 })
-    }
-    // Per domain: medium → (correct) hard → (wrong) medium
-    for (let d = 0; d < 8; d++) expect(tiers.slice(d * 3, d * 3 + 3)).toEqual(['medium', 'hard', 'medium'])
-    const sum = await as(F, () => rpc('complete_session', [s]))
-    expect(sum.domains).toHaveLength(8)
-    expect(await one(`select count(*)::int c from public.mastery where user_id = $1`, [F])).toEqual({ c: 29 })
-  })
-})
-
-describe('streak (timezone-safe)', () => {
-  const G = '00000000-0000-0000-0000-000000000001'
-  const streak = async (ts: string) => {
-    await db.query('select public.apply_streak($1, $2::timestamptz)', [G, ts])
-    return one<{ streak: number; freezes: number; last_active: string }>(
-      `select streak, freezes, to_char(last_active, 'YYYY-MM-DD') last_active from public.profiles where id = $1`, [G])
+/** Plays a lesson or placement to the end, answering right or wrong. Returns the final reply. */
+async function play(uid: string, learner: string, lesson: any, right: (pos: number) => boolean = () => true) {
+  let view = lesson, last: any
+  while (!view.done) {
+    const a = await answerOf(view.id, view.pos)
+    const choice = right(view.pos) ? a : (a + 1) % view.question.choices.length
+    last = await call(db, uid, 'submit_answer', { p_learner: learner, p_lesson: view.id, p_pos: view.pos, p_choice: choice })
+    view = last.lesson
   }
-  beforeAll(async () => {
-    await db.exec(`insert into auth.users values ('${G}'); update public.profiles set timezone = 'America/Los_Angeles' where id = '${G}';`)
-  })
+  return last
+}
 
-  it('uses the local calendar day, not UTC', async () => {
-    // 05:00 UTC on Mar 1 is still Feb 28 in Los Angeles.
-    expect(await streak('2027-03-01T05:00:00Z')).toMatchObject({ streak: 1, last_active: '2027-02-28' })
-    // Later the same local day: no change.
-    expect(await streak('2027-03-01T07:59:00Z')).toMatchObject({ streak: 1, last_active: '2027-02-28' })
-    // 08:00 UTC = midnight PST on Mar 1: next local day.
-    expect(await streak('2027-03-01T08:00:00Z')).toMatchObject({ streak: 2, last_active: '2027-03-01' })
-  })
+/** A learner who has finished the starting check (skipped directly). */
+async function placed(grade = 4) {
+  const p = await parent(grade)
+  await db.query('update app.learners set placed = true where id = $1', [p.learner])
+  return p
+}
 
-  it('counts consecutive days across a DST change', async () => {
-    // US DST starts 2027-03-14; one day each from Mar 2 to Mar 15 local time.
-    let s: any
-    for (let d = 2; d <= 15; d++) s = await streak(`2027-03-${String(d).padStart(2, '0')}T20:00:00Z`)
-    expect(s).toMatchObject({ streak: 16, last_active: '2027-03-15' })
+describe('access', () => {
+  it('lets signed-out visitors run nothing', async () => {
+    const open = await db.query<{ fn: string }>(`select p.oid::regprocedure::text as fn from pg_proc p join pg_namespace n on n.oid = p.pronamespace
+      where n.nspname in ('public', 'app') and has_function_privilege('anon', p.oid, 'execute') and has_schema_privilege('anon', n.oid, 'usage')`)
+    expect(open.rows).toEqual([])
   })
-
-  it('awards freezes at milestones (max 2) and spends one on a single missed day', async () => {
-    // Streak passed 7 and 14 → 2 freezes.
-    expect((await one<{ freezes: number }>(`select freezes from public.profiles where id = $1`, [G])).freezes).toBe(2)
-    // Skip Mar 16, practice Mar 17 → freeze used, streak continues.
-    expect(await streak('2027-03-17T20:00:00Z')).toMatchObject({ streak: 17, freezes: 1 })
-    // Skip two days → reset.
-    expect(await streak('2027-03-20T20:00:00Z')).toMatchObject({ streak: 1, freezes: 1 })
+  it('gives signed-in users no direct table access and RLS is on everywhere', async () => {
+    expect((await db.query(`select 1 from pg_class c join pg_namespace n on n.oid = c.relnamespace where n.nspname in ('app', 'public') and c.relkind = 'r' and not c.relrowsecurity`)).rows).toEqual([])
+    const uid = await newUser(db)
+    await db.query(`select set_config('request.jwt.claim.sub', $1, false)`, [uid])
+    await db.exec('set role authenticated')
+    await expect(db.query('select * from app.words')).rejects.toThrow(/permission denied/)
+    await db.exec('reset role')
   })
-
-  it('does not double-count when the timezone moves "today" backwards', async () => {
-    await db.exec(`update public.profiles set timezone = 'Asia/Tokyo' where id = '${G}'`)
-    const before = await streak('2027-03-21T16:00:00Z') // Mar 22 in Tokyo → +1
-    expect(before).toMatchObject({ streak: 2, last_active: '2027-03-22' })
-    await db.exec(`update public.profiles set timezone = 'Pacific/Honolulu' where id = '${G}'`)
-    // Same instant + 1h is still Mar 21 in Honolulu: earlier than last_active, so no change.
-    expect(await streak('2027-03-21T17:00:00Z')).toMatchObject({ streak: 2, last_active: '2027-03-22' })
+  it('keeps one family out of another', async () => {
+    const a = await placed(), b = await placed()
+    for (const fn of ['get_home', 'start_lesson', 'get_words', 'get_shop', 'get_league', 'delete_learner'])
+      await expect(call(db, b.uid, fn, { p_learner: a.learner }), fn).rejects.toThrow(/profile not found/)
+    const lesson = await call(db, a.uid, 'start_lesson', { p_learner: a.learner })
+    await expect(call(db, b.uid, 'submit_answer', { p_learner: b.learner, p_lesson: lesson.id, p_pos: 0, p_choice: 0 })).rejects.toThrow(/lesson not found/)
   })
 })
 
-describe('spaced review (Leitner)', () => {
-  it('promotes a due item on a correct answer and schedules the next interval', async () => {
-    const H = '00000000-0000-0000-0000-000000000002'
-    await db.exec(`insert into auth.users values ('${H}')`)
-    const s = await as(H, () => rpc<string>('start_session', ['lesson', 'math.psda.percent', 'easy']))
-    await answer(H, s, false)
-    const rv = await one<{ item_id: string; box: number }>(`select item_id, box from public.review_items where user_id = $1`, [H])
-    expect(rv.box).toBe(1)
-    await expect(as(H, () => rpc('start_session', ['review']))).rejects.toThrow(/no items/)
-    await db.query(`update public.review_items set due = public.local_day($1) where user_id = $1`, [H])
-    const r = await as(H, () => rpc<string>('start_session', ['review']))
-    await answer(H, r, true)
-    const after = await one<{ box: number; days: number }>(
-      `select box, due - public.local_day($1) days from public.review_items where user_id = $1`, [H])
-    expect(after).toEqual({ box: 2, days: 3 })
+describe('accounts', () => {
+  it('turns under-13s away from self sign-up and stores nothing', async () => {
+    const uid = await newUser(db)
+    const year = new Date().getUTCFullYear() - 10
+    await expect(call(db, uid, 'setup_account', { p_kind: 'self', p_birth_year: year, p_birth_month: 1 })).rejects.toThrow(/grown-up/)
+    expect((await one(db, 'select count(*)::int as n from app.accounts where id = $1', [uid])).n).toBe(0)
+    const ok = await call(db, uid, 'setup_account', { p_kind: 'self', p_birth_year: year - 8, p_birth_month: 1 })
+    expect(ok.kind).toBe('self')
+    await call(db, uid, 'create_learner_profile', { p_adj: 0, p_animal: 0, p_grade: 9 })
+    await expect(call(db, uid, 'create_learner_profile', { p_adj: 0, p_animal: 1, p_grade: 9 })).rejects.toThrow(/no more/)
+  })
+  it('requires a picture PIN for child profiles and locks after five wrong tries', async () => {
+    const { uid, learner } = await parent()
+    await expect(call(db, uid, 'create_learner_profile', { p_adj: 1, p_animal: 1, p_grade: 1 })).rejects.toThrow(/three pictures/)
+    for (let i = 0; i < 5; i++) expect((await call(db, uid, 'check_pin', { p_learner: learner, p_pin: [0, 0, 0] })).ok).toBe(false)
+    const locked = await call(db, uid, 'check_pin', { p_learner: learner, p_pin: [1, 2, 3] })
+    expect(locked.ok).toBe(false)
+    expect(locked.wait_seconds).toBeGreaterThan(200)
+    await db.query('update app.learners set pin_locked_until = null where id = $1', [learner])
+    expect((await call(db, uid, 'check_pin', { p_learner: learner, p_pin: [1, 2, 3] })).ok).toBe(true)
+  })
+  it('keeps child profiles off leaderboards until the grown-up turns them on', async () => {
+    const { uid } = await parent()
+    expect((await call(db, uid, 'get_account')).learners[0].on_leaderboard).toBe(false)
+  })
+  it('exports without PIN secrets and deletes everything', async () => {
+    const { uid, learner } = await placed()
+    await play(uid, learner, await call(db, uid, 'start_lesson', { p_learner: learner }))
+    const data = await call(db, uid, 'export_my_data')
+    expect(data.profiles[0].words.length).toBeGreaterThan(0)
+    expect(JSON.stringify(data)).not.toMatch(/pin_hash|pin_salt/)
+    await call(db, uid, 'delete_account')
+    for (const t of ['app.accounts where id', 'app.learners where account_id']) expect((await one(db, `select count(*)::int as n from ${t} = $1`, [uid])).n).toBe(0)
+    expect((await one(db, 'select count(*)::int as n from app.progress where learner_id = $1', [learner])).n).toBe(0)
   })
 })
 
-describe('home', () => {
-  it('returns path data without answers', async () => {
-    const h = await as(A, () => rpc('get_home'))
-    expect(h.skills).toHaveLength(29)
-    expect(h.skills[0]).toHaveProperty('counts')
-    expect(JSON.stringify(h)).not.toMatch(/"answer"/)
+describe('lessons', () => {
+  it('never sends the answer and refuses a second grading of one question', async () => {
+    const { uid, learner } = await placed()
+    const lesson = await call(db, uid, 'start_lesson', { p_learner: learner })
+    expect(Object.keys(lesson.question).sort()).toEqual(['choices', 'prompt', 'say', 't'])
+    await call(db, uid, 'submit_answer', { p_learner: learner, p_lesson: lesson.id, p_pos: 0, p_choice: 0 })
+    await expect(call(db, uid, 'submit_answer', { p_learner: learner, p_lesson: lesson.id, p_pos: 0, p_choice: 0 })).rejects.toThrow(/already answered/)
+  })
+  it('asks a missed word again and puts it back in box 1', async () => {
+    const { uid, learner } = await placed()
+    const lesson = await call(db, uid, 'start_lesson', { p_learner: learner })
+    const end = await play(uid, learner, lesson, (pos) => pos !== 0)
+    expect(end.lesson.length).toBe(lesson.length + 1)
+    expect(end.summary.wrong).toBe(1)
+  })
+  it('pays XP for a word once a day, so replaying cannot farm points', async () => {
+    const { uid, learner } = await placed()
+    let total = 0
+    for (let i = 0; i < 9; i++) total += (await play(uid, learner, await call(db, uid, 'start_lesson', { p_learner: learner }))).summary.xp
+    expect((await call(db, uid, 'get_home', { p_learner: learner })).xp).toBe(total)
+    // Every word met pays at most once today, plus at most one finishing bonus per lesson.
+    const met = (await one(db, 'select count(*)::int as n from app.progress where learner_id = $1', [learner])).n
+    expect(total).toBeLessThanOrEqual(met * 10 + 9 * 10)
+    // A review of words already paid for today earns nothing at all.
+    await db.query('update app.progress set due = current_date - 1 where learner_id = $1', [learner])
+    const review = await play(uid, learner, await call(db, uid, 'start_lesson', { p_learner: learner, p_review: true }))
+    expect(review.summary).toMatchObject({ xp: 0, coins: 0 })
+  })
+  it('unlocks the next unit at 80% mastered, then the next level', async () => {
+    const { uid, learner } = await placed(4)
+    let ups = 0, levelUp = false
+    for (let i = 0; i < 60 && !levelUp; i++) {
+      const end = await play(uid, learner, await call(db, uid, 'start_lesson', { p_learner: learner }))
+      if (end.summary.unit_up) ups++
+      levelUp = end.summary.level_up
+    }
+    expect(ups).toBe(2)
+    expect((await call(db, uid, 'get_home', { p_learner: learner })).level).toBe(5)
+  }, 30_000)
+  it('can build every question type at every grade', async () => {
+    const rows = await db.query<{ id: string; t: string }>('select w.id, t from app.words w, unnest(app.types_for(w)) t')
+    expect(rows.rows.length).toBeGreaterThan(1000)
+    const bad = await db.query(`select w.id, t, q from app.words w, unnest(app.types_for(w)) t, lateral (select app.question(w.id, t) as q) x
+      where (q ->> 'a') is null or jsonb_array_length(q -> 'choices') < 3
+        or (select count(distinct c) from jsonb_array_elements_text(q -> 'choices') c) <> jsonb_array_length(q -> 'choices')
+        or q -> 'choices' @> 'null'`)
+    expect(bad.rows).toEqual([])
+  }, 60_000)
+  it('places a learner lower when they miss and higher when they do not', async () => {
+    const low = await parent(6), high = await parent(6)
+    const run = async (p: { uid: string; learner: string }, right: boolean) =>
+      (await play(p.uid, p.learner, await call(db, p.uid, 'start_placement', { p_learner: p.learner }), () => right)).summary.level
+    expect(await run(low, false)).toBe(0)
+    expect(await run(high, true)).toBe(7) // never more than one level above the school grade
+  })
+  it('needs the starting check before lessons from grade 2 up', async () => {
+    const { uid, learner } = await parent(5)
+    await expect(call(db, uid, 'start_lesson', { p_learner: learner })).rejects.toThrow(/starting check/)
+  })
+})
+
+describe('rewards, leagues and classes', () => {
+  it('pays quests once and sells only what the coins cover', async () => {
+    const { uid, learner } = await placed()
+    await expect(call(db, uid, 'claim_quest', { p_learner: learner, p_code: 'lesson' })).rejects.toThrow(/nothing/)
+    await play(uid, learner, await call(db, uid, 'start_lesson', { p_learner: learner }))
+    await call(db, uid, 'claim_quest', { p_learner: learner, p_code: 'lesson' })
+    await expect(call(db, uid, 'claim_quest', { p_learner: learner, p_code: 'lesson' })).rejects.toThrow(/nothing/)
+    await expect(call(db, uid, 'buy_item', { p_learner: learner, p_code: 'pirate_hat' })).rejects.toThrow(/not enough/)
+    await expect(call(db, uid, 'set_look', { p_learner: learner, p_slot: 'hat', p_value: 'pirate_hat' })).rejects.toThrow(/don't have/)
+    await db.query('update app.learners set coins = 500 where id = $1', [learner])
+    await call(db, uid, 'buy_item', { p_learner: learner, p_code: 'pirate_hat' })
+    await call(db, uid, 'set_look', { p_learner: learner, p_slot: 'hat', p_value: 'pirate_hat' })
+    expect((await call(db, uid, 'get_shop', { p_learner: learner })).outfit).toEqual({ hat: 'pirate_hat' })
+  })
+  it('shows only opted-in profiles and hides them at once when turned off', async () => {
+    const a = await placed(), b = await placed()
+    await call(db, a.uid, 'update_learner', { p_learner: a.learner, p_on_leaderboard: true })
+    for (const p of [a, b]) await play(p.uid, p.learner, await call(db, p.uid, 'start_lesson', { p_learner: p.learner }))
+    const board = await call(db, a.uid, 'get_league', { p_learner: a.learner })
+    expect(board.rows.filter((r: any) => r.me)).toHaveLength(1)
+    expect(board.rows).toHaveLength(1)
+    expect(Object.keys(board.rows[0]).sort()).toEqual(['adj', 'animal', 'color', 'crown', 'me', 'outfit', 'xp'])
+    await call(db, a.uid, 'update_learner', { p_learner: a.learner, p_on_leaderboard: false })
+    expect((await call(db, a.uid, 'get_league', { p_learner: a.learner })).rows).toEqual([])
+  })
+  it('lets a grown-up join a class by code, and only teachers see rosters', async () => {
+    const teacher = await newUser(db)
+    await call(db, teacher, 'setup_account', { p_kind: 'teacher' })
+    const id = await call<string>(db, teacher, 'create_class', { p_grade: 4, p_name: 3 })
+    const code = (await call(db, teacher, 'list_classes'))[0].code
+    const { uid, learner } = await placed()
+    await expect(call(db, uid, 'list_classes')).rejects.toThrow(/teachers only/)
+    expect((await call(db, uid, 'join_class', { p_learner: learner, p_code: code.toLowerCase() })).ok).toBe(true)
+    expect((await call(db, teacher, 'list_classes'))[0].students).toHaveLength(1)
+    for (let i = 0; i < 5; i++) expect((await call(db, uid, 'join_class', { p_learner: learner, p_code: 'ZZZZZZ' })).ok).toBe(false)
+    expect((await call(db, uid, 'join_class', { p_learner: learner, p_code: code })).reason).toMatch(/Too many/)
+    await call(db, teacher, 'manage_class', { p_class: id, p_action: 'remove', p_learner: learner })
+    expect((await call(db, teacher, 'list_classes'))[0].students).toEqual([])
   })
 })

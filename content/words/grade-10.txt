@@ -1,0 +1,39 @@
+# grade: 10
+# status: draft
+# source: AI-drafted (Claude)
+# license: original
+# reviewed_by:
+# reviewed_at:
+# word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
+ameliorate||to make something better|The new policy may ameliorate traffic.|improve|worsen||melior=better|g
+corroborate||to confirm with additional evidence|Two witnesses corroborate her story.|verify|refute||robor=strength|n
+didactic||intended to teach, sometimes in a preachy way|The novel becomes didactic near the end.|instructive|||didact=teach|n
+equivocate||to use vague language to avoid committing|The mayor began to equivocate when asked.|hedge|||equi-=equal|b
+hyperbole||deliberate exaggeration for effect|Saying "I waited forever" is hyperbole.|overstatement|understatement||hyper-=over|n
+intrepid||fearless and adventurous|The intrepid explorers crossed the ice.|daring|cowardly||in-=not|g
+laconic||using very few words|His laconic reply was simply "No."|terse|talkative|||n
+ostentatious||showy in a way meant to impress|The mansion's gold gates were ostentatious.|flashy|modest||ostent=display|b
+perfunctory||done with little care or interest|He gave the report a perfunctory glance.|cursory|thorough||funct=perform|b
+venerable||respected because of age or wisdom|The venerable oak has stood for centuries.|esteemed|disreputable||vener=worship|g
+
+aberration||a departure from what is normal|The low score was an aberration.|anomaly|norm||ab-=away|n
+clandestine||done in secret|They held a clandestine meeting.|covert|open||clam=secretly|n
+disingenuous||not sincere; pretending to know less than one does|Her surprise seemed disingenuous.|insincere|candid||dis-=not|b
+ebullient||overflowing with enthusiasm|The crowd was ebullient after the win.|exuberant|gloomy||bull=boil|g
+garrulous||talking too much, especially about trivial things|The garrulous driver never paused.|chatty|taciturn||garr=chatter|b
+impetuous||acting quickly without thinking|An impetuous purchase emptied his wallet.|rash|cautious||pet=rush|b
+munificent||extremely generous|A munificent gift rebuilt the school.|lavish|stingy||muni=gift|g
+obstinate||stubbornly refusing to change|The obstinate mule would not move.|stubborn|compliant||ob-=against|b
+prudent||careful and sensible about the future|It is prudent to save for emergencies.|wise|reckless||prud=foresee|g
+surreptitious||kept secret because it would not be approved|She made a surreptitious recording.|stealthy|blatant||sub-=under|b
+
+admonish||to warn or gently scold|The coach will admonish late players.|reprimand|praise||mon=warn|n
+capitulate||to give in and stop resisting|The city refused to capitulate.|surrender|resist||capit=head|b
+dogmatic||stating opinions as if they were certain facts|He is too dogmatic to consider other views.|opinionated|open-minded||dogma=opinion|b
+enervate||to drain someone of energy|The humid air can enervate even athletes.|sap|invigorate||e-=out|b
+fecund||able to produce a great deal|The fecund valley fed the whole region.|fertile|barren|||g
+indolent||lazy|The indolent cat slept all afternoon.|idle|industrious||dol=pain|b
+mercurial||changing mood or mind quickly|His mercurial temper made him hard to read.|volatile|steady||mercur=Mercury|n
+pernicious||causing serious harm, often gradually|Rumors can have a pernicious effect.|harmful|benign||nec=death|b
+quixotic||idealistic in an unrealistic way|His quixotic plan was to end all traffic.|impractical|realistic|||n
+sanguine||cheerfully hopeful|She remains sanguine about the results.|optimistic|pessimistic||sangu=blood|g

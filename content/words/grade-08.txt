@@ -1,0 +1,39 @@
+# grade: 8
+# status: draft
+# source: AI-drafted (Claude)
+# license: original
+# reviewed_by:
+# reviewed_at:
+# word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
+aesthetic||concerned with beauty|The garden has great aesthetic appeal.|artistic|unattractive||aesthet=perceive|n
+apprehensive||worried that something bad may happen|She felt apprehensive before the interview.|anxious|confident||prehend=seize
+connotation||a feeling or idea a word suggests|The word "cheap" has a negative connotation.|implication|||con-=with
+debilitate||to make someone very weak|The fever can debilitate a patient.|weaken|strengthen||de-=away
+epitome||a perfect example of something|He is the epitome of patience.|embodiment|||epi-=upon
+fallacy||a mistaken belief or faulty reasoning|It is a fallacy that lightning never strikes twice.|misconception|truth||fall=deceive
+incredulous||unwilling or unable to believe something|She gave me an incredulous look.|skeptical|convinced||in-=not
+juxtapose||to place side by side for contrast|The artist likes to juxtapose light and shadow.|compare|separate||juxta-=near
+paradox||a statement that seems to contradict itself but may be true|It is a paradox that standing still can be tiring.|contradiction|||para-=beyond
+ubiquitous||seeming to be everywhere|Smartphones are now ubiquitous.|widespread|rare||ubi=where
+
+acquiesce||to accept something without protest|He chose to acquiesce to the plan.|comply|resist||quies=rest
+belligerent||eager to fight or argue|The belligerent customer began shouting.|aggressive|peaceful||bell=war
+circumvent||to find a way around a rule or obstacle|They tried to circumvent the rules.|bypass|confront||circum-=around
+deference||polite respect for someone's wishes or judgment|He spoke with deference to his elders.|respect|defiance||de-=down
+ephemeral||lasting a very short time|The beauty of the blossoms is ephemeral.|fleeting|lasting||hemer=day
+exacerbate||to make a bad situation worse|Scratching will only exacerbate the rash.|aggravate|soothe||acer=sharp
+fastidious||very hard to please about details|He is fastidious about keeping his notes neat.|fussy|sloppy
+magnanimous||generous, especially toward a rival|The winner was magnanimous in victory.|noble|petty||anim=spirit
+precarious||not secure and likely to fall or fail|The ladder was in a precarious position.|unstable|secure||prec=pray
+venerate||to honor with great respect|Many cultures venerate their ancestors.|revere|scorn||vener=worship
+
+anomaly||something that differs from what is normal|The warm day in January was an anomaly.|irregularity|norm||an-=not
+disparate||very different in kind|The club brings together disparate people.|dissimilar|alike||dis-=apart
+enigma||something hard to explain or understand|The stone circle remains an enigma.|mystery|||aenigm=riddle
+furtive||done secretly to avoid being noticed|He took a furtive glance at the clock.|sneaky|open||fur=thief
+inundate||to overwhelm with a flood or a large amount|Fans inundate the singer with letters.|swamp|drain||und=wave
+obfuscate||to make something unclear on purpose|Long words can obfuscate the point.|obscure|clarify||fusc=dark
+parsimonious||very unwilling to spend money|The parsimonious landlord refused to fix the heater.|stingy|generous||pars=spare
+reticent||not willing to share thoughts or feelings|He was reticent about his past.|reserved|talkative||tacere=be silent
+soporific||causing sleep|The speaker's soporific voice made us yawn.|sleep-inducing|stimulating||sopor=deep sleep
+vindicate||to show that someone was right or not guilty|New evidence may vindicate her.|clear|blame||vindic=avenge

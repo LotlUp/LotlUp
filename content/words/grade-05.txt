@@ -1,0 +1,39 @@
+# grade: 5
+# status: draft
+# source: AI-drafted (Claude)
+# license: original
+# reviewed_by:
+# reviewed_at:
+# word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
+accumulate||to gather or pile up over time|Snow can accumulate quickly in a storm.|collect|disperse
+ambition||a strong wish to achieve something|Her ambition is to become a doctor.|goal|apathy
+appropriate||right for the situation|Wear appropriate shoes for hiking.|suitable|improper
+contribute||to give something to help a shared effort|Everyone can contribute an idea.|donate|withhold
+diminish||to become less|The noise began to diminish after dark.|lessen|grow
+elaborate||having many careful details|They built an elaborate sandcastle.|detailed|simple
+hostile||unfriendly and ready to fight|The goose gave us a hostile stare.|unfriendly|welcoming
+illustrate||to explain with examples or pictures|The graph will illustrate our findings.|depict|obscure
+modify||to change something slightly|We had to modify the recipe.|alter|preserve
+vivid||very bright and clear|She had a vivid memory of the beach.|striking|faint
+
+anticipate||to expect and prepare for something|We anticipate a large crowd.|expect|doubt
+coincide||to happen at the same time|My birthday will coincide with the holiday.|overlap|differ
+diligent||working hard and carefully|The diligent student checked every answer.|hardworking|lazy
+endure||to put up with something difficult for a long time|Camels can endure days without water.|withstand|quit
+flourish||to grow strongly and well|Tomatoes flourish in warm soil.|thrive|wither
+genuine||real and not fake|The ring is made of genuine gold.|authentic|fake
+indicate||to point out or show|Dark clouds indicate that rain is coming.|signal|conceal
+obstacle||something that makes progress difficult|Fear was the biggest obstacle she faced.|hurdle|aid
+perceive||to notice or understand through the senses|Dogs perceive sounds that we cannot.|notice|miss
+sufficient||as much as is needed|We have sufficient food for the trip.|enough|lacking
+
+candid||honest and direct|He gave a candid answer about his mistake.|frank|evasive
+compel||to force someone to do something|The law can compel drivers to stop.|force|prevent
+deceive||to make someone believe something false|The optical trick can deceive your eyes.|mislead|enlighten
+immense||extremely large|The library has an immense collection.|vast|slight
+meticulous||extremely careful about details|The artist was meticulous with each line.|precise|careless
+neutral||not taking either side|The referee must stay neutral.|impartial|biased
+prosper||to succeed, often with money or health|The town began to prosper after the railway came.|succeed|struggle
+restore||to bring back to how it was before|Workers will restore the old painting.|renew|damage
+tedious||long and boring|Sorting the screws was a tedious job.|dull|exciting
+vulnerable||able to be easily hurt|Young turtles are vulnerable to birds.|exposed|protected

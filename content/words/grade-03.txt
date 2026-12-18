@@ -1,0 +1,39 @@
+# grade: 3
+# status: draft
+# source: AI-drafted (Claude)
+# license: original
+# reviewed_by:
+# reviewed_at:
+# word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
+accomplish|🏆|to succeed in doing something|You can accomplish a lot with practice.|achieve|fail|accompany,accordion,account
+cautious|⚠️|careful to avoid danger|Be cautious when you cross the street.|careful|reckless|curious,cushions,caution
+dazzling|✨|so bright that it is hard to look at|The dazzling fireworks lit the sky.|brilliant|dull|drizzling,dangling,darling
+eager|🙋|wanting very much to do something|She was eager to start the game.|keen|unwilling|eagle,either,edge
+harvest|🌾|the gathering of ripe crops|The farmers work hard at harvest time.|crop||harness,harmless,hardest
+predict|🔮|to say what you think will happen|Can you predict how the story ends?|foresee||protect,present,pretend
+rapid|🚄|happening very quickly|The river has a rapid current.|swift|slow|rabbit,rapper,ripped
+scarce|🏜️|hard to find because there is little of it|Water is scarce in the desert.|rare|plentiful|scare,scars,scarf
+timid|🐰|shy and easily frightened|The timid rabbit hid in the grass.|shy|bold|tinted,timber,limit
+vanish|🎩|to disappear suddenly|The magician made the coin vanish.|disappear|appear|varnish,banish,vanilla
+
+annoy|😤|to bother someone|Loud tapping can annoy your neighbor.|bother|please|ahoy,announce,annual
+boast|📣|to talk too proudly about yourself|It is not kind to boast about winning.|brag||boost,boat,toast
+collapse|🏚️|to fall down suddenly|The old shed might collapse.|crumble||collect,collar,college
+enormity|🏔️|the very great size of something|The enormity of the mountain amazed us.|hugeness||enmity,energy,entirety
+grateful|🙏|feeling thankful|I am grateful for your help.|thankful|ungrateful|graceful,grate,greatly
+hesitate|✋|to stop briefly because you are unsure|Don't hesitate to ask a question.|pause||hesitant,heritage,headgear
+observe|👀|to watch something carefully|Scientists observe the stars.|watch|ignore|obscure,reserve,obtain
+shelter|🛖|a place that keeps you safe from weather|We found shelter from the hail.|refuge||shatter,shutter,sheltie
+tremendous|🌊|very great in size or strength|A tremendous wave crashed on shore.|huge|small|treasurers,trembles,stupendous
+valuable|💎|worth a lot|That old coin is valuable.|precious|worthless|valley,variable,available
+
+arrange|💐|to put things in a certain order|Arrange the books by size.|organize|scatter|arrest,array,strange
+bashful|🙈|shy around other people|The bashful boy waved quietly.|shy|confident|bashing,basketful,beautiful
+conquer|⛰️|to defeat or overcome|She will conquer her fear of heights.|overcome|surrender|conker,concur,conjure
+dreary|☔|dull and without cheer|It was a dreary, gray morning.|gloomy|cheerful|dreamy,weary,drapery
+flexible|🤸|able to bend without breaking|A rubber band is flexible.|bendable|stiff|flexing,flammable,feasible
+imitate|🦜|to copy what someone does|Parrots can imitate sounds.|copy||irritate,intimate,initiate
+nourish|🥗|to give food that helps something grow|Good meals nourish your body.|feed|starve|flourish,nurse,nervous
+peculiar|👽|strange or unusual|The fruit had a peculiar smell.|odd|ordinary|particular,peculate,popular
+summit|🗻|the highest point of a mountain|We reached the summit at noon.|peak|base|submit,summer,summon
+weary|😩|very tired|The weary travelers sat down.|tired|fresh|wary,worry,wiry

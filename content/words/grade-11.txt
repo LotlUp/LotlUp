@@ -1,0 +1,39 @@
+# grade: 11
+# status: draft
+# source: AI-drafted (Claude)
+# license: original
+# reviewed_by:
+# reviewed_at:
+# word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
+anachronism||something that belongs to a different time|A wristwatch in a Roman play is an anachronism.|misplacement|||ana-=against|n
+circumspect||careful to consider all risks|Investors grew circumspect after the crash.|cautious|reckless||spect=look|g
+conflate||to treat two different things as one|People often conflate weather and climate.|confuse|distinguish||con-=together|n
+diatribe||a long angry verbal attack|He launched into a diatribe against the fees.|tirade|praise||dia-=through|b
+empirical||based on observation or experiment|The claim lacks empirical support.|observed|theoretical||empir=experience|n
+idiosyncrasy||a habit peculiar to one person|Humming while reading is her idiosyncrasy.|quirk|||idio-=one's own|n
+inscrutable||impossible to read or understand|His face remained inscrutable.|unreadable|transparent||scrut=search|n
+obsequious||overly eager to please|The obsequious waiter praised every choice.|servile|assertive||sequ=follow|b
+propensity||a natural tendency|He has a propensity to interrupt.|inclination|aversion||pro-=forward|n
+ubiquity||the state of being everywhere|The ubiquity of screens worries some parents.|prevalence|scarcity||ubi=where|n
+
+acrimonious||bitter and angry in speech or manner|The talks ended in an acrimonious exchange.|bitter|friendly||acr=sharp|b
+cacophony||a harsh mixture of sounds|A cacophony of horns filled the street.|din|harmony||caco-=bad|b
+deferential||showing respect and willingness to yield|She was deferential toward her mentor.|respectful|defiant||de-=down|g
+esoteric||understood by only a few with special knowledge|The lecture covered an esoteric branch of math.|obscure|common||eso-=within|n
+iconoclast||a person who attacks established beliefs|The iconoclast rejected every tradition.|rebel|conformist||clast=break|n
+magnanimity||generosity of spirit toward others|She accepted the apology with magnanimity.|generosity|pettiness||magn=great|g
+perspicacious||quick to notice and understand things|A perspicacious reader spotted the clue.|astute|obtuse||spic=see|g
+recalcitrant||stubbornly refusing to obey|The recalcitrant printer jammed again.|defiant|obedient||calc=heel|b
+sycophant||a person who flatters to gain favor|The king ignored the sycophant.|flatterer|||phan=show|b
+vicarious||experienced through another person|Fans feel vicarious joy when the team wins.|secondhand|direct||vic=substitute|n
+
+assiduous||showing great care and persistence|Her assiduous research paid off.|diligent|negligent||sid=sit|g
+bellicose||ready to start a fight|The bellicose speech alarmed the neighbors.|warlike|peaceable||bell=war|b
+chicanery||trickery used to deceive|The contract was won through chicanery.|trickery|honesty|||b
+effrontery||shameless boldness|He had the effrontery to ask for more.|audacity|modesty||front=forehead|b
+halcyon||happy and peaceful, often of a past time|She recalled the halcyon days of summer.|idyllic|turbulent||hal=sea|g
+ineffable||too great to be put into words|The view filled us with ineffable joy.|indescribable|||in-=not|g
+obdurate||refusing to be moved or persuaded|The committee remained obdurate.|inflexible|yielding||dur=hard|b
+panacea||a solution for all problems|Technology is not a panacea.|cure-all|||pan-=all|n
+repudiate||to reject firmly|The author chose to repudiate her early work.|disown|embrace||re-=back|n
+taciturn||saying very little by habit|The taciturn farmer merely nodded.|reserved|garrulous||tac=silent|n

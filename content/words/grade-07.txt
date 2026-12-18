@@ -1,0 +1,39 @@
+# grade: 7
+# status: draft
+# source: AI-drafted (Claude)
+# license: original
+# reviewed_by:
+# reviewed_at:
+# word|emoji|definition|sentence|synonym|antonym|sounds-like|part=meaning|feel
+alleviate||to make a problem or pain less severe|Ice can alleviate the swelling.|relieve|worsen||lev=light
+bias||an unfair preference for one side|A good judge avoids bias.|prejudice|fairness
+coherent||logical and easy to follow|Her argument was clear and coherent.|logical|confusing||co-=together
+empathy||the ability to understand how someone else feels|He showed empathy to the new student.|compassion|indifference||path=feeling
+hypothesis||an idea that can be tested|Our hypothesis is that plants grow faster in light.|theory|||hypo-=under
+implicit||suggested but not said directly|There was an implicit promise in his nod.|implied|explicit||im-=in
+lucid||very clear and easy to understand|The teacher gave a lucid explanation.|clear|muddled||luc=light
+notorious||famous for something bad|The road is notorious for accidents.|infamous|reputable||not=known
+objective||based on facts rather than feelings|Scientists try to remain objective.|impartial|subjective
+resilient||able to recover quickly from trouble|Children are often remarkably resilient.|tough|fragile||re-=back
+
+adversity||serious difficulty or bad luck|The team stayed calm in the face of adversity.|hardship|fortune||ad=against
+chronic||lasting a long time or returning often|He has a chronic cough.|persistent|temporary||chron=time
+deficient||not having enough of something needed|The soil is deficient in iron.|lacking|ample||de-=down
+eloquent||able to speak or write powerfully and well|She gave an eloquent speech.|articulate|tongue-tied||loqu=speak
+feasible||possible to do|Is it feasible to finish by Friday?|workable|impossible
+gregarious||enjoying the company of others|Gregarious animals live in herds.|sociable|solitary||greg=flock
+impartial||treating all sides equally|We need an impartial referee.|fair|biased||im-=not
+malicious||intending to cause harm|The rumor was malicious.|spiteful|kind||mal-=bad
+obsolete||no longer used because something newer exists|Floppy disks are now obsolete.|outdated|current
+synthesize||to combine parts into a whole|The essay must synthesize three sources.|combine|separate||syn-=together
+
+arbitrary||based on chance or whim rather than reason|The rule seemed completely arbitrary.|random|reasoned||arbitr=judge
+catalyst||something that causes change to happen faster|The protest was a catalyst for reform.|trigger|hindrance||cata-=down
+discrepancy||a difference between things that should match|There is a discrepancy in the two totals.|mismatch|agreement||dis-=apart
+exemplary||so good that it serves as a model|Her behavior was exemplary.|outstanding|poor||exempl=example
+innate||natural from birth|Ducklings have an innate ability to swim.|inborn|learned||nat=born
+mitigate||to make something less harmful|Trees help mitigate the effects of heat.|reduce|intensify||mit=soft
+nostalgia||a warm longing for the past|The old song filled him with nostalgia.|wistfulness|||-algia=pain
+prolific||producing a great amount|She was a prolific writer of short stories.|productive|unproductive||pro-=forward
+superfluous||more than is needed|Cut any superfluous words.|unnecessary|essential||super-=above
+tenacious||refusing to give up|The tenacious climber kept going.|persistent|yielding||ten=hold
