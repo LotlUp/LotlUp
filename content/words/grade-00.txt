@@ -19,7 +19,7 @@ milk|🥛|a white drink that comes from cows|I pour milk on my cereal.|||silk,mi
 pig|🐷|a farm animal with a curly tail|The pig rolls in the mud.|||big,peg,pin
 bus|🚌|a big vehicle that carries many people|We ride the bus to school.|||bug,bun,us
 egg|🥚|a hen lays this oval thing|I ate an egg for breakfast.|||leg,beg,edge
-bee|🐝|a buzzing insect that makes honey|A bee landed on the flower.|||be,tea,see
+bee|🐝|a buzzing insect that makes honey|A bee landed on the flower.|||bed,tea,see
 car|🚗|a vehicle with four wheels that a grown-up drives|The car is parked outside.|||jar,cat,far
 moon|🌙|the thing that glows in the night sky|The moon is round tonight.|||spoon,noon,mood
 book|📕|pages with words and pictures to read|Read me the book, please.|||look,cook,boot
@@ -31,8 +31,8 @@ frog|🐸|a green animal that hops and croaks|The frog jumped into the water.|||
 star|⭐|a tiny light you see in the night sky|I can see one star.|||car,stir,stop
 apple|🍎|a round fruit that grows on trees|She bit into a red apple.|||ample,ankle,April
 house|🏠|a building where a family lives|Our house has a blue door.|||mouse,horse,hose
-rain|🌧️|water drops that fall from clouds|The rain made big puddles.|||train,ran,rein
-bear|🐻|a big furry animal that can growl|The bear sleeps all winter.|||pear,beard,bare
+rain|🌧️|water drops that fall from clouds|The rain made big puddles.|||train,ran,pain
+bear|🐻|a big furry animal that can growl|The bear sleeps all winter.|||pear,beard,bar
 kite|🪁|a toy that flies in the wind on a string|My kite went very high.|||bite,kit,cute
 drum|🥁|an instrument you tap to make a beat|He bangs the drum loudly.|||drip,plum,gum
 hand|✋|the part of your body with five fingers|Raise your hand to ask.|||sand,band,had

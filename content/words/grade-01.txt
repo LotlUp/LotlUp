@@ -30,7 +30,7 @@ music|🎵|sounds that make a song|We dance to the music.|||magic,museum,muscle
 balloon|🎈|a bag of air or gas that floats|My red balloon floated away.|||baboon,bassoon,blooming
 camp|⛺|to sleep outdoors in a tent|We will camp by the lake.|||lamp,cap,clamp
 dragon|🐉|a make-believe beast that breathes fire|The knight met a friendly dragon.|||wagon,drag,drain
-gift|🎁|a present you give to someone|I wrapped the gift with a bow.|||lift,give,grift
+gift|🎁|a present you give to someone|I wrapped the gift with a bow.|||lift,give,raft
 hungry|🍽️|needing food|I am hungry after playing.|||angry,hurry,hunter
 sleepy|😴|tired and ready for bed|The sleepy puppy yawned.|||sleeve,slippery,steep
 swim|🏊|to move through water with your body|Ducks can swim very well.|||swing,slim,swan
