@@ -11,6 +11,45 @@ import type { Account, Home, Learner } from '@/lib/learner'
 import { className, gradeName, nickname } from '@/lib/names'
 import { rpc, signOut } from '@/lib/supabase'
 
+type Report = { today: string; days: { day: string; xp: number; lessons: number }[]; tricky: { word: string; definition: string }[] }
+
+// The last seven days of practice, and the words this learner keeps missing.
+function WeekReport({ id }: { id: string }) {
+  const [report, setReport] = useState<Report>()
+  useEffect(() => { rpc<Report>('learner_report', { p_learner: id }).then(setReport, () => setReport(undefined)) }, [id])
+  if (!report) return null
+  const last = Date.parse(`${report.today}T00:00:00Z`)
+  const week = Array.from({ length: 7 }, (_, i) => {
+    const date = new Date(last - (6 - i) * 86_400_000)
+    const found = report.days.find((d) => d.day === date.toISOString().slice(0, 10))
+    return { label: date.toLocaleDateString(undefined, { weekday: 'short', timeZone: 'UTC' }), xp: found?.xp ?? 0, lessons: found?.lessons ?? 0 }
+  })
+  const top = Math.max(1, ...week.map((d) => d.xp))
+  const practised = week.filter((d) => d.lessons > 0).length
+  return (
+    <section aria-label="This week" className="space-y-2 rounded-xl border-2 border-border p-3">
+      <h3 className="font-bold">This week: practised {practised} of 7 days</h3>
+      <ol className="flex items-end gap-2">
+        {week.map((d, i) => (
+          <li key={i} className="flex flex-1 flex-col items-center justify-end gap-1 text-xs">
+            <span className="sr-only">{d.label}: {d.xp} XP, {d.lessons} {d.lessons === 1 ? 'lesson' : 'lessons'}</span>
+            <span aria-hidden className={`w-full rounded-t ${d.xp ? 'bg-primary' : 'bg-border'}`} style={{ height: d.xp ? Math.max(8, Math.round((d.xp / top) * 52)) : 4 }} />
+            <span aria-hidden className="text-text-muted">{d.label}</span>
+          </li>
+        ))}
+      </ol>
+      {report.tricky.length > 0 && (
+        <div>
+          <h4 className="font-semibold">Words that are still tricky</h4>
+          <ul className="text-sm">
+            {report.tricky.map((t) => <li key={t.word}><b>{t.word}</b>: {t.definition}</li>)}
+          </ul>
+        </div>
+      )}
+    </section>
+  )
+}
+
 function Profile({ learner, isChild, reload }: { learner: Learner; isChild: boolean; reload: () => void }) {
   const [home, setHome] = useState<Home>()
   const [classes, setClasses] = useState<{ id: string; grade: number; name: number }[]>([])
@@ -41,6 +80,7 @@ function Profile({ learner, isChild, reload }: { learner: Learner; isChild: bool
         <div><h2 className="text-lg font-bold">{name}</h2>
           {home && <p className="text-sm text-text-muted">{gradeName(home.level)} words · {home.mastered} mastered · {home.seen} met · {home.streak} day streak · {home.xp} XP</p>}</div>
       </div>
+      <WeekReport id={learner.id} />
       <label className="flex items-center justify-between gap-3">
         <span className="font-semibold">School grade</span>
         <select value={home?.grade ?? learner.grade} onChange={(e) => { if (confirm('Changing the grade restarts the starting check. Continue?')) void act('update_learner', { p_grade: Number(e.target.value) }, 'Grade changed.') }}
