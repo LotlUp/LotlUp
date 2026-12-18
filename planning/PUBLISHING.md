@@ -1,7 +1,8 @@
 # Before LotlUp can be published
 
-Status: the app runs and passes its tests against a local stand-in. It has **not** run against the real Supabase project
-or a Vercel preview, and no migration has been applied anywhere.
+Status: the app runs and passes its tests against a local stand-in. Migrations 0001–0004 were applied to LotlUp's
+Supabase project on 2026-12-18; the live functions match the tested files, and a sign-up-to-delete database test passed
+there and was rolled back. It has **not** been tried with real sign-in emails or on a Vercel preview.
 
 ## Only you can do these
 
@@ -23,14 +24,21 @@ Decide
 
 ## Going live, in order (ask before each)
 
-1. Push the `phase-1-build` branch and open a pull request.
-2. Confirm the linked Supabase project is LotlUp's, then apply migrations 0001–0004.
+1. ~~Push the `phase-1-build` branch and open a pull request.~~ Done (pull request 2).
+2. ~~Apply migrations 0001–0004 to LotlUp's project.~~ Done.
 3. `npm run seed`, then load `supabase/seed.sql` into the same project.
 4. Supabase → Authentication: keep "Confirm email" on; make the sign-up, reset and resend emails show the 6-digit code
    (`{{ .Token }}`); set the site URL; add a real email sender (the built-in one is heavily rate limited).
 5. Set the two `NEXT_PUBLIC_SUPABASE_*` values in Vercel and test the preview: sign-up, code email, a child profile, a
    lesson, the grown-ups area, a class join, and deleting an account.
 6. Merge.
+
+## Database notes
+
+- Free Supabase projects pause after about a week without use. A live app needs a paid plan.
+- Supabase's advisor warnings about "SECURITY DEFINER" functions and tables with no policies are the intended design:
+  tables are closed, and signed-in users go through functions that check ownership.
+- Its speed suggestions (six foreign keys without an index, one table without a primary key) can go in a later migration.
 
 ## Known limits
 
