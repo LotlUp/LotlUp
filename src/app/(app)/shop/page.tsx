@@ -30,6 +30,7 @@ export default function ShopPage() {
 
   return (
     <Screen className="space-y-4">
+      <h1 className="sr-only">Shop</h1>
       <div className="flex flex-col items-center gap-2">
         <Axolotl size={200} color={shop.color} outfit={shop.outfit} />
         <p className="text-xl font-bold">🪙 {shop.coins} coins</p>

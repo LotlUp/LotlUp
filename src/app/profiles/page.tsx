@@ -80,9 +80,9 @@ export default function Profiles() {
   )
   return (
     <AuthCard title="Who’s learning?" links={<><Link href="/grownups" className="font-semibold underline">Grown-ups area</Link>{out}</>}>
-      <ul className="grid grid-cols-2 gap-3">
+      <ul className="flex flex-wrap justify-center gap-3">
         {account.learners.map((l) => (
-          <li key={l.id}>
+          <li key={l.id} className="w-[calc(50%-0.375rem)]">
             <button onClick={() => (l.has_pin ? setPicked(l) : play(l.id))} className="grid min-h-12 w-full justify-items-center rounded-xl border-2 border-border bg-surface px-3 py-3 font-semibold">
               <Axolotl size={84} color={l.color} outfit={l.outfit} still label="" />
               <span>{nickname(l.adj, l.animal)}</span>
