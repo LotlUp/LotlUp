@@ -1,4 +1,5 @@
 'use client'
+import { Loading } from '@/components/Loading'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { Suspense, useEffect, useRef, useState } from 'react'
@@ -85,7 +86,7 @@ function Play() {
       <Link href="/learn" className={`${linkButton} border-2 border-border bg-surface`}>Back</Link>
     </Screen>
   )
-  if (!lesson) return <Screen><p role="status">Getting your words ready…</p></Screen>
+  if (!lesson) return <Screen className="flex flex-col"><Loading label="Getting your words ready…" /></Screen>
 
   // Finished: the summary replaces the question once the last answer's feedback is dismissed.
   const summary = reply?.summary

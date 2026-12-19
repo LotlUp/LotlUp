@@ -1,7 +1,10 @@
 'use client'
+import { Loading } from '@/components/Loading'
+import Link from 'next/link'
 import { useEffect, useState } from 'react'
+import { Axolotl } from '@/components/Axolotl'
 import { useLearner } from '@/components/Learner'
-import { Alert, Card, Screen } from '@/components/ui'
+import { Alert, Card, Screen, linkButton } from '@/components/ui'
 import { speak } from '@/lib/speak'
 import { rpc } from '@/lib/supabase'
 
@@ -14,21 +17,37 @@ export default function Words() {
   useEffect(() => { rpc<Met[]>('get_words', { p_learner: id }).then(setWords, (e) => setError(e.message)) }, [id])
   return (
     <Screen className="space-y-3">
-      <h1 className="text-2xl font-bold">My words</h1>
+      <h1 className="text-3xl font-extrabold">My words</h1>
+      {!!words?.length && (
+        <dl className="grid grid-cols-2 gap-3">
+          <Card className="text-center"><dt className="text-sm text-text-muted">Met</dt><dd className="text-3xl font-extrabold">{words.length}</dd></Card>
+          <Card className="text-center"><dt className="text-sm text-text-muted">Mastered</dt><dd className="text-3xl font-extrabold">{words.filter((w) => w.mastered).length}</dd></Card>
+        </dl>
+      )}
       {error && <Alert title="Couldn’t load your words">{error}</Alert>}
-      {!words && !error && <p role="status">Loading…</p>}
-      {words?.length === 0 && <p>Words you meet in lessons show up here.</p>}
+      {!words && !error && <Loading />}
+      {words?.length === 0 && (
+        <Card className="flex flex-col items-center gap-2 text-center">
+          <Axolotl size={140} pose="sleeping" />
+          <p className="font-semibold">Words you meet in lessons show up here.</p>
+          <Link href="/learn" className={`${linkButton} w-full bg-primary text-on-primary`}>Start a lesson</Link>
+        </Card>
+      )}
       <ul className="space-y-3">
         {words?.map((w) => (
           <li key={w.word}>
             <Card>
-              <div className="flex items-center justify-between gap-2">
-                <h2 className="font-word text-xl font-bold">{w.emoji} {w.word}</h2>
-                <button onClick={() => speak(`${w.word}. ${w.definition}`)} aria-label={`Hear ${w.word}`} className="grid size-11 place-items-center rounded-full border-2 border-border text-xl">🔊</button>
+              <div className="flex items-center gap-3">
+                {w.emoji && <span aria-hidden className="grid size-12 shrink-0 place-items-center rounded-2xl bg-surface-muted text-2xl">{w.emoji}</span>}
+                <h2 className="flex-1 font-word text-xl font-bold">{w.word}</h2>
+                <button onClick={() => speak(`${w.word}. ${w.definition}`)} aria-label={`Hear ${w.word}`} className="grid size-11 place-items-center rounded-full bg-surface-muted text-xl">🔊</button>
               </div>
-              <p>{w.definition}</p>
+              <p className="mt-2">{w.definition}</p>
               <p className="text-text-muted">{w.sentence}</p>
-              <p className="mt-1 text-sm font-semibold">{w.mastered ? '🌟 Mastered' : `Strength ${w.box} of 5`}</p>
+              <div className="mt-2 flex items-center gap-2 text-sm font-bold">
+                <span aria-hidden className="flex gap-1">{[1, 2, 3, 4, 5].map((n) => <span key={n} className={`h-2 w-6 rounded-full ${n <= w.box ? 'bg-success' : 'bg-track'}`} />)}</span>
+                <span>{w.mastered ? '🌟 Mastered' : <span className="sr-only">Strength {w.box} of 5</span>}</span>
+              </div>
             </Card>
           </li>
         ))}

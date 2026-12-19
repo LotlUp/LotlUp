@@ -7,8 +7,8 @@ export function AuthCard({ title, children, links }: { title: string; children: 
   return (
     <main className="mx-auto flex w-full max-w-[380px] flex-1 flex-col justify-center gap-6 px-4 py-10">
       <div className="flex flex-col items-center gap-3 text-center">
-        <Axolotl size={88} still />
-        <h1 className="text-2xl font-bold">{title}</h1>
+        <span className="grid size-32 place-items-center rounded-full bg-lagoon shadow-card"><Axolotl size={100} still /></span>
+        <h1 className="text-3xl font-extrabold">{title}</h1>
       </div>
       {children}
       {links && <div className="flex flex-col items-center gap-2 text-sm">{links}</div>}
@@ -16,7 +16,7 @@ export function AuthCard({ title, children, links }: { title: string; children: 
   )
 }
 
-const input = 'min-h-12 w-full rounded-xl border-2 border-border bg-surface px-4 text-text placeholder:text-text-muted'
+const input = 'min-h-12 w-full rounded-2xl border-2 border-border bg-surface px-4 text-text placeholder:text-text-muted'
 
 /** A full-width field whose placeholder reads as its label; the label is also there for screen readers. */
 export function Field({ label, error, ...props }: React.ComponentProps<'input'> & { label: string; error?: string }) {
