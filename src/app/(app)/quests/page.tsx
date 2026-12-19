@@ -62,7 +62,7 @@ export default function EventsPage() {
 
       <section aria-labelledby="events" className="space-y-3">
         <h2 id="events" className="text-xl font-extrabold">Join an event</h2>
-        {loadError && <LoadError title="Couldn’t load events" message={loadError} onRetry={() => { setLoadError(''); void load() }} />}
+        {loadError && <LoadError title="Couldn’t load events" message={loadError} onRetry={() => { setLoadError(''); void load(); void refresh() }} />}
         {!data ? !loadError && <Loading /> : data.events.map((e) => (
           <EventCard key={`${e.code}-${e.starts}`} event={e} today={data.today} busy={busy} onJoin={() => act('join_event', { p_code: e.code })} onClaim={() => claim(e)} />
         ))}

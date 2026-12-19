@@ -44,10 +44,11 @@ export function LearnerShell({ children }: { children: ReactNode }) {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- state is set after the request returns
     void refresh()
     // Next keeps hidden layouts alive: forget this player on leaving, so the next one never sees their screen.
-    return () => setState(undefined)
+    return () => { setState(undefined); setError('') }
   }, [refresh])
 
-  if (error) return <Screen><Alert title="Something went wrong">{error}</Alert><Button className="mt-4" onClick={() => { setError(''); void refresh() }}>Try again</Button></Screen>
+  // Only take over the screen when there is nothing to show. A failed refresh leaves the page up, with its own message.
+  if (error && !state) return <Screen><Alert title="Something went wrong">{error}</Alert><Button className="mt-4" onClick={() => { setError(''); void refresh() }}>Try again</Button></Screen>
   if (!state) return <Screen className="flex flex-col"><Loading /></Screen>
   const { home, look } = state
   const busy = path === '/lesson' // no navigation in the middle of a lesson

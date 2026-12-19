@@ -23,12 +23,19 @@ export default function ShopPage() {
   const [loadError, setLoadError] = useState('')
   const [asking, setAsking] = useState<string>() // the item waiting for a "yes" before coins are spent
   const [buying, setBuying] = useState(false)
+  const [armed, setArmed] = useState<string>() // the item whose "yes" may now be tapped
   const load = useCallback(() => rpc<Shop>('get_shop', { p_learner: id }).then((s) => { setShop(s); setLoadError('') }, (e) => setLoadError(e.message)), [id])
   useEffect(() => {
     void load()
     // Next keeps hidden pages alive: don't come back to an old warning or a half-made purchase.
     return () => { setError(''); setAsking(undefined) }
   }, [load])
+  // "Yes" starts switched off, so the second tap of a double tap can't spend coins, whatever the layout puts under it.
+  useEffect(() => {
+    if (!asking) return
+    const t = setTimeout(() => setArmed(asking), 500)
+    return () => { clearTimeout(t); setArmed(undefined) }
+  }, [asking])
   const retry = () => { setLoadError(''); void load() }
 
   async function act(fn: string, args: Record<string, unknown>) {
@@ -44,11 +51,10 @@ export default function ShopPage() {
   }
   if (!shop) return <Screen>{loadError ? <LoadError title="Couldn’t open the shop" message={loadError} onRetry={retry} /> : <Loading />}</Screen>
 
-  // "No" sits where the price button was, so a double tap can't spend anything.
   const confirmBuy = (code: string, name: string, price: number) => (
     <div role="group" aria-label={`Buy ${name}?`} className="mt-auto w-full space-y-2">
       <p className="font-bold">Spend <Coin /> {price}<span className="sr-only"> coins on {name}</span>?</p>
-      <Button variant="success" className="w-full" disabled={buying} onClick={() => buy(code)}>Yes, buy it</Button>
+      <Button variant="success" className="w-full" disabled={buying || armed !== code} onClick={() => buy(code)}>Yes, buy it</Button>
       <Button variant="secondary" className="w-full" disabled={buying} autoFocus onClick={() => setAsking(undefined)}>No</Button>
     </div>
   )
