@@ -95,7 +95,7 @@ quintessential||being the most typical example of something|A picnic is the quin
 
 redress||to set right a wrong|The law aims to redress past injustice.|remedy|compound|||g
 restive||unable to keep still from boredom or impatience|The restive crowd began to shout.|fidgety|calm|||b
-sacrosanct||too important to be changed or questioned|Her morning walk is sacrosanct.|inviolable|open to question|||n
+sacrosanct||too important to be changed or questioned|Her morning walk is sacrosanct.|inviolable|questionable|||n
 salutary||having a good effect, often after something unpleasant|The loss was a salutary lesson.|beneficial|harmful|||g
 sanctimonious||making a show of being morally better than others|Spare us the sanctimonious lecture.|self-righteous|humble|||b
 scintillating||brilliantly clever and lively|They enjoyed a scintillating conversation.|sparkling|tedious|||g
@@ -130,42 +130,42 @@ abstemiousness||restraint in eating and drinking|His abstemiousness was well kno
 acrimony||bitterness in speech or manner|The divorce was settled without acrimony.|rancor|goodwill|||b|n
 adventitious||happening by chance rather than design|The discovery was adventitious.|accidental|planned|||n
 aleatory||depending on chance|The composer used aleatory methods.|random|determined|||n
-ambuscade||a surprise attack from a hidden position|The patrol walked into an ambuscade.|ambush||||b
-analeptic||restoring strength or health|The broth had an analeptic effect.|restorative|draining|||g
-anfractuous||full of twists and turns|We climbed the anfractuous path.|winding|straight|||n
+harangue||a long, angry and scolding speech|The coach launched into a harangue.|tirade||||b
+grandiose||impressive in an overdone and unrealistic way|He announced a grandiose scheme.|pretentious|modest|||b
+gainsay||to deny or contradict a statement|No one could gainsay her results.|dispute|confirm|||n
 animus||a feeling of strong dislike|He bore no animus toward them.|hostility|affection||anim=mind|b
-antinomy||a contradiction between two reasonable ideas|Kant wrote of the antinomy of reason.|paradox|agreement||anti=against|n
+maladroit||clumsy or lacking tact|His maladroit comment offended the host.|awkward|adroit|||b
 aphoristic||expressed in short, clever sayings|Her aphoristic style is quotable.|pithy|rambling|||n
 
-apodictic||beyond all dispute|He spoke with apodictic certainty.|incontestable|debatable|||n
-apostrophize||to address an absent person or thing in a speech|Poets apostrophize the moon.||||| n
-appetence||a strong natural craving|He showed an appetence for praise.|craving|aversion|||n
+heterogeneous||made up of very different kinds of parts|The class was a heterogeneous group.|diverse|homogeneous|||n
+evanescent||quickly fading from sight or memory|The rainbow was bright but evanescent.|fleeting|permanent|||n
+engender||to cause a feeling or situation to arise|Honesty will engender trust.|produce|extinguish|||n
 approbate||to officially approve|The board will approbate the charter.|sanction|reject|||g
-arcanum||a deep secret known only to a few|The recipe was the family arcanum.|mystery||||n
-ataraxy||a state of calm, free from worry|The sage sought ataraxy.|serenity|turmoil|||g
+fallacious||based on a mistaken idea|The argument rests on a fallacious premise.|erroneous|valid|||b
+foment||to stir up trouble or rebellion|Agitators tried to foment unrest.|instigate|quash|||b
 avuncular||kind and friendly, like an uncle|The host had an avuncular manner.|genial|cold|||g
-bathetic||falling from the lofty into the silly|The ending was bathetic.|anticlimactic||||b
-beadle||a minor official who keeps order|The beadle hushed the crowd.|usher||||n
-billingsgate||coarse and abusive language|The debate sank into billingsgate.|vulgarity|politeness|||b|n
+forbearance||patient self-control when you are provoked|The referee showed great forbearance.|patience|impatience|||g
+efface||to wipe out or erase|Time will efface the inscription.|obliterate|preserve|||n
+edify||to teach in a way that improves the mind or character|The lecture was meant to edify the public.|enlighten|corrupt|||g
 
 blandish||to coax with flattery|No one could blandish the stern judge.|cajole|threaten|||n
-bombinate||to make a buzzing or humming noise|Bees bombinate in the lavender.|drone||||n
-borborygmus||the rumbling sound of a stomach|A loud borborygmus broke the silence.|gurgle||||n
-bruit||to spread a report or rumor widely|Do not bruit the news about.|publicize|conceal|||n
-caducity||the frailty of old age|The poem mourns human caducity.|decrepitude|youthfulness||cad=fall|b
-cachinnate||to laugh loudly and without restraint|The guests began to cachinnate.|guffaw|weep|||n
+dilatory||slow to act and causing delay|The dilatory clerk lost our forms twice.|tardy|prompt|||b
+demarcate||to mark the limits of something|A fence will demarcate the field.|delimit|blur|||n
+imperturbable||not easily upset or excited|The imperturbable pilot landed in the storm.|unflappable|excitable|||g
+extemporaneous||spoken or done without preparation|Her extemporaneous remarks moved the crowd.|unrehearsed|scripted|||n
+desiccate||to dry something out completely|The desert wind can desiccate skin.|parch|moisten|||n
 captiousness||a habit of finding petty faults|His captiousness exhausted the staff.|faultfinding|leniency|||b
 casuistry||clever but false reasoning, especially about morals|The defense relied on casuistry.|sophistry|candor|||b|n
-cenacle||a small group of writers or thinkers who meet|She joined a literary cenacle.|circle||||n
-chthonic||relating to the underworld|The myth features chthonic gods.|infernal|heavenly|||n
+effervescent||bubbly and full of high spirits|Her effervescent personality lit up the room.|vivacious|flat|||g
+exculpate||to show that someone is not guilty|New footage may exculpate the suspect.|exonerate|incriminate|||g
 
-cicatrize||to heal by forming a scar|The wound began to cicatrize.||||| n
+encomium||a speech or piece of writing that gives high praise|The retiring teacher received a warm encomium.|tribute|denunciation|||g
 colloquium||an academic meeting for discussion|The colloquium drew historians.|seminar|||loqu=speak|n
-compendious||brief but covering a great deal|A compendious guide fits the pocket.|concise|verbose|||g
-concupiscence||a strong and greedy desire|The sermon warned against concupiscence.|lust||||b
-condign||fitting and deserved, said of punishment|The villain met a condign fate.|merited|unjust|||n
-confabulate||to chat informally or invent false memories|The patient may confabulate details.|chat||||n
+impugn||to question the honesty or truth of something|I do not mean to impugn your motives.|challenge|endorse|||b
+expiate||to make up for a wrong you have done|He tried to expiate his guilt by volunteering.|atone||||n
+loquacious||tending to talk a great deal|The loquacious barber never paused.|garrulous|reticent|||n
+inure||to make someone used to something unpleasant|Hard winters inure people to cold.|accustom||||n
 consanguineous||descended from the same ancestor|The two clans were consanguineous.|related|unrelated||sangui=blood|n
-contemn||to treat with scorn|Do not contemn honest labor.|despise|respect|||b
+inimical||harmful or unfriendly toward something|Smoking is inimical to good health.|detrimental|favorable|||b
 contumely||insulting and contemptuous treatment|He bore their contumely in silence.|insolence|respect|||b|n
-coruscate||to flash and sparkle|The jewels coruscate under the lamp.|glitter||||g
+intransigent||refusing to change your views or compromise|Both sides remained intransigent.|uncompromising|flexible|||b

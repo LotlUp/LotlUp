@@ -172,11 +172,11 @@ horn|📯|a thing you blow to make a loud sound|He blew the horn.|||corn,barn,ha
 
 card|🃏|a small flat piece of stiff paper used in games|Pick a card from the pile.|||cord,cart,yard
 chain|⛓️|metal rings joined in a line|The bike has a chain.|||chair,rain,chin|||n
-peas|🫛|small round green seeds that grow in a pod|I like peas with butter.|||bees,keys,pies|||n
+melon|🍈|a big round fruit with a hard skin and sweet inside|We cut the melon into slices.|||lemon,mellow,metal
 tent|⛺|a cloth house you use for camping|We slept in a tent.|||ten,dent,test
-bike|🚲|a ride with two wheels and pedals|I ride my bike to the park.|||bite,hike,back
+bike|🚲|something with two wheels that you pedal|I ride my bike to the park.|||bite,hike,back
 hill|⛰️|a small mountain|We ran down the hill.|||hall,fill,hat
 wave|🌊|a moving hump of water in the sea|The wave splashed my feet.|||cave,wade,wag
-comb|🪮|a tool with teeth that makes your hair neat|Run the comb through your hair.|||come,cone,crumb
+vest|🦺|a top with no sleeves that you wear over a shirt|The helper wore an orange vest.|||best,nest,west
 tire|🛞|the rubber ring around a wheel|Our car has a flat tire.|||fire,time,tile
 blueberry|🫐|a small round blue fruit that grows on bushes|I picked a blueberry.|||blue,bluebird,bluebell

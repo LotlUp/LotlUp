@@ -165,7 +165,7 @@ jacket|🧥|a short coat|Zip up your jacket.|||racket,packet,jackal
 necklace|📿|jewelry you wear around your neck|She made a bead necklace.|||neckline,nickel,neck|||n
 mailbox|📫|a box where letters are delivered|The mailbox was full.|||mailbag,sandbox,toolbox
 cupcake|🧁|a small cake for one person|Each child got a cupcake.|||pancake,cup,cupboard
-jellyfish|🪼|a soft sea animal with long stingers|The jellyfish drifted by.|||jellybean,starfish,selfish
+scooter|🛴|a board on two wheels with a handle that you push with one foot|She rode her scooter down the path.|||scatter,sweeter,cooler
 accordion|🪗|an instrument you squeeze in and out to play|He played the accordion.|||according,account,acorn
 seashell|🐚|the hard home of a small sea animal|I found a pink seashell.|||seashore,eggshell,seaweed
 fireworks|🎆|bright bursts of light in the night sky|We watched fireworks.|||fireplace,firewood,fireman|||n

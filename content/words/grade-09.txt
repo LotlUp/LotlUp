@@ -152,7 +152,7 @@ benighted||lacking knowledge or understanding|The benighted rule banned all book
 bifurcate||to divide into two branches|The road will bifurcate ahead.|fork|merge||bi=two|n
 blandishment||flattery used to persuade|He resisted every blandishment.|coaxing|threat|||n|n
 bombast||speech that sounds important but says little|The candidate's bombast wore thin.|pomposity|plainness|||b|n
-bucolically||in a way that suggests country life|The cottage sat bucolically by a stream.|rustically||||g
+sobriety||the quality of being serious and self-controlled|He spoke with sobriety about the risks.|seriousness|frivolity|||n
 burnish||to polish until shiny|He began to burnish the brass.|polish|tarnish|||g
 cadge||to get something by begging|He tried to cadge a ride.|scrounge||||b
 callow||young and lacking experience|The callow recruit asked many questions.|immature|seasoned|||b
