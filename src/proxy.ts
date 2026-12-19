@@ -1,6 +1,6 @@
 import { createServerClient } from '@supabase/ssr'
 import { NextResponse, type NextRequest } from 'next/server'
-import { isPublic, safeNext } from '@/lib/auth'
+import { needsAccount, safeNext } from '@/lib/auth'
 import { isDeadSession } from '@/lib/session'
 
 /** App pages need a signed-in, verified account; everyone else goes to /login?next=<path>. */
@@ -37,7 +37,7 @@ export async function proxy(request: NextRequest) {
     response.cookies.getAll().forEach((c) => r.cookies.set(c))
     return r
   }
-  if (!signedIn && !isPublic(pathname)) return to(`/login?${dead ? 'expired=1&' : ''}next=${encodeURIComponent(pathname + search)}`)
+  if (!signedIn && needsAccount(pathname)) return to(`/login?${dead ? 'expired=1&' : ''}next=${encodeURIComponent(pathname + search)}`)
   // Signed-in learners skip the landing page and the sign-in/sign-up screens.
   if (signedIn && ['/', '/start', '/login', '/signup'].includes(pathname)) return to(safeNext(searchParams.get('next')))
   return response

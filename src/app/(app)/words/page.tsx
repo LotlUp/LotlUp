@@ -1,10 +1,10 @@
 'use client'
 import { Loading } from '@/components/Loading'
 import Link from 'next/link'
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { Axolotl } from '@/components/Axolotl'
 import { useLearner } from '@/components/Learner'
-import { Alert, Card, Screen, linkButton } from '@/components/ui'
+import { Card, LoadError, Screen, linkButton } from '@/components/ui'
 import { speak } from '@/lib/speak'
 import { rpc } from '@/lib/supabase'
 
@@ -14,7 +14,8 @@ export default function Words() {
   const { id } = useLearner()
   const [words, setWords] = useState<Met[]>()
   const [error, setError] = useState('')
-  useEffect(() => { rpc<Met[]>('get_words', { p_learner: id }).then(setWords, (e) => setError(e.message)) }, [id])
+  const load = useCallback(() => rpc<Met[]>('get_words', { p_learner: id }).then((w) => { setWords(w); setError('') }, (e) => setError(e.message)), [id])
+  useEffect(() => { void load() }, [load])
   return (
     <Screen className="space-y-3">
       <h1 className="text-3xl font-extrabold">My words</h1>
@@ -24,7 +25,7 @@ export default function Words() {
           <Card className="text-center"><dt className="text-sm text-text-muted">Mastered</dt><dd className="text-3xl font-extrabold">{words.filter((w) => w.mastered).length}</dd></Card>
         </dl>
       )}
-      {error && <Alert title="Couldn’t load your words">{error}</Alert>}
+      {error && <LoadError title="Couldn’t load your words" message={error} onRetry={() => { setError(''); void load() }} />}
       {!words && !error && <Loading />}
       {words?.length === 0 && (
         <Card className="flex flex-col items-center gap-2 text-center">

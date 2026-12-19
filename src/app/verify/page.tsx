@@ -7,6 +7,7 @@ import { Alert, Button } from '@/components/ui'
 import { authMessage, cooldownLeft, linkArrival } from '@/lib/auth'
 import { pendingEmail } from '@/lib/email'
 import { supabase } from '@/lib/supabase'
+import { useBusy } from '@/lib/useBusy'
 
 const sentAt = () => { try { return Number(sessionStorage.getItem('code-sent-at') ?? 0) } catch { return 0 } }
 
@@ -17,7 +18,7 @@ export default function Verify() {
   const [arrival] = useState(() => (typeof window === 'undefined' ? null : linkArrival(location.search)))
   const [elsewhere, setElsewhere] = useState(false) // confirmed by the link, but opened in another browser
   const [code, setCode] = useState('')
-  const [busy, setBusy] = useState(false)
+  const [busy, setBusy] = useBusy()
   const [error, setError] = useState('')
   const [notice, setNotice] = useState('')
   // The clock is read in the browser only (the screen renders after mounting; see below).

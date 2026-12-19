@@ -6,6 +6,7 @@ import { AuthCard, Field, PasswordField } from '@/components/AuthCard'
 import { Alert, Button } from '@/components/ui'
 import { MIN_PASSWORD, authMessage, cooldownLeft, linkArrival, normalizeEmail } from '@/lib/auth'
 import { resetLinkArrived, resetLinkUsed, supabase } from '@/lib/supabase'
+import { useBusy } from '@/lib/useBusy'
 
 /** Password reset: email → the link in it (or a 6-digit code) → new password. */
 export default function Forgot() {
@@ -21,7 +22,7 @@ function Reset() {
   const [code, setCode] = useState('')
   const [pw, setPw] = useState('')
   const [tried, setTried] = useState(false)
-  const [busy, setBusy] = useState(false)
+  const [busy, setBusy] = useBusy()
   const [error, setError] = useState('')
   const [wait, setWait] = useState(0)
   // Read once, on arrival: the Supabase client takes the code out of the address as soon as it has redeemed it.
@@ -57,9 +58,9 @@ function Reset() {
   async function reset(e: React.FormEvent) {
     e.preventDefault()
     setTried(true)
+    setError('')
     if (pw.length < MIN_PASSWORD) return
     setBusy(true)
-    setError('')
     const { error } = await supabase().auth.verifyOtp({ email: normalizeEmail(email), token: code.trim(), type: 'recovery' })
     const result = error ? { error } : await supabase().auth.updateUser({ password: pw })
     if (result.error) { setError(authMessage(result.error)); setBusy(false); return }
@@ -69,9 +70,9 @@ function Reset() {
   async function setNew(e: React.FormEvent) {
     e.preventDefault()
     setTried(true)
+    setError('')
     if (pw.length < MIN_PASSWORD) return
     setBusy(true)
-    setError('')
     const { error } = await supabase().auth.updateUser({ password: pw })
     if (error) { setError(authMessage(error)); setBusy(false); return }
     resetLinkUsed()

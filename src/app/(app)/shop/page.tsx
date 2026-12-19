@@ -3,7 +3,7 @@ import { Loading } from '@/components/Loading'
 import { useCallback, useEffect, useState } from 'react'
 import { Axolotl, COLORS } from '@/components/Axolotl'
 import { useLearner } from '@/components/Learner'
-import { Alert, Button, Card, Screen, Coin } from '@/components/ui'
+import { Alert, Button, Card, LoadError, Screen, Coin } from '@/components/ui'
 import type { Outfit } from '@/lib/learner'
 import { rpc } from '@/lib/supabase'
 
@@ -19,16 +19,39 @@ const NAMES: Record<string, string> = { party_hat: 'Party hat', crown_flowers: '
 export default function ShopPage() {
   const { id, refresh } = useLearner()
   const [shop, setShop] = useState<Shop>()
-  const [error, setError] = useState('')
-  const load = useCallback(() => rpc<Shop>('get_shop', { p_learner: id }).then(setShop, (e) => setError(e.message)), [id])
-  useEffect(() => { void load() }, [load])
+  const [error, setError] = useState('') // a purchase or change that didn't work
+  const [loadError, setLoadError] = useState('')
+  const [asking, setAsking] = useState<string>() // the item waiting for a "yes" before coins are spent
+  const [buying, setBuying] = useState(false)
+  const load = useCallback(() => rpc<Shop>('get_shop', { p_learner: id }).then((s) => { setShop(s); setLoadError('') }, (e) => setLoadError(e.message)), [id])
+  useEffect(() => {
+    void load()
+    // Next keeps hidden pages alive: don't come back to an old warning or a half-made purchase.
+    return () => { setError(''); setAsking(undefined) }
+  }, [load])
+  const retry = () => { setLoadError(''); void load() }
 
   async function act(fn: string, args: Record<string, unknown>) {
     setError('')
     try { await rpc(fn, { p_learner: id, ...args }) } catch (e) { setError((e as Error).message) }
     await Promise.all([load(), refresh()])
   }
-  if (!shop) return <Screen>{error ? <Alert title="Couldn’t open the shop">{error}</Alert> : <Loading />}</Screen>
+  async function buy(code: string) {
+    setBuying(true)
+    await act('buy_item', { p_code: code })
+    setBuying(false)
+    setAsking(undefined)
+  }
+  if (!shop) return <Screen>{loadError ? <LoadError title="Couldn’t open the shop" message={loadError} onRetry={retry} /> : <Loading />}</Screen>
+
+  // "No" sits where the price button was, so a double tap can't spend anything.
+  const confirmBuy = (code: string, name: string, price: number) => (
+    <div role="group" aria-label={`Buy ${name}?`} className="mt-auto w-full space-y-2">
+      <p className="font-bold">Spend <Coin /> {price}<span className="sr-only"> coins on {name}</span>?</p>
+      <Button variant="success" className="w-full" disabled={buying} onClick={() => buy(code)}>Yes, buy it</Button>
+      <Button variant="secondary" className="w-full" disabled={buying} autoFocus onClick={() => setAsking(undefined)}>No</Button>
+    </div>
+  )
 
   return (
     <Screen className="space-y-4">
@@ -38,6 +61,7 @@ export default function ShopPage() {
         <p className="text-xl font-bold"><Coin /> {shop.coins} coins</p>
         <p className="text-sm text-text-muted">Coins are earned by learning. Nothing here costs real money.</p>
       </div>
+      {loadError && <LoadError title="Couldn’t update the shop" message={loadError} onRetry={retry} />}
       {error && <Alert title="That didn’t work">{error}</Alert>}
       <Card>
         <h2 className="mb-2 font-bold">Color</h2>
@@ -54,14 +78,16 @@ export default function ShopPage() {
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
             {shop.items.filter((i) => i.slot === slot).map((i) => {
               const on = shop.outfit[slot] === i.code
+              const name = NAMES[i.code] ?? label(i.code)
               return (
                 <li key={i.code}>
                   <Card className="flex h-full flex-col items-center gap-2 text-center">
                     <Axolotl size={90} color={shop.color} outfit={{ [slot]: i.code }} still label="" />
-                    <p className="font-semibold">{NAMES[i.code] ?? label(i.code)}</p>
+                    <p className="font-semibold">{name}</p>
                     {i.owned
-                      ? <Button variant={on ? 'success' : 'secondary'} className="mt-auto w-full" aria-pressed={on} onClick={() => act('set_look', { p_slot: slot, p_value: on ? null : i.code })}>{on ? 'Wearing' : 'Wear'}</Button>
-                      : <Button className="mt-auto w-full" disabled={shop.coins < i.price} onClick={() => act('buy_item', { p_code: i.code })}><Coin /> {i.price}<span className="sr-only"> coins</span></Button>}
+                      ? <Button variant={on ? 'success' : 'secondary'} className="mt-auto w-full" aria-pressed={on} onClick={() => act('set_look', { p_slot: slot, p_value: on ? null : i.code })}>{on ? 'Wearing' : 'Wear'}<span className="sr-only"> {name}</span></Button>
+                      : asking === i.code ? confirmBuy(i.code, name, i.price)
+                        : <Button className="mt-auto w-full" disabled={shop.coins < i.price} onClick={() => setAsking(i.code)}><span className="sr-only">Buy {name} for </span><Coin /> {i.price}<span className="sr-only"> coins</span></Button>}
                   </Card>
                 </li>
               )
@@ -73,7 +99,8 @@ export default function ShopPage() {
         <h2 className="font-bold">❄️ Streak freeze</h2>
         <p className="text-text-muted">Keeps your streak if you miss one day. You have {shop.freezes} of 2.</p>
         {shop.items.filter((i) => i.slot === 'freeze').map((i) => (
-          <Button key={i.code} disabled={shop.freezes >= 2 || shop.coins < i.price} onClick={() => act('buy_item', { p_code: i.code })}>Get one for <Coin /> {i.price}</Button>
+          asking === i.code ? <div key={i.code} className="text-center">{confirmBuy(i.code, 'a streak freeze', i.price)}</div>
+            : <Button key={i.code} disabled={shop.freezes >= 2 || shop.coins < i.price} onClick={() => setAsking(i.code)}><span className="sr-only">Streak freeze: </span>Get one for <Coin /> {i.price}<span className="sr-only"> coins</span></Button>
         ))}
       </Card>
     </Screen>

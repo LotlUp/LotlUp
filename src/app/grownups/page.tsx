@@ -6,7 +6,7 @@ import { Axolotl } from '@/components/Axolotl'
 import { NewProfile } from '@/components/NewProfile'
 import { PasswordGate } from '@/components/PasswordGate'
 import { PinPad } from '@/components/PinPad'
-import { Alert, Button, Card, Screen, linkButton } from '@/components/ui'
+import { Alert, Button, Card, LoadError, Screen, linkButton } from '@/components/ui'
 import type { Account, Home, Learner } from '@/lib/learner'
 import { className, gradeName, nickname } from '@/lib/names'
 import { rpc, signOut } from '@/lib/supabase'
@@ -57,9 +57,10 @@ function Profile({ learner, isChild, reload }: { learner: Learner; isChild: bool
   const [pinOpen, setPinOpen] = useState(false)
   const [note, setNote] = useState('')
   const [error, setError] = useState('')
+  const [loadError, setLoadError] = useState('')
   const load = useCallback(() => Promise.all([
     rpc<Home>('get_home', { p_learner: learner.id }), rpc<{ id: string; grade: number; name: number }[]>('learner_classes', { p_learner: learner.id }),
-  ]).then(([h, c]) => { setHome(h); setClasses(c) }, (e) => setError(e.message)), [learner.id])
+  ]).then(([h, c]) => { setHome(h); setClasses(c); setLoadError('') }, (e) => setLoadError(e.message)), [learner.id])
   useEffect(() => { void load() }, [load])
 
   async function act(fn: string, args: Record<string, unknown>, done = '') {
@@ -80,6 +81,7 @@ function Profile({ learner, isChild, reload }: { learner: Learner; isChild: bool
         <div><h2 className="text-lg font-bold">{name}</h2>
           {home && <p className="text-sm text-text-muted">{gradeName(home.level)} words · {home.mastered} mastered · {home.seen} met · {home.streak} day streak · {home.xp} XP</p>}</div>
       </div>
+      {loadError && <LoadError title="Couldn’t load this profile" message={loadError} onRetry={() => { setLoadError(''); void load() }} />}
       <WeekReport id={learner.id} />
       <label className="flex items-center justify-between gap-3">
         <span className="font-semibold">School grade</span>
@@ -134,7 +136,7 @@ function Grownups() {
       URL.revokeObjectURL(a.href)
     } catch (e) { setError((e as Error).message) }
   }
-  if (!account) return <Screen>{error ? <Alert title="Couldn’t load">{error}</Alert> : <p role="status">Loading…</p>}</Screen>
+  if (!account) return <Screen>{error ? <LoadError title="Couldn’t load" message={error} onRetry={() => { setError(''); void load() }} /> : <p role="status">Loading…</p>}</Screen>
   return (
     <Screen className="space-y-4">
       <h1 className="text-2xl font-bold">Grown-ups area</h1>

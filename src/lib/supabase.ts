@@ -2,7 +2,7 @@
 import { createBrowserClient } from '@supabase/ssr'
 import type { SupabaseClient, User } from '@supabase/supabase-js'
 import { clearPending, setActiveLearner } from './learner'
-import { EXPIRED_MESSAGE, isAuthFailure, isDeadSession, mayRecover } from './session'
+import { EXPIRED_MESSAGE, OFFLINE_MESSAGE, isAuthFailure, isDeadSession, mayRecover } from './session'
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL
 const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
@@ -39,9 +39,11 @@ export const resetLinkUsed = () => { fromResetLink = false }
 
 /** For signed-in pages. Never creates an account: the proxy already sends visitors without one to /login. */
 export async function requireUser(): Promise<User> {
-  const { data } = await supabase().auth.getSession()
+  const { data, error } = await supabase().auth.getSession()
   const u = data.session?.user
   if (u && !u.is_anonymous) return u
+  // A sign-in that couldn't be refreshed for lack of a connection is not a sign-out.
+  if (error?.name === 'AuthRetryableFetchError') throw new Error(OFFLINE_MESSAGE)
   // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- a full load so the proxy starts clean
   location.assign(`/login?next=${encodeURIComponent(location.pathname + location.search)}`)
   return new Promise(() => {}) // the page is leaving; don't flash an error first
@@ -78,6 +80,7 @@ async function sessionIsDead() {
 export async function rpc<T>(fn: string, args?: Record<string, unknown>): Promise<T> {
   const { data, error, status } = await supabase().rpc(fn, args)
   if (error) {
+    if (status === 0) throw new Error(OFFLINE_MESSAGE) // the request never got an answer
     if (isAuthFailure(error, status) || await sessionIsDead()) await recover()
     throw new Error(error.message)
   }

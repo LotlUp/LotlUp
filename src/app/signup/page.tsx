@@ -8,13 +8,14 @@ import { MIN_PASSWORD, authMessage, normalizeEmail } from '@/lib/auth'
 import { savePendingEmail } from '@/lib/email'
 import { pendingAccount } from '@/lib/learner'
 import { supabase } from '@/lib/supabase'
+import { useBusy } from '@/lib/useBusy'
 
 export default function SignUp() {
   const router = useRouter()
   const [email, setEmail] = useState('')
   const [pw, setPw] = useState('')
   const [tried, setTried] = useState(false)
-  const [busy, setBusy] = useState(false)
+  const [busy, setBusy] = useBusy()
   const [error, setError] = useState('')
   const pwError = tried && pw.length < MIN_PASSWORD ? `Use at least ${MIN_PASSWORD} characters.` : undefined
 
@@ -26,9 +27,9 @@ export default function SignUp() {
   async function submit(e: React.FormEvent) {
     e.preventDefault()
     setTried(true)
+    setError('')
     if (pw.length < MIN_PASSWORD) return
     setBusy(true)
-    setError('')
     const address = normalizeEmail(email)
     const { data, error } = await supabase().auth.signUp({ email: address, password: pw, options: { emailRedirectTo: `${location.origin}/verify` } })
     if (error) { setError(authMessage(error)); setBusy(false); return }

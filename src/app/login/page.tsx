@@ -8,13 +8,14 @@ import { authMessage, normalizeEmail, safeNext } from '@/lib/auth'
 import { savePendingEmail } from '@/lib/email'
 import { EXPIRED_MESSAGE } from '@/lib/session'
 import { supabase } from '@/lib/supabase'
+import { useBusy } from '@/lib/useBusy'
 
 function Login() {
   const router = useRouter()
   const params = useSearchParams()
   const [email, setEmail] = useState('')
   const [pw, setPw] = useState('')
-  const [busy, setBusy] = useState(false)
+  const [busy, setBusy] = useBusy()
   const [error, setError] = useState('')
 
   async function submit(e: React.FormEvent) {

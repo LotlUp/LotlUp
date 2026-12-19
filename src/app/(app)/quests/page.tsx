@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { Celebrate } from '@/components/Celebrate'
 import { EventCard } from '@/components/EventCard'
 import { useLearner } from '@/components/Learner'
-import { Alert, Button, Card, ProgressBar, Screen, Coin } from '@/components/ui'
+import { Alert, Button, Card, LoadError, ProgressBar, Screen, Coin } from '@/components/ui'
 import { earned } from '@/lib/badges'
 import { nextMidnight, timeLeft } from '@/lib/dates'
 import type { Events, GameEvent } from '@/lib/learner'
@@ -19,10 +19,14 @@ export default function EventsPage() {
   const { id, home, refresh } = useLearner()
   const [data, setData] = useState<Events>()
   const [error, setError] = useState('')
+  const [loadError, setLoadError] = useState('')
   const [busy, setBusy] = useState(false)
   const [won, setWon] = useState(0)
-  const load = useCallback(() => rpc<Events>('get_events', { p_learner: id }).then(setData, (e) => setError(e.message)), [id])
-  useEffect(() => { void load() }, [load])
+  const load = useCallback(() => rpc<Events>('get_events', { p_learner: id }).then((d) => { setData(d); setLoadError('') }, (e) => setLoadError(e.message)), [id])
+  useEffect(() => {
+    void load()
+    return () => setError('') // Next keeps hidden pages alive: don't come back to an old warning
+  }, [load])
 
   async function act(fn: string, args: Record<string, unknown>, prize = false) {
     setError('')
@@ -58,7 +62,8 @@ export default function EventsPage() {
 
       <section aria-labelledby="events" className="space-y-3">
         <h2 id="events" className="text-xl font-extrabold">Join an event</h2>
-        {!data ? <Loading /> : data.events.map((e) => (
+        {loadError && <LoadError title="Couldn’t load events" message={loadError} onRetry={() => { setLoadError(''); void load() }} />}
+        {!data ? !loadError && <Loading /> : data.events.map((e) => (
           <EventCard key={`${e.code}-${e.starts}`} event={e} today={data.today} busy={busy} onJoin={() => act('join_event', { p_code: e.code })} onClaim={() => claim(e)} />
         ))}
       </section>

@@ -1,8 +1,15 @@
 // Account rules shared by the proxy and the auth screens (no browser or server APIs here).
+import { OFFLINE_MESSAGE } from './session.ts'
 
 /** Pages anyone can open: landing, age screen, account screens, legal pages and help. */
 export function isPublic(path: string) {
   return path === '/' || ['/start', '/signup', '/verify', '/login', '/forgot', '/legal', '/help', '/news'].some((p) => path === p || path.startsWith(`${p}/`))
+}
+
+/** Pages that need an account. Any other unknown address falls through to "not found". A test checks that every page
+ *  is in one list or the other. */
+export function needsAccount(path: string) {
+  return ['/learn', '/words', '/quests', '/league', '/shop', '/me', '/lesson', '/profiles', '/grownups', '/teach'].some((p) => path === p || path.startsWith(`${p}/`))
 }
 
 /** Where to go after signing in: an internal path only (never another site), otherwise the profile picker. */
@@ -33,7 +40,8 @@ export function linkArrival(search: string): 'link' | 'expired' | null {
 export const cooldownLeft = (sentAt: number, now = Date.now()) => Math.max(0, Math.ceil((sentAt + RESEND_SECONDS * 1000 - now) / 1000))
 
 /** Supabase Auth errors in plain words. Sign-in failures never say whether the email has an account. */
-export function authMessage(error: { code?: string; message: string }) {
+export function authMessage(error: { code?: string; name?: string; message: string }) {
+  if (error.name === 'AuthRetryableFetchError') return OFFLINE_MESSAGE
   switch (error.code) {
     case 'invalid_credentials': return 'Email or password is incorrect.'
     case 'email_not_confirmed': return 'Verify your email first: we can send it again.'

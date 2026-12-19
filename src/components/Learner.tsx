@@ -27,10 +27,10 @@ export function LearnerShell({ children }: { children: ReactNode }) {
   const [error, setError] = useState('')
 
   const refresh = useCallback(async () => {
-    await requireUser()
-    const id = activeLearner()
-    if (!id) return router.replace('/profiles')
     try {
+      await requireUser()
+      const id = activeLearner()
+      if (!id) return router.replace('/profiles')
       const [home, look] = await Promise.all([rpc<Home>('get_home', { p_learner: id }), rpc<Look>('get_shop', { p_learner: id })])
       setState({ id, home, look })
       setError('')
@@ -47,7 +47,7 @@ export function LearnerShell({ children }: { children: ReactNode }) {
     return () => setState(undefined)
   }, [refresh])
 
-  if (error) return <Screen><Alert title="Something went wrong">{error}</Alert><Button className="mt-4" onClick={refresh}>Try again</Button></Screen>
+  if (error) return <Screen><Alert title="Something went wrong">{error}</Alert><Button className="mt-4" onClick={() => { setError(''); void refresh() }}>Try again</Button></Screen>
   if (!state) return <Screen className="flex flex-col"><Loading /></Screen>
   const { home, look } = state
   const busy = path === '/lesson' // no navigation in the middle of a lesson
