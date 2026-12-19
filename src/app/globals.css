@@ -79,6 +79,9 @@
   --color-chart-3: var(--grape-strong);
   --color-chart-4: var(--sunny);
   --color-chart-5: var(--sky-strong);
+  --shadow-card: 0 1px 2px rgb(31 27 46 / 0.06), 0 10px 30px -12px rgb(31 27 46 / 0.22);
+  --animate-confetti: confetti 2.4s ease-in forwards;
+  --animate-rise: rise 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
   --animate-bob: bob 2.4s ease-in-out infinite;
   --animate-cheer: cheer 0.9s ease-in-out 3;
   --animate-nod: nod 1.2s ease-in-out 2;
@@ -146,6 +149,14 @@
   }
 }
 
+@keyframes confetti {
+  0% { transform: translateY(0) rotate(0); opacity: 1; }
+  100% { transform: translateY(105vh) rotate(720deg); opacity: 0.7; }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
 @keyframes bob {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-6px); }
@@ -179,8 +190,18 @@
   100% { transform: scale(1.15); opacity: 0; }
 }
 
+/* Buttons sit on a small ledge and press down when tapped. */
+@layer components {
+  .raised { box-shadow: 0 4px 0 rgb(0 0 0 / 0.22); transition: transform 0.08s, box-shadow 0.08s, opacity 0.2s; }
+  .raised:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 rgb(0 0 0 / 0.22); }
+  .raised:disabled { box-shadow: none; }
+}
+
 body {
   background: var(--color-bg);
+  /* A soft wash of light from the surface of the water. */
+  background-image: radial-gradient(70rem 32rem at 50% -12rem, color-mix(in srgb, var(--sky) 24%, transparent), transparent 70%);
+  background-repeat: no-repeat;
   color: var(--color-text);
   font-family: var(--font-sans), system-ui, sans-serif;
 }

@@ -2,7 +2,7 @@
 
 /** Pages anyone can open: landing, age screen, account screens, legal pages and help. */
 export function isPublic(path: string) {
-  return path === '/' || ['/start', '/signup', '/verify', '/login', '/forgot', '/legal', '/help'].some((p) => path === p || path.startsWith(`${p}/`))
+  return path === '/' || ['/start', '/signup', '/verify', '/login', '/forgot', '/legal', '/help', '/news'].some((p) => path === p || path.startsWith(`${p}/`))
 }
 
 /** Where to go after signing in: an internal path only (never another site), otherwise the profile picker. */

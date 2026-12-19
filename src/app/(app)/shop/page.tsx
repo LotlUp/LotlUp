@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Axolotl, COLORS } from '@/components/Axolotl'
 import { useLearner } from '@/components/Learner'
-import { Alert, Button, Card, Screen } from '@/components/ui'
+import { Alert, Button, Card, Screen, Coin } from '@/components/ui'
 import type { Outfit } from '@/lib/learner'
 import { rpc } from '@/lib/supabase'
 
@@ -12,7 +12,8 @@ const SLOTS = [['hat', 'Hats'], ['face', 'Glasses and masks'], ['neck', 'Neckwea
 const label = (code: string) => code.split('_').reverse().join(' ').replace(/^./, (c) => c.toUpperCase())
 const NAMES: Record<string, string> = { party_hat: 'Party hat', crown_flowers: 'Flower crown', wizard_hat: 'Wizard hat', pirate_hat: 'Pirate hat',
   round_glasses: 'Round glasses', star_glasses: 'Star glasses', snorkel: 'Snorkel', bow_tie: 'Bow tie', scarf: 'Scarf', medal: 'Medal',
-  bubbles: 'Bubbles', seaweed: 'Seaweed', night_sky: 'Night sky' }
+  bubbles: 'Bubbles', seaweed: 'Seaweed', night_sky: 'Night sky',
+  beanie: 'Beanie', headphones: 'Headphones', heart_glasses: 'Heart glasses', necklace: 'Bead necklace', sunset: 'Sunset', rainbow: 'Rainbow' }
 
 export default function ShopPage() {
   const { id, refresh } = useLearner()
@@ -33,7 +34,7 @@ export default function ShopPage() {
       <h1 className="sr-only">Shop</h1>
       <div className="flex flex-col items-center gap-2">
         <Axolotl size={200} color={shop.color} outfit={shop.outfit} />
-        <p className="text-xl font-bold">🪙 {shop.coins} coins</p>
+        <p className="text-xl font-bold"><Coin /> {shop.coins} coins</p>
         <p className="text-sm text-text-muted">Coins are earned by learning. Nothing here costs real money.</p>
       </div>
       {error && <Alert title="That didn’t work">{error}</Alert>}
@@ -59,7 +60,7 @@ export default function ShopPage() {
                     <p className="font-semibold">{NAMES[i.code] ?? label(i.code)}</p>
                     {i.owned
                       ? <Button variant={on ? 'success' : 'secondary'} className="mt-auto w-full" aria-pressed={on} onClick={() => act('set_look', { p_slot: slot, p_value: on ? null : i.code })}>{on ? 'Wearing' : 'Wear'}</Button>
-                      : <Button className="mt-auto w-full" disabled={shop.coins < i.price} onClick={() => act('buy_item', { p_code: i.code })}>🪙 {i.price}</Button>}
+                      : <Button className="mt-auto w-full" disabled={shop.coins < i.price} onClick={() => act('buy_item', { p_code: i.code })}><Coin /> {i.price}<span className="sr-only"> coins</span></Button>}
                   </Card>
                 </li>
               )
@@ -71,7 +72,7 @@ export default function ShopPage() {
         <h2 className="font-bold">❄️ Streak freeze</h2>
         <p className="text-text-muted">Keeps your streak if you miss one day. You have {shop.freezes} of 2.</p>
         {shop.items.filter((i) => i.slot === 'freeze').map((i) => (
-          <Button key={i.code} disabled={shop.freezes >= 2 || shop.coins < i.price} onClick={() => act('buy_item', { p_code: i.code })}>Get one for 🪙 {i.price}</Button>
+          <Button key={i.code} disabled={shop.freezes >= 2 || shop.coins < i.price} onClick={() => act('buy_item', { p_code: i.code })}>Get one for <Coin /> {i.price}</Button>
         ))}
       </Card>
     </Screen>

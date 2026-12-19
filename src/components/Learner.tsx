@@ -7,15 +7,16 @@ import { activeLearner, setActiveLearner, type Home, type Outfit } from '@/lib/l
 import { nickname } from '@/lib/names'
 import { requireUser, rpc } from '@/lib/supabase'
 import { Axolotl } from './Axolotl'
-import { Alert, Button, Flame, Screen } from './ui'
+import { NavIcon, type NavName } from './NavIcon'
+import { Alert, Button, Flame, Screen, Coin } from './ui'
 
 type Look = { color: string; outfit: Outfit; coins: number }
 type Ctx = { id: string; home: Home; look: Look; refresh: () => Promise<void> }
 const LearnerContext = createContext<Ctx | null>(null)
 export const useLearner = () => useContext(LearnerContext)!
 
-const NAV = [
-  ['/learn', 'Learn', '🏠'], ['/words', 'Words', '📖'], ['/league', 'League', '🏆'], ['/quests', 'Quests', '🎯'], ['/shop', 'Shop', '🛍️'], ['/me', 'Me', '🙂'],
+const NAV: [string, string, NavName][] = [
+  ['/learn', 'Learn', 'learn'], ['/words', 'Words', 'words'], ['/quests', 'Events', 'events'], ['/league', 'League', 'league'], ['/shop', 'Shop', 'shop'], ['/me', 'Me', 'me'],
 ]
 
 export function LearnerShell({ children }: { children: ReactNode }) {
@@ -54,20 +55,19 @@ export function LearnerShell({ children }: { children: ReactNode }) {
     <LearnerContext.Provider value={{ ...state, refresh }}>
       {!busy && (
         <>
-          <header className="flex items-center justify-between gap-3 border-b-2 border-border bg-surface px-4 py-2">
-            <Link href="/me" className="flex items-center gap-2 font-bold"><Axolotl size={40} color={look.color} outfit={look.outfit} still />{nickname(home.adj, home.animal)}</Link>
-            <p className="flex items-center gap-4 text-sm font-bold">
-              <span className="flex items-center gap-1"><Flame className="size-5 text-pink-strong" />{home.streak}<span className="sr-only"> day streak</span></span>
-              <span>🪙 {look.coins}<span className="sr-only"> coins</span></span>
+          <header className="sticky top-0 z-20 flex items-center justify-between gap-3 bg-surface px-4 py-2 shadow-card">
+            <Link href="/me" className="flex items-center gap-2 font-extrabold"><Axolotl size={40} color={look.color} outfit={look.outfit} still />{nickname(home.adj, home.animal)}</Link>
+            <p className="flex items-center gap-2 text-sm font-extrabold">
+              <span className="flex items-center gap-1 rounded-full bg-surface-muted px-3 py-1.5"><Flame className="size-5 text-pink-strong" />{home.streak}<span className="sr-only"> day streak</span></span>
+              <span className="rounded-full bg-surface-muted px-3 py-1.5"><Coin /> {look.coins}<span className="sr-only"> coins</span></span>
             </p>
           </header>
-          <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-20 border-t-2 border-border bg-sidebar pb-[env(safe-area-inset-bottom)]">
+          <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-20 bg-sidebar pb-[env(safe-area-inset-bottom)] shadow-card">
             <ul className="mx-auto grid max-w-xl grid-cols-6">
               {NAV.map(([href, label, icon]) => (
                 <li key={href}>
-                  <Link href={href} aria-current={path === href ? 'page' : undefined}
-                    className={`flex min-h-16 flex-col items-center justify-center border-t-4 text-xs font-bold ${path === href ? 'border-nav-active-border bg-nav-active' : 'border-transparent'}`}>
-                    <span aria-hidden className="text-xl">{icon}</span>{label}
+                  <Link href={href} aria-current={path === href ? 'page' : undefined} className="flex min-h-16 flex-col items-center justify-center gap-0.5 text-xs font-extrabold">
+                    <span className={`grid h-8 w-12 place-items-center rounded-full ${path === href ? 'bg-nav-active ring-2 ring-nav-active-border' : ''}`}><NavIcon name={icon} /></span>{label}
                   </Link>
                 </li>
               ))}
