@@ -125,3 +125,47 @@ partisan||strongly favoring one side|The debate turned partisan.|biased|neutral|
 pervasive||spreading through every part of something|The pervasive smell of paint filled the house.|widespread|limited|||n
 petulant||childishly bad-tempered|The petulant player threw his racket.|sulky|good-natured|||b
 poignant||causing a deep feeling of sadness or regret|The letter was a poignant reminder.|touching|comic|||n
+
+abase||to lower someone's dignity|He would not abase himself to get the job.|humiliate|exalt|||b
+abnegation||the act of denying yourself something|The monk lived a life of abnegation.|self-denial|indulgence|||n
+accede||to agree to a request|The mayor will accede to the demand.|consent|refuse|||n
+adroitness||skill and cleverness|Her adroitness with tools impressed us.|dexterity|clumsiness|||g|n
+affectation||behavior put on to impress people|His accent is pure affectation.|pretense|sincerity|||b|n
+alleviation||the act of making pain or trouble lighter|The drug brought alleviation.|relief|worsening|||g
+amalgamate||to combine into one|The two firms will amalgamate.|merge|separate|||n
+ambulatory||able to walk about|The patient is now ambulatory.|walking|bedridden||ambul=walk|n
+anachronistic||belonging to a different time period|A clock in ancient Rome is anachronistic.|outdated|timely||chron=time|n
+animosity||strong hostility|There was animosity between the rivals.|hatred|goodwill||anim=mind|b|n
+
+antipodal||exactly opposite|Their views are antipodal.|contrary|alike|||n
+apprise||to inform someone|Please apprise me of any changes.|notify|||| n
+arbiter||a person who settles a dispute|The coach acted as arbiter.|judge||||n
+archaism||an old word or style no longer in common use|The word thou is an archaism.||innovation||arch=old|n
+assail||to attack strongly with force or words|Critics assail the plan.|assault|defend|||b
+attenuate||to make weaker or thinner|Earplugs attenuate the noise.|reduce|intensify|||n
+auspices||the support or protection of an organization|The fair is held under the auspices of the city.|patronage||||g
+beatific||showing great happiness and peace|The baby gave a beatific smile.|blissful|anguished||beat=happy|g
+beleaguer||to surround with troubles|Debts beleaguer the family.|besiege|relieve|||b
+benediction||a blessing|The priest gave a benediction.|blessing|curse||bene=good|g
+
+benighted||lacking knowledge or understanding|The benighted rule banned all books.|ignorant|enlightened|||b
+bifurcate||to divide into two branches|The road will bifurcate ahead.|fork|merge||bi=two|n
+blandishment||flattery used to persuade|He resisted every blandishment.|coaxing|threat|||n|n
+bombast||speech that sounds important but says little|The candidate's bombast wore thin.|pomposity|plainness|||b|n
+bucolically||in a way that suggests country life|The cottage sat bucolically by a stream.|rustically||||g
+burnish||to polish until shiny|He began to burnish the brass.|polish|tarnish|||g
+cadge||to get something by begging|He tried to cadge a ride.|scrounge||||b
+callow||young and lacking experience|The callow recruit asked many questions.|immature|seasoned|||b
+calumniate||to make false and damaging statements about someone|It is wrong to calumniate a rival.|slander|praise|||b
+canny||shrewd and careful|The canny trader waited to buy.|astute|naive|||g
+
+cantankerous||bad-tempered and argumentative|The cantankerous old cat hissed.|grumpy|agreeable|||b
+captious||quick to find small faults|His captious remarks tired everyone.|nitpicking|forgiving|||b
+carping||constantly complaining about small things|Her carping wore us down.|griping|praising|||b
+castigation||severe criticism or punishment|The report drew castigation.|rebuke|praise|||b|n
+cataclysm||a sudden violent disaster|The eruption was a cataclysm.|catastrophe||||b
+caveat||a warning about a limitation|He agreed with one caveat.|proviso||||n
+chagrin||a feeling of shame or annoyance|To my chagrin, I forgot her name.|embarrassment|delight|||b
+chimerical||imaginary and impossible to achieve|The plan was chimerical.|fanciful|realistic|||n
+choleric||easily made angry|The choleric chef shouted.|irritable|calm|||b
+circumvention||the act of getting around a rule|The loophole allowed circumvention of the law.|evasion|compliance||circum=around|b

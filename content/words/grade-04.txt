@@ -125,3 +125,47 @@ fossil||the preserved remains of a plant or animal from long ago|She found a fos
 harsh||unpleasantly rough or severe|The harsh wind chapped my lips.|severe|gentle
 reduce||to make something smaller or less|Recycling helps reduce trash.|lessen|increase
 voyage||a long trip, especially by sea or through space|The voyage lasted a month.|trip
+
+alert||watching closely and ready to act|The guard stayed alert.|watchful|drowsy
+chamber||a room, often one used for a special purpose|The queen bee stays in her chamber.|room
+coast||the land next to the sea|We drove along the coast.|shore
+companion||someone who spends time with you|The dog was his faithful companion.|partner|stranger||||n
+crafty||clever at tricking others|The crafty fox found a way in.|sly|honest
+crumble||to break into small pieces|The old wall began to crumble.|disintegrate
+dainty||small, pretty and delicate|She held the dainty teacup.|delicate|clumsy
+decay||to slowly rot or break down|Fallen leaves decay into soil.|rot
+dwelling||a place where someone lives|The cave was an ancient dwelling.|home
+eagerly||with great interest and excitement|The children waited eagerly.|keenly|reluctantly
+
+energetic||full of energy and very active|The energetic puppy ran in circles.|lively|sluggish
+foolish||showing a lack of good sense|It was foolish to skip the map.|silly|wise
+gloom||partial darkness that feels sad|A lamp lit up the gloom.|darkness|brightness||||n
+grumble||to complain in a quiet, grumpy way|He began to grumble about chores.|mutter|praise
+humble||not proud or boastful|The winner stayed humble.|modest|arrogant
+idle||not working or being used|The machine sat idle all night.|inactive|busy
+injury||harm done to the body|The player left with a knee injury.|wound|||||n
+jagged||having sharp, uneven points|Jagged rocks lined the shore.|ragged|smooth
+keen||very eager or sharp|She has a keen sense of smell.|sharp|dull
+launch||to send something into the air or water|They will launch the rocket at dawn.
+
+loyalty||faithful support for someone|The team showed loyalty to the coach.|devotion|betrayal||||n
+marvel||something wonderful that amazes you|The bridge is a marvel.|wonder|||||n
+mural||a large picture painted on a wall|Students painted a mural.
+numerous||very many|We saw numerous birds.|countless|few
+obedient||willing to do what you are told|The obedient puppy sat still.|dutiful|disobedient
+panic||a sudden strong fear that makes people act wildly|There was no panic during the drill.|alarm|calm
+pasture||a field of grass where animals feed|Cows graze in the pasture.|meadow
+prompt||done quickly and without delay|We got a prompt reply.|swift|late
+quarrel||an angry argument|The sisters had a quarrel over the map.|argument|agreement
+ridge||a long narrow top of a hill|We hiked along the ridge.|crest
+
+routine||the usual way you do things|Brushing teeth is part of my routine.|habit
+shabby||worn out from long use|He wore a shabby coat.|ragged|new
+soar||to fly high in the sky|Hawks soar above the cliffs.|glide|plunge
+solid||hard and firm, not liquid or gas|Ice is water in solid form.|firm
+talent||a natural skill|She has a talent for drawing.|gift
+vessel||a ship or a container that holds liquid|The vessel sailed at noon.|ship
+wits||your ability to think quickly|He used his wits to escape.|cleverness|||||n
+wreckage||what is left after something is destroyed|Divers found the wreckage.|remains|||||n
+bountiful||more than enough, very generous|We had a bountiful harvest.|abundant|scarce
+cautiously||in a careful way to avoid danger|She cautiously opened the box.|carefully|recklessly

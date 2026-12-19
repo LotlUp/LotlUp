@@ -125,3 +125,47 @@ vitriol||bitter and cruel criticism|The column dripped with vitriol.|venom|prais
 voluble||talking a great deal and fluently|The voluble guide never paused.|talkative|taciturn|||n
 wanton||deliberate and without any good reason|We deplore wanton destruction.|senseless|justified|||b
 winsome||charming in a fresh, innocent way|She gave a winsome smile.|endearing|repellent|||g
+
+abstemiousness||restraint in eating and drinking|His abstemiousness was well known.|temperance|gluttony|||g|n
+acrimony||bitterness in speech or manner|The divorce was settled without acrimony.|rancor|goodwill|||b|n
+adventitious||happening by chance rather than design|The discovery was adventitious.|accidental|planned|||n
+aleatory||depending on chance|The composer used aleatory methods.|random|determined|||n
+ambuscade||a surprise attack from a hidden position|The patrol walked into an ambuscade.|ambush||||b
+analeptic||restoring strength or health|The broth had an analeptic effect.|restorative|draining|||g
+anfractuous||full of twists and turns|We climbed the anfractuous path.|winding|straight|||n
+animus||a feeling of strong dislike|He bore no animus toward them.|hostility|affection||anim=mind|b
+antinomy||a contradiction between two reasonable ideas|Kant wrote of the antinomy of reason.|paradox|agreement||anti=against|n
+aphoristic||expressed in short, clever sayings|Her aphoristic style is quotable.|pithy|rambling|||n
+
+apodictic||beyond all dispute|He spoke with apodictic certainty.|incontestable|debatable|||n
+apostrophize||to address an absent person or thing in a speech|Poets apostrophize the moon.||||| n
+appetence||a strong natural craving|He showed an appetence for praise.|craving|aversion|||n
+approbate||to officially approve|The board will approbate the charter.|sanction|reject|||g
+arcanum||a deep secret known only to a few|The recipe was the family arcanum.|mystery||||n
+ataraxy||a state of calm, free from worry|The sage sought ataraxy.|serenity|turmoil|||g
+avuncular||kind and friendly, like an uncle|The host had an avuncular manner.|genial|cold|||g
+bathetic||falling from the lofty into the silly|The ending was bathetic.|anticlimactic||||b
+beadle||a minor official who keeps order|The beadle hushed the crowd.|usher||||n
+billingsgate||coarse and abusive language|The debate sank into billingsgate.|vulgarity|politeness|||b|n
+
+blandish||to coax with flattery|No one could blandish the stern judge.|cajole|threaten|||n
+bombinate||to make a buzzing or humming noise|Bees bombinate in the lavender.|drone||||n
+borborygmus||the rumbling sound of a stomach|A loud borborygmus broke the silence.|gurgle||||n
+bruit||to spread a report or rumor widely|Do not bruit the news about.|publicize|conceal|||n
+caducity||the frailty of old age|The poem mourns human caducity.|decrepitude|youthfulness||cad=fall|b
+cachinnate||to laugh loudly and without restraint|The guests began to cachinnate.|guffaw|weep|||n
+captiousness||a habit of finding petty faults|His captiousness exhausted the staff.|faultfinding|leniency|||b
+casuistry||clever but false reasoning, especially about morals|The defense relied on casuistry.|sophistry|candor|||b|n
+cenacle||a small group of writers or thinkers who meet|She joined a literary cenacle.|circle||||n
+chthonic||relating to the underworld|The myth features chthonic gods.|infernal|heavenly|||n
+
+cicatrize||to heal by forming a scar|The wound began to cicatrize.||||| n
+colloquium||an academic meeting for discussion|The colloquium drew historians.|seminar|||loqu=speak|n
+compendious||brief but covering a great deal|A compendious guide fits the pocket.|concise|verbose|||g
+concupiscence||a strong and greedy desire|The sermon warned against concupiscence.|lust||||b
+condign||fitting and deserved, said of punishment|The villain met a condign fate.|merited|unjust|||n
+confabulate||to chat informally or invent false memories|The patient may confabulate details.|chat||||n
+consanguineous||descended from the same ancestor|The two clans were consanguineous.|related|unrelated||sangui=blood|n
+contemn||to treat with scorn|Do not contemn honest labor.|despise|respect|||b
+contumely||insulting and contemptuous treatment|He bore their contumely in silence.|insolence|respect|||b|n
+coruscate||to flash and sparkle|The jewels coruscate under the lamp.|glitter||||g

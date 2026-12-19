@@ -125,3 +125,58 @@ vigilant||watching carefully for danger|Stay vigilant near the road.|watchful|ca
 yearn||to long for something deeply|They yearn for home.|crave
 hearten||to give someone courage or cheer|Good news will hearten the team.|cheer|dishearten
 rummage||to search by moving things around untidily|He had to rummage in the drawer.|ransack
+
+abide||to accept and follow a rule or decision|Players must abide by the rules.|obey|disobey
+abrasive||rough in manner or texture|His abrasive tone upset the team.|harsh|gentle|||b
+acclaim||enthusiastic public praise|The film won critical acclaim.|praise|criticism|||g|n
+adamantly||in a way that refuses to change your mind|She adamantly denied it.|firmly||||n
+adhere||to stick firmly to something|The tape will adhere to the wall.|cling|detach|||n
+agitate||to make someone upset or restless|Loud noise can agitate the horses.|disturb|calm|||b
+allege||to claim something without proof yet|Some allege the vote was unfair.|claim||||n
+arrogant||thinking you are better than others|The arrogant player mocked the rest.|conceited|humble|||b
+assert||to state something with confidence|She will assert her rights.|declare|deny|||n
+avid||very eager and enthusiastic|He is an avid reader.|keen|indifferent|||g
+
+banter||playful, friendly teasing|The hosts enjoy witty banter.|teasing||||g|n
+belittle||to make someone seem unimportant|Never belittle a teammate.|disparage|praise|||b
+bewail||to express great sorrow about something|Fans bewail the loss.|mourn|celebrate|||b
+blatantly||in an obvious and shameless way|He blatantly ignored the sign.|openly|secretly|||b
+brash||confidently rude or bold|The brash newcomer interrupted everyone.|cocky|timid|||b
+calamity||a sudden event that causes great damage|The flood was a calamity.|catastrophe|blessing|||b
+caricature||a drawing that exaggerates someone's features|The artist drew a caricature of the mayor.|cartoon||||n
+cherished||loved and valued very much|The quilt is a cherished gift.|treasured|despised|||g
+coincidence||events that happen together by chance|Meeting you here is a coincidence.|fluke||||n|n
+commemoration||a ceremony to remember a person or event|The commemoration drew veterans.|memorial||||n
+
+compassionate||feeling and showing care for others|A compassionate nurse sat with him.|caring|callous|||g
+conceited||too proud of yourself|The conceited actor admired himself.|vain|modest|||b
+contrary||completely different or opposite|Contrary to reports, he is well.|opposite|similar|||n
+convene||to come together for a meeting|The council will convene on Monday.|assemble|adjourn|||n
+defiant||openly refusing to obey|The defiant child folded her arms.|rebellious|obedient|||b
+deft||quick and skillful|With a deft move, she caught the glass.|nimble|clumsy|||g
+despair||a complete loss of hope|He sat in despair.|hopelessness|hope|||b
+detrimental||causing harm or damage|Too little sleep is detrimental to health.|harmful|beneficial|||b
+devious||using clever tricks in a dishonest way|The devious plan fooled them.|sneaky|honest|||b
+disdainful||showing that you think something is worthless|She gave the offer a disdainful glance.|scornful|respectful|||b
+
+disheveled||untidy in hair or clothing|He arrived looking disheveled.|rumpled|neat|||b
+disperse||to scatter in different directions|The crowd began to disperse.|scatter|gather|||n
+docility||the quality of being easy to control|The docility of the lamb surprised us.|meekness|defiance|||n
+dubiously||in a doubtful or suspicious way|She eyed the soup dubiously.|doubtfully|confidently|||n
+embark||to begin a journey or project|They will embark on a voyage.|begin|disembark|||g
+ensue||to happen afterwards as a result|Confusion may ensue.|follow|precede|||n
+ecstatic||extremely happy and excited|The winner was ecstatic.|overjoyed|miserable|||g
+frantically||in a wild, hurried way|We searched frantically for the keys.|wildly|calmly|||b
+gracious||kind, polite and generous|A gracious host welcomed us.|courteous|rude|||g
+grievance||a complaint about unfair treatment|The workers filed a grievance.|complaint||||b
+
+haggle||to argue about the price of something|Shoppers haggle at the market.|bargain||||n
+haphazard||without order or planning|The books sat in haphazard piles.|random|orderly|||b
+harrowing||very upsetting and painful|The survivor told a harrowing story.|distressing|soothing|||b
+havoc||great confusion and damage|The puppy caused havoc in the kitchen.|chaos|order|||b|n
+immaculately||in a perfectly clean way|The room was immaculately kept.|spotlessly||||g
+impulsive||acting suddenly without thinking|An impulsive purchase emptied her wallet.|rash|cautious|||b
+incessantly||without ever stopping|The phone rang incessantly.|constantly|occasionally|||b
+incite||to stir up strong feelings or action|The speech could incite a riot.|provoke|calm|||b
+jeopardize||to put something in danger|A late start could jeopardize the trip.|endanger|protect|||b
+jubilation||a feeling of great joy|There was jubilation after the goal.|rejoicing|sorrow|||g

@@ -114,3 +114,47 @@ parade||a line of people marching to celebrate|We waved at the parade.|processio
 village||a very small town|Everyone in the village knows her.|hamlet|city|villain,vintage,voyage
 desert||a very dry land with little rain|A cactus grows in the desert.|||dessert,deserve,dentist
 cave||a large hole in the side of a hill or cliff|Bats slept in the cave.|cavern||cape,gave,cake
+
+curtain||cloth that hangs over a window|Close the curtain at night.|||certain,carton,cotton|||n
+luggage||bags you take on a trip|We packed our luggage.|||language,baggage,lugged|||n
+blizzard||a heavy snowstorm with strong wind|The blizzard closed the school.|||lizard,wizard,blister
+compass||a tool that shows which way is north|The hiker checked her compass.|||compost,compare,campus
+timber||wood used for building|The truck carried timber.|||timer,tiger,limber|||n
+orchard||a field where fruit trees grow|We picked apples in the orchard.|||orchid,orphan,archer
+valley||low land between hills|The river runs through the valley.|||volley,alley,value|||n
+shadow||the dark shape made when something blocks light|My shadow is long today.|||shallow,meadow,shady
+courage||the strength to face something frightening|It took courage to speak up.|||carriage,garage,cottage
+tumble||to fall and roll over|The puppies tumble on the grass.|||humble,rumble,fumble
+
+scamper||to run with quick small steps|Squirrels scamper up the tree.|||hamper,camper,scatter
+chuckle||to laugh quietly|Grandpa began to chuckle.|||buckle,knuckle,chunk
+mumble||to speak in a low unclear way|Please do not mumble.|||jumble,humble,marble
+glisten||to shine with small flashes of light|The wet leaves glisten.|||listen,blister,christen
+tremble||to shake from fear or cold|My knees tremble on the ladder.|||treble,nimble,thimble
+peaceful||calm and quiet|The lake is peaceful at dawn.|||careful,playful,pencil
+dusty||covered in fine dry dirt|The old shelf is dusty.|||rusty,musty,dusky
+crooked||bent or not straight|The path was crooked.|||cooked,crooned,cricket
+plump||round and pleasantly fat|The plump hen sat down.|||plum,pump,lump
+humid||warm and full of moisture|The air is humid in July.|||human,humor,unit
+
+dim||not bright|The light in the hall is dim.|||him,din,dip
+bitter||having a sharp taste that is not sweet|The medicine tasted bitter.|||better,butter,batter
+rapidly||very quickly|The snow melted rapidly.|||rabbit,radish,readily
+vanilla||a sweet flavor that comes from a bean|I like vanilla pudding.|||villa,gorilla,manila
+recipe||instructions for making a food|We followed the recipe.|||recite,receipt,receive|||n
+errand||a short trip to do a task|Mom ran an errand.|||errant,island,eaten
+chore||a small job you do at home|Feeding the fish is my chore.|||core,shore,choir
+prize||something you win|She won a prize at the fair.|||price,pride,fries|||n
+hobby||something you enjoy doing in your free time|Painting is my hobby.|||hubby,lobby,holly|||n
+holiday||a special day when many people rest or celebrate|School is closed for the holiday.|||hollow,holler,holding
+
+neighbor||a person who lives near you|Our neighbor grows roses.|||labor,neither,nibble
+stranger||a person you do not know|A stranger asked for directions.|||strange,strainer,stronger
+message||words you send to someone|I left a message for Dad.|||massage,passage,mess|||n
+creature||any living animal|A tiny creature hid in the sand.|||feature,creator,crater|||n
+engine||the machine that makes a car move|The engine made a loud noise.|||ending,enjoy,injure
+sparkle||to shine with tiny flashes|Diamonds sparkle in the light.|||speckle,spark,spangle
+whistle||to make a high sound by blowing through your lips|Can you whistle a tune?|||whisper,thistle,wrestle
+gobble||to eat very fast|Do not gobble your food.|||goggle,wobble,cobble
+snuggle||to curl up close for warmth|The kittens snuggle together.|||smuggle,juggle,struggle
+chatter||to talk quickly about unimportant things|The girls chatter on the bus.|||chapter,shatter,charter

@@ -125,3 +125,47 @@ cactus|🌵|a desert plant covered in sharp needles|Do not touch the cactus.|||c
 mushroom|🍄|a small plant-like thing shaped like an umbrella|A red mushroom grew by the stump.|||mushy,bathroom,classroom
 bucket|🪣|a round container with a handle for carrying water|Fill the bucket at the tap.|||basket,pocket,blanket
 broom|🧹|a long brush for sweeping the floor|Grab the broom and sweep.|||brain,boom,bloom
+
+library|📚|a place where you can borrow books|We read at the library.|||liberty,lizard,lively
+museum|🏛️|a building where old and special things are shown|The museum has dinosaur bones.|||music,mushroom,muscle
+kitchen|🍳|the room where food is cooked|Mom is in the kitchen.|||kitten,chicken,mitten
+bathtub|🛁|a large tub you wash in|The bathtub is full of bubbles.|||bathmat,backpack,basket
+lobster|🦞|a sea animal with two big claws|The lobster hid under a rock.|||monster,lobby,oyster
+backpack|🎒|a bag you carry on your back|My backpack holds my lunch.|||backyard,basket,haystack
+lunch|🍱|the meal you eat in the middle of the day|We eat lunch at noon.|||bunch,munch,launch
+dinner|🍝|the big meal you eat in the evening|Dinner is ready.|||diner,winner,thinner
+winter|❄️|the coldest season of the year|It snows in winter.|||winner,window,hunter
+autumn|🍂|the season when leaves fall|The leaves turn red in autumn.|||often,oven,atom
+
+spring|🌷|the season when flowers start to grow|Birds build nests in spring.|||string,sprint,swing
+morning|🌅|the early part of the day|I wake up in the morning.|||mooring,warning,moaning
+evening|🌆|the time when day turns into night|We walk in the evening.|||even,eleven,ending
+friend|🤝|a person you like and who likes you|My friend shares with me.|||fried,front,fresh
+airplane|✈️|a flying machine with wings|The airplane flew high.|||airport,airmail,apron
+firefighter|🧑‍🚒|a person who puts out fires|The firefighter climbed the ladder.|||firewood,fireplace,fireworks
+nurse|🩺|a person who cares for sick people|The nurse checked my heart.|||purse,noise,horse
+baker|🥐|a person who makes bread and cakes|The baker sells warm rolls.|||maker,bacon,biker
+artist|🎨|a person who paints or draws|The artist mixed colors.|||artful,almost,acorn
+pilot|🧑‍✈️|a person who flies a plane|The pilot waved from the window.|||pillow,pirate,plot
+
+chef|🧑‍🍳|a person whose job is to cook food|The chef tasted the soup.|||chief,shelf,chest
+astronaut|🧑‍🚀|a person who travels into space|The astronaut floated.|||astronomy,asteroid,acrobat
+shark|🦈|a big fish with sharp teeth|A shark swam past the boat.|||share,sharp,spark
+panda|🐼|a black and white bear that eats bamboo|The panda chewed a stick.|||panther,pancake,pasta
+beaver|🦫|a furry animal with a flat tail that builds dams|The beaver chewed a branch.|||beater,weaver,fever
+otter|🦦|a playful furry animal that swims in rivers|The otter floated on its back.|||other,utter,offer
+flamingo|🦩|a tall pink bird that stands on one leg|The flamingo is very pink.|||flaming,domino,mango
+hamster|🐹|a small round pet that stuffs its cheeks|My hamster runs on a wheel.|||hammer,hamper,master
+gorilla|🦍|a very large strong ape|The gorilla beat its chest.|||gopher,vanilla,gondola
+hippo|🦛|a huge animal that likes to stay in rivers|The hippo opened its mouth wide.|||hiccup,hip,happy
+
+dinosaur|🦕|a huge reptile that lived long ago|The dinosaur had a long neck.|||dinner,diner,dynamo
+unicorn|🦄|a make-believe horse with one horn|She drew a unicorn.|||uniform,unicycle,popcorn
+jacket|🧥|a short coat|Zip up your jacket.|||racket,packet,jackal
+necklace|📿|jewelry you wear around your neck|She made a bead necklace.|||neckline,nickel,neck|||n
+mailbox|📫|a box where letters are delivered|The mailbox was full.|||mailbag,sandbox,toolbox
+cupcake|🧁|a small cake for one person|Each child got a cupcake.|||pancake,cup,cupboard
+jellyfish|🪼|a soft sea animal with long stingers|The jellyfish drifted by.|||jellybean,starfish,selfish
+accordion|🪗|an instrument you squeeze in and out to play|He played the accordion.|||according,account,acorn
+seashell|🐚|the hard home of a small sea animal|I found a pink seashell.|||seashore,eggshell,seaweed
+fireworks|🎆|bright bursts of light in the night sky|We watched fireworks.|||fireplace,firewood,fireman|||n
