@@ -1,27 +1,37 @@
 'use client'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { useEffect, useState, useSyncExternalStore } from 'react'
+import { useEffect, useLayoutEffect, useState, useSyncExternalStore } from 'react'
 import { AuthCard, Field } from '@/components/AuthCard'
 import { Alert, Button } from '@/components/ui'
 import { authMessage, cooldownLeft, linkArrival } from '@/lib/auth'
 import { pendingEmail } from '@/lib/email'
 import { supabase } from '@/lib/supabase'
+import { useBusy } from '@/lib/useBusy'
 
 const sentAt = () => { try { return Number(sessionStorage.getItem('code-sent-at') ?? 0) } catch { return 0 } }
 
 /** "Check your email": the link in it lands back here; an emailed 6-digit code can be typed here instead. */
 export default function Verify() {
   const router = useRouter()
-  const [email] = useState(pendingEmail)
-  const [arrival] = useState(() => (typeof window === 'undefined' ? null : linkArrival(location.search)))
+  const [email, setEmail] = useState(pendingEmail)
+  const [arrival, setArrival] = useState(() => (typeof window === 'undefined' ? null : linkArrival(location.search)))
   const [elsewhere, setElsewhere] = useState(false) // confirmed by the link, but opened in another browser
   const [code, setCode] = useState('')
-  const [busy, setBusy] = useState(false)
+  const [busy, setBusy] = useBusy()
   const [error, setError] = useState('')
   const [notice, setNotice] = useState('')
   // The clock is read in the browser only (the screen renders after mounting; see below).
   const [wait, setWait] = useState(() => (typeof window === 'undefined' ? 0 : cooldownLeft(sentAt())))
+
+  // Next keeps this page alive between visits: each time it shows, read the address again and start the form clean.
+  useLayoutEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- re-read on every show; this is the signal Next gives
+    setEmail(pendingEmail())
+    setArrival(linkArrival(location.search))
+    setWait(cooldownLeft(sentAt()))
+    return () => { setElsewhere(false); setCode(''); setError(''); setNotice('') }
+  }, [])
 
   useEffect(() => {
     if (!wait) return

@@ -83,7 +83,7 @@ export default function Profiles() {
       <ul className="flex flex-wrap justify-center gap-3">
         {account.learners.map((l) => (
           <li key={l.id} className="w-[calc(50%-0.375rem)]">
-            <button onClick={() => (l.has_pin ? setPicked(l) : play(l.id))} className="raised grid min-h-12 w-full justify-items-center rounded-3xl border-2 border-surface-muted bg-surface px-3 py-3 font-extrabold">
+            <button onClick={() => (l.has_pin ? setPicked(l) : play(l.id))} className="raised grid min-h-12 w-full justify-items-center rounded-3xl border-2 border-border/30 bg-surface px-3 py-3 font-extrabold">
               <Axolotl size={84} color={l.color} outfit={l.outfit} still label="" />
               <span>{nickname(l.adj, l.animal)}</span>
             </button>

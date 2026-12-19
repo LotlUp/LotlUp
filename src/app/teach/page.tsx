@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useCallback, useEffect, useState } from 'react'
 import { Axolotl } from '@/components/Axolotl'
-import { Alert, Button, Card, Screen, linkButton } from '@/components/ui'
+import { Alert, Button, Card, LoadError, Screen, linkButton } from '@/components/ui'
 import { ANIMALS, className, gradeName, nickname, plural } from '@/lib/names'
 import { requireUser, rpc, signOut } from '@/lib/supabase'
 
@@ -28,7 +28,7 @@ export default function Teach() {
     try { await rpc(fn, args) } catch (e) { setError((e as Error).message) }
     await load()
   }
-  if (!classes) return <Screen>{error ? <Alert title="Couldn’t load your classes">{error}</Alert> : <p role="status">Loading…</p>}</Screen>
+  if (!classes) return <Screen>{error ? <LoadError title="Couldn’t load your classes" message={error} onRetry={() => { setError(''); void load() }} /> : <p role="status">Loading…</p>}</Screen>
   return (
     <Screen wide className="space-y-4">
       <h1 className="text-2xl font-bold">My classes</h1>
@@ -41,7 +41,7 @@ export default function Teach() {
             <p>Code <b className="text-xl tracking-widest">{c.code}</b></p>
           </div>
           {c.students.length === 0 ? <p className="text-text-muted">No students yet.</p> : (
-            <div className="overflow-x-auto">
+            <div className="relative overflow-x-auto">
               <table className="w-full whitespace-nowrap text-left text-sm [&_td:not(:last-child)]:pr-4 [&_th:not(:last-child)]:pr-4">
                 <thead><tr className="border-b-2 border-border"><th className="py-2">Student</th><th>Working on</th><th>XP this week</th><th>Mastered</th><th>Last active</th><th><span className="sr-only">Remove</span></th></tr></thead>
                 <tbody>

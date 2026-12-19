@@ -50,8 +50,18 @@ export function Alert({ title, children }: { title: string; children?: ReactNode
   )
 }
 
+/** Something couldn't load: say so plainly and offer another go. */
+export function LoadError({ title, message, onRetry }: { title: string; message: string; onRetry: () => void }) {
+  return (
+    <div className="space-y-3">
+      <Alert title={title}>{message}</Alert>
+      <Button className="w-full" onClick={onRetry}>Try again</Button>
+    </div>
+  )
+}
+
 export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
-  return <section className={`rounded-3xl border-2 border-surface-muted bg-surface p-4 shadow-card ${className}`}>{children}</section>
+  return <section className={`rounded-3xl border-2 border-border/30 bg-surface p-4 shadow-card ${className}`}>{children}</section>
 }
 export const linkButton = 'raised grid min-h-12 place-items-center rounded-2xl px-5 text-center font-extrabold uppercase tracking-wide'
 

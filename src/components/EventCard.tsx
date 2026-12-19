@@ -2,7 +2,7 @@
 import type { GameEvent } from '@/lib/learner'
 import { Button, Card, ProgressBar, Coin } from './ui'
 
-const UNIT: Record<GameEvent['metric'], string> = { days: 'days', lessons: 'lessons', correct: 'right answers', reviewed: 'words reviewed', xp: 'stars' }
+const UNIT: Record<GameEvent['metric'], string> = { days: 'days', lessons: 'lessons', correct: 'right answers', reviewed: 'words reviewed', xp: 'XP' }
 const KIND: Record<GameEvent['cadence'], string> = { week: 'This week', weekend: 'Weekend', month: 'Team event', season: 'Season special' }
 const TINT: Record<GameEvent['cadence'], string> = { week: 'bg-sky', weekend: 'bg-lagoon', month: 'bg-grape', season: 'bg-sunny' }
 const days = (from: string, to: string) => Math.round((Date.parse(to) - Date.parse(from)) / 86_400_000)

@@ -206,9 +206,12 @@ body {
   font-family: var(--font-sans), system-ui, sans-serif;
 }
 
-:focus-visible {
-  outline: 3px solid var(--color-focus);
-  outline-offset: 2px;
+/* In the base layer so a utility such as focus-visible:outline-none can switch it off (the lesson question). */
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+  }
 }
 
 /* Text buttons and stand-alone text links are tapped by children: give them a full-size target.

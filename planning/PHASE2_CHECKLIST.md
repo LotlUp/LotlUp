@@ -26,6 +26,7 @@ Add an item whenever a Phase 1 session creates something legal will need to hand
       not account security. Five wrong tries lock the profile for five minutes.
 - [ ] A time zone is stored per account (for daily streaks).
 - [ ] The age screen remembers an under-13 answer only for the browser tab; decide whether that is enough.
+- [ ] Under 13, "I'm the grown-up" is not checked in any way (QA pass 1); needs a legal and design look.
 - [ ] Words are read aloud by the device's speech engine; some browser voices send text to their maker.
 
 ## Third parties

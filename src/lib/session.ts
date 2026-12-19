@@ -2,6 +2,7 @@
 // it and starts over instead of showing raw errors. No browser or server APIs here.
 
 export const EXPIRED_MESSAGE = 'Your session expired. Let’s get you started again.'
+export const OFFLINE_MESSAGE = 'We can’t reach LotlUp right now. Check the internet, then try again.'
 
 type AuthError = { status?: number; code?: string; name?: string } | null | undefined
 

@@ -10,6 +10,6 @@ export const BADGES: { emoji: string; title: string; stat: Stat; goal: number; h
   { emoji: '🔥', title: 'On a roll', stat: 'longest_streak', goal: 3, how: 'A 3-day streak' },
   { emoji: '🚀', title: 'Full week', stat: 'longest_streak', goal: 7, how: 'A 7-day streak' },
   { emoji: '💎', title: 'Full month', stat: 'longest_streak', goal: 30, how: 'A 30-day streak' },
-  { emoji: '✨', title: 'Star keeper', stat: 'xp', goal: 2000, how: 'Collect 2,000 stars' },
+  { emoji: '✨', title: 'Star keeper', stat: 'xp', goal: 2000, how: 'Collect 2,000 XP' },
 ]
 export const earned = (home: Home) => BADGES.map((b) => ({ ...b, have: Math.min(home[b.stat], b.goal), done: home[b.stat] >= b.goal }))
