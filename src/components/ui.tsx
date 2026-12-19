@@ -10,7 +10,7 @@ export function Button({ variant = 'primary', className = '', ...props }: Compon
   return (
     <button
       {...props}
-      className={`min-h-12 rounded-xl px-5 font-semibold uppercase tracking-wide transition-opacity disabled:cursor-not-allowed disabled:bg-locked-bg disabled:text-text-muted disabled:border-transparent ${look} ${className}`}
+      className={`raised min-h-12 rounded-2xl px-5 font-extrabold uppercase tracking-wide disabled:cursor-not-allowed disabled:bg-locked-bg disabled:text-text-muted disabled:border-transparent ${look} ${className}`}
     />
   )
 }
@@ -19,7 +19,7 @@ export function ProgressBar({ value, max, label }: { value: number; max: number;
   const pct = max ? Math.min(100, (value / max) * 100) : 0
   return (
     <div role="progressbar" aria-label={label} aria-valuemin={0} aria-valuemax={max} aria-valuenow={value} className="h-3 w-full overflow-hidden rounded-full bg-track">
-      <div className="h-full rounded-full bg-primary transition-[width] duration-300" style={{ width: `${pct}%` }} />
+      <div className="h-full rounded-full bg-primary transition-[width] duration-500" style={{ width: `${pct}%` }} />
     </div>
   )
 }
@@ -52,6 +52,13 @@ export function Alert({ title, children }: { title: string; children?: ReactNode
 }
 
 export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
-  return <section className={`rounded-2xl border-2 border-border bg-surface p-4 ${className}`}>{children}</section>
+  return <section className={`rounded-3xl border-2 border-surface-muted bg-surface p-4 shadow-card ${className}`}>{children}</section>
 }
-export const linkButton = 'grid min-h-12 place-items-center rounded-xl px-5 text-center font-semibold uppercase tracking-wide'
+export const linkButton = 'raised grid min-h-12 place-items-center rounded-2xl px-5 text-center font-extrabold uppercase tracking-wide'
+
+/** A drawn coin: the emoji is missing on older devices. */
+export const Coin = () => (
+  <svg viewBox="0 0 24 24" className="inline-block size-[1.15em] align-[-0.2em]" aria-hidden>
+    <circle cx="12" cy="12" r="11" fill="var(--sunny)" stroke="var(--coral)" strokeWidth="2" /><path d="M12 6.5l1.6 3.4 3.7.4-2.8 2.5.8 3.7-3.3-1.9-3.3 1.9.8-3.7-2.8-2.5 3.7-.4z" fill="var(--surface)" />
+  </svg>
+)

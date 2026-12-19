@@ -3,9 +3,11 @@ import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { Suspense, useEffect, useRef, useState } from 'react'
 import { Axolotl } from '@/components/Axolotl'
+import { Celebrate } from '@/components/Celebrate'
 import { useLearner } from '@/components/Learner'
-import { Alert, Button, Check, ProgressBar, Screen, XIcon, linkButton } from '@/components/ui'
+import { Alert, Button, Check, ProgressBar, Screen, XIcon, linkButton, Coin } from '@/components/ui'
 import type { Lesson, Reply } from '@/lib/learner'
+import { play } from '@/lib/sounds'
 import { soundOn, speak } from '@/lib/speak'
 import { rpc } from '@/lib/supabase'
 
@@ -67,6 +69,7 @@ function Play() {
       const r = await rpc<Reply>('submit_answer', { p_learner: id, p_lesson: lesson.id, p_pos: lesson.pos, p_choice: choice })
       // The starting check never says right or wrong: it just moves on.
       if (lesson.kind === 'placement' && !r.summary) { setPicked(undefined); setLesson(r.lesson) } else setReply(r)
+      if (lesson.kind !== 'placement') play(r.correct ? 'right' : 'wrong')
       if (r.summary) void refresh()
     } catch (e) { setError((e as Error).message); setPicked(undefined) }
   }
@@ -88,14 +91,18 @@ function Play() {
   const summary = reply?.summary
   if (summary && (lesson.done || lesson.kind === 'placement')) return (
     <Screen className="flex flex-col items-center justify-center gap-4 text-center">
+      <Celebrate />
       <Axolotl size={180} color={look.color} outfit={look.outfit} pose="celebrating" />
       <h1 className="text-3xl font-bold">{summary.placed ? 'All set!' : summary.level_up ? 'Level up!' : summary.unit_up ? 'New unit unlocked!' : 'Lesson complete!'}</h1>
       {summary.placed ? <p>Your words are ready.</p> : (
-        <ul className="space-y-1 text-lg font-semibold">
-          <li>⭐ {summary.xp} XP</li>
-          <li>🪙 {summary.coins} coins</li>
-          <li>✅ {summary.correct} of {summary.correct + summary.wrong} answers right</li>
-          <li>🔥 {summary.streak} day streak{summary.freeze_used ? ' (a streak freeze saved it)' : ''}</li>
+        <ul className="grid w-full grid-cols-2 gap-3 font-semibold">
+          {[['⭐', summary.xp, 'XP'], [<Coin key="coin" />, summary.coins, 'coins'], ['✅', `${summary.correct}/${summary.correct + summary.wrong}`, 'right'], ['🔥', summary.streak, summary.freeze_used ? 'day streak, saved by a freeze' : 'day streak']].map(([icon, value, name]) => (
+            <li key={String(name)} className="animate-rise rounded-3xl bg-surface p-3 shadow-card">
+              <span aria-hidden className="text-2xl">{icon}</span>
+              <span className="block text-2xl font-extrabold">{value}</span>
+              <span className="block text-sm text-text-muted">{name}</span>
+            </li>
+          ))}
         </ul>
       )}
       <Link href="/learn" className={`${linkButton} w-full bg-primary text-on-primary`}>Keep going</Link>
@@ -124,8 +131,8 @@ function Play() {
             <li key={`${lesson.pos}-${i}`} className="relative">
               <button onClick={() => answer(i)} disabled={picked !== undefined}
                 aria-label={pictures ? `Picture ${i + 1}: ${c}` : undefined}
-                className={`flex w-full items-center justify-center gap-2 rounded-2xl border-4 bg-surface p-4 font-word font-bold ${pictures ? 'min-h-32 text-6xl' : 'min-h-20 text-xl'} ${
-                  right ? 'border-success' : wrong ? 'border-danger' : 'border-border'}`}>
+                className={`flex w-full items-center justify-center gap-2 rounded-3xl border-4 bg-surface p-4 shadow-card transition-transform enabled:hover:-translate-y-0.5 enabled:active:scale-[0.97] font-word font-bold ${pictures ? 'min-h-32 text-6xl' : 'min-h-20 text-xl'} ${
+                  right ? 'border-success' : wrong ? 'border-danger' : 'border-surface-muted'}`}>
                 {right && <span className="grid size-7 shrink-0 place-items-center rounded-full bg-success text-on-success"><Check className="size-4" /><span className="sr-only">Correct answer:</span></span>}
                 {!reply && <kbd aria-hidden className="absolute left-2 top-2 hidden rounded border-2 border-border px-1.5 text-xs font-bold text-text-muted [@media(hover:hover)]:block">{i + 1}</kbd>}
                 {wrong && <span className="grid size-7 shrink-0 place-items-center rounded-full bg-danger text-on-danger"><XIcon className="size-4" /><span className="sr-only">Your answer, not right:</span></span>}
@@ -138,7 +145,7 @@ function Play() {
       </ul>
       <div aria-live="polite" className="mt-auto">
         {reply && (
-          <div className="space-y-3 rounded-2xl border-2 border-border bg-surface p-4">
+          <div className="animate-rise space-y-3 rounded-3xl border-2 border-surface-muted bg-surface p-4 shadow-card">
             <div className="flex items-start justify-between gap-3">
               <p className="text-xl font-bold">{reply.correct ? 'Yes! 🎉' : 'Not quite. You’ll see it again.'}</p>
               <button onClick={() => speak(feedback!)} aria-label="Hear the answer" className="grid size-11 shrink-0 place-items-center rounded-full border-2 border-border text-xl">🔊</button>
@@ -146,7 +153,7 @@ function Play() {
             {reply.word && (
               <p><b className="font-word text-lg">{reply.word.emoji} {reply.word.word}</b>: {reply.word.definition}<br /><span className="text-text-muted">{reply.word.sentence}</span></p>
             )}
-            <Button variant={reply.correct ? 'success' : 'primary'} className="w-full" autoFocus onClick={reply.summary ? () => setLesson(reply.lesson) : next}>
+            <Button variant={reply.correct ? 'success' : 'primary'} className="w-full" autoFocus onClick={reply.summary ? () => { play('win'); setLesson(reply.lesson) } : next}>
               {reply.summary ? 'See results' : 'Continue'}
             </Button>
           </div>

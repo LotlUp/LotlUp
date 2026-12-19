@@ -30,6 +30,14 @@ function Background({ id }: { id?: string }) {
       <g fill={v('sunny')}>{[[26, 30, 7], [170, 24, 5], [182, 92, 6], [20, 104, 4], [52, 16, 4]].map(([x, y, r]) => <polygon key={`${x}-${y}`} points={star(x, y, r)} />)}</g>
     </g>
   )
+  if (id === 'sunset') return (
+    <g><rect width="200" height="200" rx="28" fill={v('coral')} /><circle cx="100" cy="128" r="62" fill={v('sunny')} />
+      <path d="M0 150q50-16 100 0t100 0v22q0 28-28 28H28q-28 0-28-28z" fill={v('grape')} />
+      <path d="M0 176q50-12 100 0t100 0v0q-4 24-28 24H28q-24 0-28-24z" fill={v('grape-strong')} /></g>
+  )
+  if (id === 'rainbow') return (
+    <g fill="none" strokeWidth="11">{['coral', 'sunny', 'leaf', 'sky', 'grape'].map((c, i) => <path key={c} d={`M${8 + i * 12} 130a${92 - i * 12} ${92 - i * 12} 0 0 1 ${184 - i * 24} 0`} stroke={v(c)} />)}</g>
+  )
   return null
 }
 
@@ -50,6 +58,13 @@ function Hat({ id }: { id?: string }) {
     <g><path d="M52 58q8-40 48-40t48 40q-48-16-96 0z" fill={v('ink')} stroke={v('line')} strokeWidth="2" />
       <circle cx="100" cy="36" r="8" fill={v('surface')} /><path d="M89 47l22 8M111 47l-22 8" stroke={v('surface')} strokeWidth="4" strokeLinecap="round" /></g>
   )
+  if (id === 'beanie') return (
+    <g><path d="M58 60q2-44 42-44t42 44q-42-14-84 0z" fill={v('lagoon-strong')} /><path d="M56 62q44-16 88 0l-2 10q-42-14-84 0z" fill={v('sunny')} /><circle cx="100" cy="14" r="10" fill={v('sunny')} /></g>
+  )
+  if (id === 'headphones') return (
+    <g><path d="M38 96V84q0-50 62-50t62 50v12" fill="none" stroke={v('ink')} strokeWidth="9" />
+      <rect x="28" y="82" width="22" height="36" rx="10" fill={v('grape-strong')} /><rect x="150" y="82" width="22" height="36" rx="10" fill={v('grape-strong')} /></g>
+  )
   return null
 }
 
@@ -64,6 +79,10 @@ function Face({ id }: { id?: string }) {
     <g fill="none" strokeLinecap="round"><rect x="54" y="74" width="92" height="36" rx="16" stroke={v('lagoon-strong')} strokeWidth="6" />
       <path d="M150 112q22 0 20-30V42" stroke={v('sunny')} strokeWidth="9" /></g>
   )
+  if (id === 'heart_glasses') return (
+    <g fill="none" stroke={v('error-strong')} strokeWidth="4" strokeLinejoin="round">
+      {[75, 125].map((x) => <path key={x} d={`M${x} 108c-14-8-22-17-22-26a11 11 0 0 1 22-5a11 11 0 0 1 22 5c0 9-8 18-22 26z`} />)}<path d="M96 88q4-4 8 0" /></g>
+  )
   return null
 }
 
@@ -75,6 +94,10 @@ function Neck({ id }: { id?: string }) {
   if (id === 'medal') return (
     <g><path d="M84 138l16 22 16-22" fill="none" stroke={v('sky-strong')} strokeWidth="7" /><circle cx="100" cy="164" r="13" fill={v('sunny')} stroke={v('ink')} strokeWidth="2" />
       <polygon points={star(100, 164, 7)} fill={v('ink')} /></g>
+  )
+  if (id === 'necklace') return (
+    <g><path d="M60 138q40 34 80 0" fill="none" stroke={v('line')} strokeWidth="3" />
+      {[[66, 142, 'sunny'], [80, 151, 'coral'], [100, 156, 'sky'], [120, 151, 'coral'], [134, 142, 'sunny']].map(([x, y, c]) => <circle key={x} cx={x} cy={y} r="8" fill={v(String(c))} />)}</g>
   )
   return null
 }

@@ -30,6 +30,7 @@ export default function Me() {
       <Card className="flex items-center justify-between gap-3"><span className="font-semibold">Light or dark</span><ThemeToggle /></Card>
       <Link href="/profiles" className={`${linkButton} border-2 border-border bg-surface`}>Switch player</Link>
       <Link href="/grownups" className={`${linkButton} border-2 border-border bg-surface`}>Grown-ups area</Link>
+      <Link href="/news" className={`${linkButton} border-2 border-border bg-surface`}>What’s new</Link>
       <Link href="/help" className={`${linkButton} border-2 border-border bg-surface`}>Help</Link>
       <Button variant="secondary" className="w-full" onClick={signOut}>Sign out</Button>
     </Screen>

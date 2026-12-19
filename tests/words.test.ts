@@ -61,5 +61,13 @@ describe('near-identical words', () => {
       checked++
     }
     expect(checked).toBeGreaterThan(50)
+    // A word two steps away ("adept" is close to a word that is close to "nimble"): ask often enough to be sure.
+    const nimble = words.find((w) => w.word === 'nimble')!
+    const near = new Set(words.filter((x) => alike(x, nimble)).flatMap((x) => [x.word, x.synonym]))
+    for (const type of ['definition', 'blank']) {
+      const { rows } = await db.query<{ q: { choices: string[]; a: number } }>('select app.question($1, $2) as q from generate_series(1, 400)', [nimble.id, type])
+      const offered = new Set(rows.flatMap(({ q }) => q.choices.filter((_, i) => i !== q.a)))
+      expect([...offered].filter((c) => near.has(c)), type).toEqual([])
+    }
   }, 300_000)
 })

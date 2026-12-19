@@ -36,3 +36,10 @@ export const clearPending = () => { try { localStorage.removeItem('pending-accou
 export const ageInMonths = (year: number, month: number, now = new Date()) => (now.getFullYear() - year) * 12 + (now.getMonth() + 1 - month)
 export const isTeenOrOlder = (year: number, month: number, now = new Date()) => ageInMonths(year, month, now) > 13 * 12
 export const isAdult = (year: number, month: number, now = new Date()) => ageInMonths(year, month, now) > 18 * 12
+
+export type GameEvent = {
+  code: string; cadence: 'week' | 'weekend' | 'month' | 'season'; starts: string; ends: string; emoji: string; title: string; blurb: string
+  metric: 'days' | 'lessons' | 'correct' | 'reviewed' | 'xp'; goal: number; coins: number
+  joined: boolean; claimed: boolean; have: number; team_goal: number | null; team: number | null
+}
+export type Events = { today: string; events: GameEvent[]; badges: { code: string; emoji: string; title: string; starts: string }[] }

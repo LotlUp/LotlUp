@@ -53,3 +53,9 @@ Add an item whenever a Phase 1 session creates something legal will need to hand
 ## Other
 - [ ] Terms of service. Accessibility statement (a plain page is at `/legal/accessibility`; audit still to do).
 - [ ] Non-US users: GDPR (child consent ages), UK Age Appropriate Design Code, US state laws.
+
+## Events and look (added 2026-12-19, migration 0010)
+- Events run by themselves from `app.events` (weekly, weekend, monthly team, season). Change goals, prizes or add seasons with a new migration.
+- John to check: event goals feel fair for each age; the Team Reef target (5,000) suits the real number of players; season list and dates.
+- Team totals are added up on request; move to a stored counter if a month ever has thousands of players.
+- Try on a real phone: add to home screen (new icons), sounds, confetti.
