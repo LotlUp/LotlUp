@@ -24,7 +24,7 @@ grateful|🙏|feeling thankful|I am grateful for your help.|thankful|ungrateful|
 hesitate|✋|to stop briefly because you are unsure|Don't hesitate to ask a question.|pause||hesitant,heritage,headgear
 observe|👀|to watch something carefully|Scientists observe the stars.|watch|ignore|obscure,reserve,obtain
 shelter|🛖|a place that keeps you safe from weather|We found shelter from the hail.|refuge||shatter,shutter,sheltie
-tremendous|🌊|very great in size or strength|A tremendous wave crashed on shore.|huge|small|treasurers,trembles,stupendous
+tremendous|🌊|very great in size or strength|A tremendous wave crashed on shore.|huge|small|trampoline,trembles,stupendous
 valuable|💎|worth a lot|That old coin is valuable.|precious|worthless|valley,variable,available
 
 arrange|💐|to put things in a certain order|Arrange the books by size.|organize|scatter|arrest,array,strange
@@ -34,7 +34,7 @@ dreary|☔|dull and without cheer|It was a dreary, gray morning.|gloomy|cheerful
 flexible|🤸|able to bend without breaking|A rubber band is flexible.|bendable|stiff|flexing,flammable,feasible
 imitate|🦜|to copy what someone does|Parrots can imitate sounds.|copy||irritate,intimate,initiate
 nourish|🥗|to give food that helps something grow|Good meals nourish your body.|feed|starve|flourish,nurse,nervous
-peculiar|👽|strange or unusual|The fruit had a peculiar smell.|odd|ordinary|particular,peculate,popular
+peculiar|👽|strange or unusual|The fruit had a peculiar smell.|odd|ordinary|particular,pelican,popular
 summit|🗻|the highest point of a mountain|We reached the summit at noon.|peak|base|submit,summer,summon
 weary|😩|very tired|The weary travelers sat down.|tired|fresh|wary,worry,wiry
 
@@ -99,7 +99,7 @@ imagine||to form a picture in your mind|Imagine you can fly.|picture||image,engi
 increase||to become more in number or size|The price may increase.|grow|decrease|crease,increment,incline
 inspect||to look at something very carefully|The chef will inspect the fruit.|examine||insect,expect,inspire
 invent||to think up something nobody made before|She hopes to invent a robot.|devise||invest,invite,event
-liquid||something that flows and can be poured|Water is a liquid.|fluid||lizard,liquor,quit|||n
+liquid||something that flows and can be poured|Water is a liquid.|fluid||lizard,lick,quit|||n
 locate||to find where something is|Can you locate Brazil on the map?|find||locket,local,rotate
 mighty||very strong and powerful|A mighty river cut the canyon.|powerful|weak|might,misty,nightly
 nervous||worried and a little afraid|I felt nervous before the play.|anxious|confident|nerves,service,nickel

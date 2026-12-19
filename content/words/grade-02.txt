@@ -24,7 +24,7 @@ grin|😁|a big wide smile|He showed a silly grin.|beam|frown|grim,green,pin
 pause|⏸️|to stop for a short time|Let's pause the game for lunch.|stop|continue|purse,pose,pass
 shiver|🧊|to shake because you are cold or afraid|The wet dog began to shiver.|tremble||river,silver,shimmer
 crowd|👥|a large group of people|A crowd cheered at the parade.|group||crown,cloud,crow
-empty|🫙|having nothing inside|The cookie jar is empty.|bare|full|entry,envy,emptier
+empty|🫙|having nothing inside|The cookie jar is empty.|bare|full|entry,envy,ample
 borrow|📚|to use something and then give it back|May I borrow your crayon?||lend|burrow,barrow,bottom
 
 curious|🤔|wanting to know or learn about something|The curious kitten peeked in the box.|interested|bored|furious,serious,cautious
@@ -73,12 +73,12 @@ damage||to harm something so it no longer works well|Hail can damage a car.|harm
 
 bumpy||full of little raised spots, not flat|The road was bumpy.|uneven|smooth|bunny,lumpy,buddy
 shiny||giving off light, like a polished coin|I found a shiny button.|glossy|dull|shine,tiny,spiny
-fancy||decorated and special, not simple|She wore a fancy hat.|elegant|plain|fanny,pansy,nancy
+fancy||decorated and special, not simple|She wore a fancy hat.|elegant|plain|candy,pansy,dance
 hollow||having empty space inside|The squirrel hid in a hollow log.||solid|holler,follow,halo
 slippery||so smooth or wet that you may slide|The ice is slippery.|slick||slipper,flippery,sloppy
 heavy||weighing a lot|This box is too heavy for me.|weighty|light|heady,heaven,hefty
 rotten||gone bad and smelly|We threw out the rotten apple.|spoiled|fresh|rotor,cotton,rattle
-cozy||warm and comfortable|The cabin felt cozy.|snug|uncomfortable|cosy,dozy,nosy
+cozy||warm and comfortable|The cabin felt cozy.|snug|uncomfortable|rosy,dozy,nosy
 thirsty||needing something to drink|After the game I was thirsty.|parched||thirty,thrifty,Thursday
 grumpy||in a bad mood and easily annoyed|He is grumpy before breakfast.|cranky|pleasant|bumpy,jumpy,dumpy
 
@@ -106,7 +106,7 @@ stream||a small narrow river|Fish swim in the clear stream.|brook||steam,scream,
 
 burrow||a hole in the ground where an animal lives|The rabbit ran into its burrow.|den||borrow,barrow,furrow
 pebble||a small smooth stone|I kept a pebble from the beach.|||bubble,paddle,rebel
-blossom||a flower on a tree or bush|A pink blossom fell from the branch.|bloom||bottom,blossoms,possum
+blossom||a flower on a tree or bush|A pink blossom fell from the branch.|bloom||bottom,gossip,possum
 puddle||a small pool of water on the ground|She jumped in the puddle.|||paddle,cuddle,poodle
 lantern||a light you can carry, inside a case|We lit a lantern in the tent.|lamp||pattern,leader,antler
 feast||a very big and special meal|The village held a feast.|banquet||fist,fast,beast

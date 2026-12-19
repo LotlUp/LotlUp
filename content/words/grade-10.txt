@@ -133,19 +133,19 @@ adjudicate||to make a formal judgment on a dispute|A panel will adjudicate the c
 adulterate||to make something impure by adding cheaper material|It is illegal to adulterate honey.|contaminate|purify|||b
 aggrieved||feeling unfairly treated|The aggrieved tenant filed a complaint.|wronged|satisfied|||b
 ameliorative||making something bad better|The city took ameliorative steps.|remedial|harmful||melior=better|g
-anachronous||out of its proper time|The knight's wristwatch was anachronous.|misplaced|timely||chron=time|n
-anodize||to coat metal with a protective layer|Factories anodize aluminum parts.||||| n
+wheedle||to get something by flattery or gentle coaxing|The child tried to wheedle a second cookie.|cajole|demand|||n
+timorous||showing a lack of confidence or courage|The timorous applicant barely spoke.|fearful|bold|||n
 approbatory||showing approval|She gave an approbatory nod.|approving|critical|||g
 
 arbitrariness||the quality of being based on whim not reason|The arbitrariness of the fine angered him.|randomness|fairness|||b
-arrant||complete and utter|That is arrant nonsense.|sheer||||b
+vituperate||to attack someone with bitter abusive words|Fans began to vituperate the referee.|revile|praise|||b
 ascribe||to say something is caused by a particular thing|Some ascribe success to luck.|attribute|||scrib=write|n
 asperse||to attack someone's reputation|He would never asperse a colleague.|slander|praise|||b
 atavistic||returning to an ancient or primitive type|He felt an atavistic fear of the dark.|primal|modern|||n
 augury||a sign of what will happen in the future|The full house was a good augury.|omen||||n
 avaricious||having an extreme desire for wealth|The avaricious landlord raised rents.|greedy|generous|||b
 baleful||threatening harm|She gave him a baleful glare.|menacing|benevolent|||b
-bedizen||to dress or decorate in a showy way|They bedizen the hall with tinsel.|festoon|strip|||n
+vapid||dull and offering nothing interesting|The show was full of vapid chatter.|insipid|stimulating|||b
 behoove||to be necessary or proper for someone|It would behoove us to arrive early.|befit||||n
 
 bilk||to cheat someone out of money|He tried to bilk investors.|swindle||||b
@@ -165,7 +165,7 @@ cognizant||aware of something|Be cognizant of the risks.|mindful|unaware||cogn=k
 collusion||secret cooperation to cheat others|The firms were accused of collusion.|conspiracy||||b|n
 comity||courtesy and friendly behavior between groups|The treaty restored comity.|goodwill|hostility|||g|n
 compunction||a feeling of guilt about doing wrong|He lied without compunction.|remorse||||n
-concatenate||to link things together in a series|The program will concatenate the files.|chain|separate|||n
-conflagrant||burning fiercely|The conflagrant barn lit the sky.|blazing||||b
+refractory||stubbornly resisting control|The refractory mule would not budge.|unmanageable|docile|||b
+remonstrate||to argue or protest strongly|Residents gathered to remonstrate with the council.|object|acquiesce|||n
 consanguinity||relationship by blood|The law forbids marriage within close consanguinity.|kinship|||sangui=blood|n|n
 contravene||to go against a law or rule|The plan would contravene the treaty.|violate|obey||contra=against|b

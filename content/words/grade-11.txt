@@ -58,7 +58,7 @@ disseminate||to spread information widely|Libraries disseminate knowledge.|circu
 efficacy||the power to produce a wanted result|Trials will test the efficacy of the vaccine.|effectiveness|futility||fic=make|g
 elucidate||to make something clear by explaining|A diagram may elucidate the process.|clarify|obscure||luc=light|g
 exigent||needing immediate action|Exigent circumstances forced a quick decision.|pressing|trivial|||n
-ingratiate||to try to win favor by pleasing someone|He tried to ingratiate himself with the boss.|curry|alienate||grat=pleasing|b
+ingratiate||to try to win favor by pleasing someone|He tried to ingratiate himself with the boss.|endear|alienate||grat=pleasing|b
 
 prosaic||dull and without imagination|He gave a prosaic account of the trip.|mundane|inspired|||n
 laudable||deserving praise|Their effort to recycle is laudable.|commendable|shameful||laud=praise|g
@@ -132,21 +132,21 @@ accretive||growing by gradual addition|The merger was accretive to profits.|cumu
 acuity||sharpness of thought or vision|The test measures visual acuity.|keenness|dullness|||g|n
 adumbration||a faint outline or hint of what is coming|The poem is an adumbration of war.|foreshadowing||||n
 affray||a noisy fight in a public place|Police broke up the affray.|brawl||||b
-agglomeration||a mass of things gathered together|The city is an agglomeration of villages.|cluster||||n
+rapacious||taking everything possible out of greed|The rapacious company stripped the forest.|voracious|charitable|||b
 aggressor||the side that attacks first|The aggressor crossed the border at dawn.|attacker|defender|||b
 alacritous||quick and cheerfully ready|His alacritous reply pleased her.|prompt|sluggish|||g
-amanuensis||a person who writes down another's words|The blind poet dictated to an amanuensis.|scribe||||n
+recrimination||an accusation made in return for another|The talks dissolved into bitter recrimination.|countercharge||||b
 
 ambit||the scope or limits of something|Taxes fall outside the ambit of this report.|scope||||n
-anagogical||having a deeper spiritual meaning|The scholar gave an anagogical reading.|mystical|literal|||n
+mellifluous||sweet and smooth to hear|She has a mellifluous voice.|melodious|grating|||g
 animadversion||harsh criticism or a critical remark|The essay drew sharp animadversion.|censure|praise|||b|n
 apostasy||the abandoning of a belief or loyalty|His apostasy shocked the party.|defection|loyalty|||b
 apposite||highly suitable to the occasion|She chose an apposite quotation.|apt|irrelevant|||g
-arrantly||in a complete and obvious way|The claim is arrantly false.|utterly||||b
-asperous||rough and uneven|The climber gripped the asperous rock.|rugged|smooth|||n
+specious||seeming true but actually false|The ad made a specious claim.|misleading|sound|||b
+officious||too eager to give orders or unwanted help|An officious guard checked our bags twice.|meddlesome||||b
 assuasive||having a calming effect|Her assuasive voice settled the crowd.|soothing|irritating|||g
-atrabilious||gloomy and ill-tempered|The atrabilious clerk scowled.|melancholy|cheerful|||b
-auspicate||to begin something with a ceremony for good luck|They will auspicate the new hall.|inaugurate||||g
+meretricious||attractive on the surface but of no real value|The meretricious ads fooled no one.|gaudy|genuine|||b
+plethora||a very large or excessive amount|The menu offered a plethora of choices.|surfeit|dearth|||n
 
 autocrat||a ruler with total power|The autocrat ignored the council.|dictator|democrat||auto=self|b
 bellwether||a sign or leader that shows a trend|The county is a bellwether in elections.|indicator||||n
@@ -159,8 +159,8 @@ cadence||the rhythmic rise and fall of sound|The cadence of her speech was sooth
 calligraphy||the art of beautiful handwriting|The invitation was written in calligraphy.|penmanship|||graph=write|g
 canard||a false report meant to deceive|The story was an old canard.|falsehood|fact|||b
 
-catechize||to question someone closely|The lawyer began to catechize the witness.|interrogate||||n
-causerie||an informal, chatty talk or essay|The column is a weekly causerie.|chat|lecture|||n
+proclivity||a natural tendency to do something|He has a proclivity for exaggeration.|inclination|disinclination|||n
+probity||complete honesty and strong moral character|The judge was known for her probity.|integrity|dishonesty|||g
 cavort||to leap about playfully|Lambs cavort in the spring field.|frolic||||g
 celerity||speed of movement|The medics moved with celerity.|swiftness|slowness||celer=speed|g|n
 chiaroscuro||strong contrast of light and shade in art|The painter was known for chiaroscuro.|||||n|n
