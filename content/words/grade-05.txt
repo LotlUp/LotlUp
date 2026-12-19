@@ -125,3 +125,58 @@ subside||to become less strong or violent|The winds will subside by evening.|aba
 tolerate||to put up with something you do not like|I cannot tolerate that loud buzzing.|endure|
 urge||to strongly encourage someone to do something|I urge you to see a doctor.|press|discourage
 valid||based on good reasons or legally acceptable|You need a valid ticket to board.|sound|invalid
+
+artificial||made by people, not found in nature|The park has an artificial lake.|synthetic|natural
+brisk||quick and full of energy|We took a brisk walk.|lively|sluggish
+capacity||the largest amount something can hold|The stadium has a capacity of 5,000.|volume
+casualty||a person hurt or killed in an accident or war|The first casualty was taken to safety.|victim
+collide||to crash into each other|The carts might collide.|crash|miss
+commend||to praise someone formally|The mayor will commend the rescuers.|praise|criticize
+considerable||large in size or amount|The repair cost a considerable sum.|substantial|trivial
+dedicate||to give your time and effort to something|She will dedicate her life to science.|devote
+forecast||a prediction about what will happen|The forecast calls for snow.|prediction
+foundation||the solid base something is built on|The house has a stone foundation.|base
+
+hesitant||slow to act because you are unsure|He was hesitant to dive.|reluctant|eager
+identical||exactly the same|The twins wore identical hats.|matching|different
+influence||the power to affect someone or something|Friends have a strong influence.|effect
+initiate||to start something|They plan to initiate a new program.|begin|end
+integrity||the quality of being honest and fair|We admire her integrity.|honesty|corruption
+magnificent||very beautiful and impressive|The palace was magnificent.|splendid|shabby
+minimal||very small in amount|The storm caused minimal damage.|slight|enormous
+accompany||to go somewhere with someone|I will accompany you to the office.|escort|abandon
+adequate||good enough for what is needed|We have adequate water for the hike.|enough|lacking
+agriculture||the practice of growing crops and raising animals|Agriculture feeds the region.|farming
+
+alternative||another choice|Walking is an alternative to driving.|option
+ascend||to climb or go up|The climbers ascend at dawn.|climb|descend
+authority||the power to give orders or make decisions|The judge has the authority to decide.|power
+barren||unable to produce plants or crops|The desert looked barren.|lifeless|fertile
+ceremony||a formal event that marks an occasion|The award ceremony began at six.
+circumstance||a condition that affects what happens|We cancel only in one circumstance.|situation
+colleague||a person you work with|My mother met a colleague for lunch.|coworker
+competent||having the skill to do something well|She is a competent cook.|able|inept
+comprise||to be made up of certain parts|Fifty states comprise the country.
+confer||to meet and discuss before deciding|The referees will confer.|consult
+
+constrain||to limit or hold back|Budgets constrain our choices.|restrict|free
+convey||to communicate an idea or feeling|Her face can convey surprise.|express
+cultivate||to prepare land and grow crops|Farmers cultivate the soil.|farm|neglect
+debris||scattered pieces left after something breaks|Debris covered the road.|rubble|||||n
+deduce||to figure out from clues|We can deduce who left the note.|infer
+defer||to put off until later|Let us defer the vote.|postpone|advance
+deficiency||a lack of something needed|A vitamin deficiency can cause fatigue.|shortage|surplus
+derive||to get something from a source|Many words derive from Latin.
+designate||to officially choose or name|They will designate a meeting spot.|appoint
+detain||to keep someone from leaving|Officers may detain a suspect.|hold|release
+
+deviate||to turn away from the usual course|Do not deviate from the trail.|stray
+dispose||to get rid of something|Please dispose of the trash.|discard|keep
+distort||to twist something out of its true shape|Curved mirrors distort your face.|warp
+domestic||relating to the home or your own country|The airline flies domestic routes.|household|foreign
+dominant||having the most power or influence|The dominant wolf led the pack.|leading
+duration||the length of time something lasts|Stay seated for the duration of the ride.|length
+eliminate||to remove something completely|We want to eliminate waste.|remove
+enforce||to make sure a rule is obeyed|Referees enforce the rules.|uphold
+equip||to supply what is needed for a task|They will equip the team with helmets.|furnish
+erosion||the slow wearing away of rock or soil|Erosion carved the canyon.|weathering

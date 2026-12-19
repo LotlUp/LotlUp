@@ -125,3 +125,36 @@ unusual||not normal or common|We saw an unusual bird.|strange|typical|usual,annu
 wealthy||having a lot of money or property|The wealthy man owned a castle.|rich|poor|healthy,weather,weary
 wisdom||good sense that comes from learning and living|Grandma shares her wisdom.|insight|folly|window,wizard,system|||n
 flee||to run away from danger|The mice flee when the cat comes.|escape|stay|free,fleet,fly
+
+absent||not there when expected|Two students were absent today.|||accent,ascent,absurd
+accept||to say yes to something offered|I accept your invitation.|||except,adept,access
+adventure||an exciting and unusual experience|The hike turned into an adventure.|||advent,adviser,venture
+ashamed||feeling bad about something you did|He felt ashamed of the lie.|||ashore,shamed,afraid
+blame||to say someone caused something bad|Do not blame the dog.|||flame,blade,bloom
+brilliant||very bright or very smart|What a brilliant idea!|||billion,brilliance,bridal
+century||a period of one hundred years|The house is a century old.|||sentry,country,central
+champion||the winner of a contest|She became the chess champion.|||campaign,chimpanzee,chapter
+complete||to finish all of something|Complete your work before lunch.|||compete,complex,compare
+confident||sure that you can do something|He felt confident before the game.|||convent,confined,content
+
+contain||to hold something inside|These boxes contain books.|||certain,content,obtain
+curve||a line that bends smoothly|The road has a sharp curve.|||carve,curb,cure
+disappear||to stop being seen|The stars disappear at sunrise.|||disappoint,disagree,appear
+donate||to give something to help others|We donate food every fall.|||dominate,donut,dentist
+enemy||someone who works against you|The knight faced his enemy.|||energy,entry,envy|||n
+escape||to get away from being trapped|The hamster tried to escape.|||escort,landscape,scrape
+fortunate||having good luck|We were fortunate to find shade.|||fortune,fortify,forty
+gigantic||extremely large|A gigantic pumpkin won the prize.|||genetic,gymnastic,giant
+grasp||to hold something firmly|Grasp the rope with both hands.|||gasp,grass,graph
+necessary||needed in order to do something|Water is necessary for life.|||necessity,accessory,nursery
+
+pleasant||nice and enjoyable|We had a pleasant walk.|||present,peasant,pheasant
+active||busy moving or doing things|An active child rarely sits still.|||actor,acting,captive
+advance||to move forward|The troops advance slowly.|||advice,advent,enhance
+avoid||to keep away from something|Avoid the puddle.|||await,award,void
+behave||to act in a certain way|Please behave at the table.|||behind,beehive,became
+belong||to be owned by someone|These mittens belong to me.|||below,along,beyond
+bitterly||with strong sadness or anger|She cried bitterly.|||butterfly,better,biting
+border||the edge where one place ends and another begins|We crossed the border.|||boarder,butter,barter
+cause||to make something happen|Careless sparks can cause a fire.|||cows,pause,case
+consider||to think carefully about something|Please consider my idea.|||concert,consist,console

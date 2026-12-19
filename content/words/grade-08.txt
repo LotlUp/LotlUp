@@ -125,3 +125,58 @@ diligence||steady and careful effort|Her diligence earned a scholarship.|industr
 euphoric||filled with intense happiness|The fans were euphoric after the win.|ecstatic|miserable
 fickle||changing often in loyalty or mood|The fickle breeze shifted again.|unsteady|constant
 morale||the confidence and spirit of a group|A pep talk lifted morale.|spirit|despair
+
+abhorrent||causing strong hatred or disgust|Cruelty to animals is abhorrent.|loathsome|admirable|||b
+abysmal||extremely bad|The team played an abysmal game.|dreadful|superb|||b
+accentuate||to make a feature more noticeable|Stripes accentuate her height.|emphasize|downplay|||n
+acrid||sharp and unpleasant in smell or taste|The acrid smoke stung our eyes.|pungent|sweet|||b
+advantageous||giving a better chance of success|The early start was advantageous.|beneficial|harmful|||g
+aloofness||a cold, distant manner|His aloofness kept people away.|detachment|warmth|||b
+amiable||friendly and pleasant|Our amiable guide answered every question.|affable|surly|||g
+ambiguity||the quality of having more than one meaning|The ambiguity of the rule caused arguments.|vagueness|clarity|||n
+analogous||similar in a way that helps explain something|A heart is analogous to a pump.|comparable|unlike|||n
+anarchy||a state with no government or order|The city fell into anarchy.|lawlessness|order|||b
+
+apathetic||showing no interest or concern|Voters grew apathetic.|indifferent|passionate|||b
+assiduously||with great and careful effort|She studied assiduously.|diligently|carelessly|||g
+astonish||to surprise someone greatly|The trick will astonish you.|amaze||||g
+atrocious||extremely bad or cruel|The weather was atrocious.|appalling|wonderful|||b
+autonomous||able to govern or control itself|The region is largely autonomous.|independent|dependent|||n
+banality||something dull and unoriginal|The speech was full of banality.|triteness|originality|||b|n
+barrage||a heavy, continuous attack of something|The speaker faced a barrage of questions.|volley|trickle|||b
+beguile||to charm or trick someone|The tale can beguile any listener.|enchant|repel|||n
+berate||to scold someone angrily|A good coach does not berate players.|scold|praise|||b
+bewildered||completely confused|The bewildered tourist studied the map.|puzzled|certain|||n
+
+blight||something that spoils or damages|Litter is a blight on the park.|scourge|blessing|||b|n
+brazen||bold and shameless|The brazen thief waved at the camera.|shameless|timid|||b
+brusque||rude and abrupt in speech|His brusque reply ended the call.|curt|polite|||b
+burgeoning||growing quickly|The burgeoning town needs more schools.|flourishing|shrinking|||g
+cacophonous||full of harsh, clashing sounds|The cacophonous street kept me awake.|discordant|melodious|||b
+camaraderie||friendship among people who share activities|The team's camaraderie showed.|fellowship|hostility|||g|n
+candidly||in an honest and direct way|She spoke candidly about her fears.|frankly|evasively|||g
+capitulation||the act of giving in|The capitulation ended the siege.|surrender|resistance|||b
+celestial||relating to the sky or heavens|The telescope shows celestial objects.|heavenly|earthly||celest=heaven|n
+chastise||to punish or scold severely|She did not chastise the child.|reprimand|reward|||b
+
+coercive||using force or threats to persuade|Coercive tactics are illegal.|forceful|voluntary|||b
+cogitate||to think deeply about something|He sat to cogitate on the puzzle.|ponder|||cogit=think|n
+colloquial||used in ordinary conversation|The colloquial phrase confused visitors.|informal|formal||loqu=speak|n
+commendable||deserving praise|Your effort is commendable.|praiseworthy|shameful|||g
+complacency||a feeling of being satisfied and not trying harder|Winning can breed complacency.|smugness|vigilance|||b
+conciliate||to calm someone who is angry|The manager tried to conciliate the guest.|appease|enrage|||g
+condescending||treating others as if they were less important|His condescending tone annoyed us.|patronizing|respectful|||b
+conjure||to make something appear as if by magic|The smell can conjure old memories.|summon|banish|||n
+constrict||to make something narrower or tighter|Tight collars constrict breathing.|squeeze|expand|||b
+contrive||to plan something in a clever way|They will contrive an excuse.|devise||||n
+
+deliberation||careful thought before a decision|After much deliberation, we voted.|consideration|haste|||g|n
+demeanor||the way a person behaves and appears|His calm demeanor reassured us.|bearing||||n
+denounce||to publicly say something is wrong|Leaders denounce the violence.|condemn|praise|||b
+depletion||the using up of a supply|The depletion of the reserves worried them.|exhaustion|replenishment|||b
+deplore||to feel or express strong disapproval of|We deplore the damage to the park.|lament|applaud|||b
+desolate||empty, bleak and lonely|The desolate road stretched on.|deserted|bustling|||b
+desultorily||without a clear plan or purpose|She flipped desultorily through the magazine.|aimlessly|purposefully|||n
+deterrence||the act of discouraging through fear of results|Cameras provide deterrence.|discouragement|encouragement|||n
+detriment||harm or damage|He worked late to the detriment of his health.|harm|benefit|||b|n
+deviation||a departure from what is normal|Any deviation from the plan is risky.|departure|conformity|||n

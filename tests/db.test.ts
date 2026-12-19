@@ -164,7 +164,7 @@ describe('lessons', () => {
     }
     expect(ups).toBe(units - 1)
     expect((await call(db, uid, 'get_home', { p_learner: learner })).level).toBe(5)
-  }, 90_000)
+  }, 300_000)
   it('can build every question type at every grade', async () => {
     const rows = await db.query<{ id: string; t: string }>('select w.id, t from app.words w, unnest(app.types_for(w)) t')
     expect(rows.rows.length).toBeGreaterThan(1000)

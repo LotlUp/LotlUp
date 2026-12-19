@@ -136,3 +136,47 @@ invisible||impossible to see|The wind is invisible.|unseen|visible||vis=see
 perpetual||never ending or changing|The cave stays in perpetual darkness.|eternal|temporary
 sanctuary||a safe and protected place|The bird sanctuary shelters rare species.|refuge|||sanct=holy
 unison||saying or doing something together at the same time|The class answered in unison.|harmony|||son=sound||n
+
+abstract||existing as an idea rather than a physical thing|Love is an abstract idea.|theoretical|concrete
+adjacent||next to or beside something|The park is adjacent to the school.|neighboring|distant
+advent||the arrival of something important|The advent of printing changed history.|arrival
+aggregate||a total made by adding parts together|The score is the aggregate of three rounds.|sum
+alliance||an agreement between groups to work together|The two towns formed an alliance.|partnership
+ancestry||the family members who lived before you|She traced her ancestry to Ireland.|lineage
+artifact||an object made by people long ago|The artifact was found in a tomb.|relic
+avert||to prevent something bad from happening|Quick action helped avert a fire.|prevent
+bestow||to give an honor or gift|The queen will bestow a medal.|grant|withhold
+chaos||complete disorder and confusion|The fire drill did not cause chaos.|disorder|order||||n
+
+cite||to mention a source as proof|Always cite your sources.|quote
+commodity||a product that is bought and sold|Wheat is a valuable commodity.|goods
+compile||to gather information into one collection|We will compile a list of names.|assemble
+component||one of the parts that make up a whole|The battery is a key component.|part|whole||||n
+conform||to behave according to rules or customs|Shoes must conform to the dress code.|comply|rebel
+constitute||to make up or form a whole|Twelve months constitute a year.|compose
+contemporary||belonging to the present time|The museum shows contemporary art.|modern|ancient
+decisive||able to make choices quickly and firmly|A decisive leader acts fast.|resolute|hesitant
+deduction||a conclusion reached by reasoning|His deduction was correct.|inference
+degrade||to lower in quality|Sunlight can degrade plastic.|deteriorate|improve
+
+dialect||a form of a language spoken in one region|The islanders speak their own dialect.|variety
+diameter||a straight line across the middle of a circle|Measure the diameter of the wheel.||||meter=measure
+dominate||to have control over others|One team may dominate the league.|control|yield
+economy||the system of money, goods and jobs in a place|Tourism helps the local economy.
+empower||to give someone the confidence or right to act|Reading can empower a child.|enable|hinder
+ethical||following ideas of right and wrong|It is not ethical to cheat.|moral|immoral
+excavation||the digging up of buried things|The excavation revealed old coins.|dig
+exploit||to use someone unfairly for your own gain|Bosses should not exploit workers.|abuse
+feudal||relating to a system of lords and servants|The castle dates to feudal times.
+finite||having a limit or end|Oil is a finite resource.|limited|infinite||fin=end
+
+formulate||to create a plan or idea carefully|Let us formulate a strategy.|devise
+geography||the study of the land, seas and places of the earth|We learned rivers in geography.||||geo=earth
+hierarchy||a system that ranks people or things by importance|A king is at the top of the hierarchy.|ranking
+discredit||to damage trust in someone or something|The new facts discredit his story.|disprove|||cred=believe
+ideology||a set of beliefs that guides a group|The party follows a clear ideology.|doctrine
+incentive||something that encourages you to act|A bonus is a strong incentive.|motivation|deterrent||||n
+infrastructure||the basic roads, pipes and systems a place needs|The storm damaged the infrastructure.
+innovation||a new idea or way of doing something|The wheel was a great innovation.|invention
+integrate||to combine parts into a whole|The school will integrate art into science.|merge|separate
+consecrate||to declare something holy|The bishop will consecrate the chapel.|sanctify

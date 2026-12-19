@@ -125,3 +125,47 @@ nascent||just beginning to exist and grow|The nascent industry needs support.|bu
 neophyte||a person who is new to a skill or activity|The neophyte asked for guidance.|beginner|veteran|||n
 odious||extremely unpleasant and deserving hatred|The odious policy was repealed.|detestable|delightful|||b
 hegemonic||dominating others, especially a state with power over others|The hegemonic power set the terms.|dominant|subordinate|||n
+
+abjure||to formally give up a belief or claim|He was forced to abjure his views.|renounce|embrace|||n
+abstemious||not eating or drinking much|The abstemious monk took one bowl.|temperate|indulgent|||n
+accretive||growing by gradual addition|The merger was accretive to profits.|cumulative||||n
+acuity||sharpness of thought or vision|The test measures visual acuity.|keenness|dullness|||g|n
+adumbration||a faint outline or hint of what is coming|The poem is an adumbration of war.|foreshadowing||||n
+affray||a noisy fight in a public place|Police broke up the affray.|brawl||||b
+agglomeration||a mass of things gathered together|The city is an agglomeration of villages.|cluster||||n
+aggressor||the side that attacks first|The aggressor crossed the border at dawn.|attacker|defender|||b
+alacritous||quick and cheerfully ready|His alacritous reply pleased her.|prompt|sluggish|||g
+amanuensis||a person who writes down another's words|The blind poet dictated to an amanuensis.|scribe||||n
+
+ambit||the scope or limits of something|Taxes fall outside the ambit of this report.|scope||||n
+anagogical||having a deeper spiritual meaning|The scholar gave an anagogical reading.|mystical|literal|||n
+animadversion||harsh criticism or a critical remark|The essay drew sharp animadversion.|censure|praise|||b|n
+apostasy||the abandoning of a belief or loyalty|His apostasy shocked the party.|defection|loyalty|||b
+apposite||highly suitable to the occasion|She chose an apposite quotation.|apt|irrelevant|||g
+arrantly||in a complete and obvious way|The claim is arrantly false.|utterly||||b
+asperous||rough and uneven|The climber gripped the asperous rock.|rugged|smooth|||n
+assuasive||having a calming effect|Her assuasive voice settled the crowd.|soothing|irritating|||g
+atrabilious||gloomy and ill-tempered|The atrabilious clerk scowled.|melancholy|cheerful|||b
+auspicate||to begin something with a ceremony for good luck|They will auspicate the new hall.|inaugurate||||g
+
+autocrat||a ruler with total power|The autocrat ignored the council.|dictator|democrat||auto=self|b
+bellwether||a sign or leader that shows a trend|The county is a bellwether in elections.|indicator||||n
+beneficence||the doing of good for others|The school rose through her beneficence.|charity|cruelty||bene=good|g
+bevy||a large group|A bevy of reporters waited outside.|throng||||n
+bibliophile||a person who loves books|The bibliophile filled every shelf.||||biblio=book|g
+brackish||slightly salty|The marsh water is brackish.|salty|fresh|||n
+brigandage||robbery by armed bands|Brigandage made the pass unsafe.|banditry||||b|n
+cadence||the rhythmic rise and fall of sound|The cadence of her speech was soothing.|rhythm||||n
+calligraphy||the art of beautiful handwriting|The invitation was written in calligraphy.|penmanship|||graph=write|g
+canard||a false report meant to deceive|The story was an old canard.|falsehood|fact|||b
+
+catechize||to question someone closely|The lawyer began to catechize the witness.|interrogate||||n
+causerie||an informal, chatty talk or essay|The column is a weekly causerie.|chat|lecture|||n
+cavort||to leap about playfully|Lambs cavort in the spring field.|frolic||||g
+celerity||speed of movement|The medics moved with celerity.|swiftness|slowness||celer=speed|g|n
+chiaroscuro||strong contrast of light and shade in art|The painter was known for chiaroscuro.|||||n|n
+cloister||to shut away from the outside world|They cloister themselves to study.|seclude|expose|||n
+coalescent||growing together into one|The coalescent droplets formed a stream.|merging|separating|||n
+cognomen||a nickname or family name|He earned the cognomen the Bold.|epithet|||nom=name|n
+colloquy||a formal conversation|The two scholars held a colloquy.|dialogue|||loqu=speak|n
+complaisant||willing to please others|The complaisant host agreed to every wish.|obliging|stubborn|||g

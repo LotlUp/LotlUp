@@ -125,3 +125,47 @@ galvanize||to shock or excite people into action|The speech may galvanize voters
 germane||closely connected to the matter at hand|Your point is germane to the debate.|relevant|unrelated|||n
 histrionic||overly dramatic and attention-seeking|Spare us the histrionic sighs.|theatrical|restrained|||b
 fallow||left unplanted so the soil can rest|The field lay fallow for a year.|unplanted|cultivated|||n
+
+abnegate||to give up or deny yourself something|He chose to abnegate all comforts.|relinquish|indulge|||n
+abscond||to leave secretly to avoid capture|The thief tried to abscond with the funds.|flee||||b
+accretion||growth by gradual additions|The reef formed by slow accretion.|buildup|erosion|||n|n
+adjudicate||to make a formal judgment on a dispute|A panel will adjudicate the claim.|judge|||jud=judge|n
+adulterate||to make something impure by adding cheaper material|It is illegal to adulterate honey.|contaminate|purify|||b
+aggrieved||feeling unfairly treated|The aggrieved tenant filed a complaint.|wronged|satisfied|||b
+ameliorative||making something bad better|The city took ameliorative steps.|remedial|harmful||melior=better|g
+anachronous||out of its proper time|The knight's wristwatch was anachronous.|misplaced|timely||chron=time|n
+anodize||to coat metal with a protective layer|Factories anodize aluminum parts.||||| n
+approbatory||showing approval|She gave an approbatory nod.|approving|critical|||g
+
+arbitrariness||the quality of being based on whim not reason|The arbitrariness of the fine angered him.|randomness|fairness|||b
+arrant||complete and utter|That is arrant nonsense.|sheer||||b
+ascribe||to say something is caused by a particular thing|Some ascribe success to luck.|attribute|||scrib=write|n
+asperse||to attack someone's reputation|He would never asperse a colleague.|slander|praise|||b
+atavistic||returning to an ancient or primitive type|He felt an atavistic fear of the dark.|primal|modern|||n
+augury||a sign of what will happen in the future|The full house was a good augury.|omen||||n
+avaricious||having an extreme desire for wealth|The avaricious landlord raised rents.|greedy|generous|||b
+baleful||threatening harm|She gave him a baleful glare.|menacing|benevolent|||b
+bedizen||to dress or decorate in a showy way|They bedizen the hall with tinsel.|festoon|strip|||n
+behoove||to be necessary or proper for someone|It would behoove us to arrive early.|befit||||n
+
+bilk||to cheat someone out of money|He tried to bilk investors.|swindle||||b
+blithe||happy and carefree, sometimes carelessly|He showed a blithe disregard for rules.|carefree|anxious|||n
+bloviate||to talk at length in a pompous way|Pundits bloviate for hours.|pontificate||||b
+boorish||rude and lacking manners|His boorish jokes offended the guests.|crude|refined|||b
+bumptious||loudly and annoyingly self-assertive|The bumptious newcomer took charge.|pushy|meek|||b
+cadaverous||very pale and thin, like a corpse|His cadaverous face alarmed the nurse.|gaunt|rosy|||b
+calcify||to harden and become unchangeable|Old habits can calcify.|harden|soften|||n
+cavalier||showing a careless lack of concern|He had a cavalier attitude to safety.|offhand|careful|||b
+cerebral||relating to thought rather than emotion|The film is a cerebral puzzle.|intellectual|emotional|||n
+chary||cautious and unwilling to take risks|Banks are chary of lending.|wary|reckless|||n
+
+circumlocutory||using too many words to say something|His circumlocutory answer lost us.|roundabout|direct||locu=speak|b
+coeval||of the same age or period|The two temples are coeval.|contemporary||||n
+cognizant||aware of something|Be cognizant of the risks.|mindful|unaware||cogn=know|n
+collusion||secret cooperation to cheat others|The firms were accused of collusion.|conspiracy||||b|n
+comity||courtesy and friendly behavior between groups|The treaty restored comity.|goodwill|hostility|||g|n
+compunction||a feeling of guilt about doing wrong|He lied without compunction.|remorse||||n
+concatenate||to link things together in a series|The program will concatenate the files.|chain|separate|||n
+conflagrant||burning fiercely|The conflagrant barn lit the sky.|blazing||||b
+consanguinity||relationship by blood|The law forbids marriage within close consanguinity.|kinship|||sangui=blood|n|n
+contravene||to go against a law or rule|The plan would contravene the treaty.|violate|obey||contra=against|b

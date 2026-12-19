@@ -33,7 +33,7 @@ describe('wrong answers', () => {
       for (const c of rows[0].d.choices) expect(kindOfWord.get(c), `${w.word}: ${c}`).toBe(w.kind)
       for (const c of rows[0].m.choices) expect(kindOfDefinition.get(c), `${w.word}: ${c}`).toBe(w.kind)
     }
-  }, 90_000)
+  }, 300_000)
 })
 
 describe('near-identical words', () => {
@@ -61,5 +61,5 @@ describe('near-identical words', () => {
       checked++
     }
     expect(checked).toBeGreaterThan(50)
-  }, 120_000)
+  }, 300_000)
 })

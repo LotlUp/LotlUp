@@ -2,7 +2,7 @@
 
 Status (2026-12-19): live at https://lotlup.vercel.app. The app passes its tests against a local stand-in, and the main
 flows (sign-up, child and teacher accounts, lessons, shop, class join, account deletion) were tried there. Migrations
-0001–0009 are applied to LotlUp's Supabase project, and the live database holds 1,430 **draft** words, loaded as a trial.
+0001–0009 are applied to LotlUp's Supabase project, and the live database holds 1,980 **draft** words, loaded as a trial.
 Sign-up with real emails has not been confirmed end to end.
 
 ## Only you can do these
@@ -15,8 +15,8 @@ Legal and business
 - [ ] Vercel: the current Hobby plan is for non-commercial use only. Move to Pro before charging or running a business on it.
 
 Content
-- [ ] Review the 1,430 AI-drafted words and mark each grade `approved`. Project rule: only approved words go into the database.
-- [ ] Add more words: about 110 per grade (eleven units of 10) is a start, not yet a full school year.
+- [ ] Review the 1,980 AI-drafted words and mark each grade `approved`. Project rule: only approved words go into the database.
+- [ ] Add more words: about 150 per grade (fifteen units of 10) is a start, not yet a full school year.
 - [ ] Decide on recorded audio and pictures. Today the device reads words aloud and pictures are emoji.
 
 Decide
@@ -54,7 +54,7 @@ Decide
 - The grown-ups password prompt and the picture code keep children out of screens. They are not a security boundary:
   anyone holding a signed-in device can call the database functions for that same account.
 - The starting check and the streak rules have only been tried in tests, not with children.
-- A diligent learner finishes a grade's 110 words in about 50 days of one lesson a day (simulated), then gets reviews
+- A diligent learner finishes a grade's 150 words in about ten weeks of one lesson a day (110 took 50 days in a simulation), then gets reviews
   only. More words per grade would be needed for a full year.
 - A correct answer moves a word up a strength level even if it wasn't due yet, so a keen learner can master words in
   days instead of about two weeks.
