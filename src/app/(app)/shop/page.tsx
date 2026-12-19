@@ -1,4 +1,5 @@
 'use client'
+import { Loading } from '@/components/Loading'
 import { useCallback, useEffect, useState } from 'react'
 import { Axolotl, COLORS } from '@/components/Axolotl'
 import { useLearner } from '@/components/Learner'
@@ -27,7 +28,7 @@ export default function ShopPage() {
     try { await rpc(fn, { p_learner: id, ...args }) } catch (e) { setError((e as Error).message) }
     await Promise.all([load(), refresh()])
   }
-  if (!shop) return <Screen>{error ? <Alert title="Couldn’t open the shop">{error}</Alert> : <p role="status">Loading…</p>}</Screen>
+  if (!shop) return <Screen>{error ? <Alert title="Couldn’t open the shop">{error}</Alert> : <Loading />}</Screen>
 
   return (
     <Screen className="space-y-4">

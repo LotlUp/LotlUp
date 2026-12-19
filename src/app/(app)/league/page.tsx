@@ -1,4 +1,5 @@
 'use client'
+import { Loading } from '@/components/Loading'
 import { useEffect, useState } from 'react'
 import { Axolotl } from '@/components/Axolotl'
 import { useLearner } from '@/components/Learner'
@@ -16,7 +17,7 @@ export default function LeaguePage() {
   const [error, setError] = useState('')
   useEffect(() => { rpc<League>('get_league', { p_learner: id }).then(setLeague, (e) => setError(e.message)) }, [id])
   if (error) return <Screen><Alert title="Couldn’t load the league">{error}</Alert></Screen>
-  if (!league) return <Screen><p role="status">Loading…</p></Screen>
+  if (!league) return <Screen className="flex flex-col"><Loading /></Screen>
   return (
     <Screen className="space-y-4">
       <div className="rounded-3xl bg-sunny p-4 text-center text-ink shadow-card">

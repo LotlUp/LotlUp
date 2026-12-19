@@ -1,4 +1,3 @@
-'use client'
 import type { ComponentProps, ReactNode } from 'react'
 
 export function Button({ variant = 'primary', className = '', ...props }: ComponentProps<'button'> & { variant?: 'primary' | 'secondary' | 'success' }) {

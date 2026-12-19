@@ -1,4 +1,5 @@
 'use client'
+import { Loading } from '@/components/Loading'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { Axolotl } from '@/components/Axolotl'
@@ -24,7 +25,7 @@ export default function Words() {
         </dl>
       )}
       {error && <Alert title="Couldn’t load your words">{error}</Alert>}
-      {!words && !error && <p role="status">Loading…</p>}
+      {!words && !error && <Loading />}
       {words?.length === 0 && (
         <Card className="flex flex-col items-center gap-2 text-center">
           <Axolotl size={140} pose="sleeping" />

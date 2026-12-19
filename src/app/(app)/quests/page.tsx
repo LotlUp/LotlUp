@@ -1,4 +1,5 @@
 'use client'
+import { Loading } from '@/components/Loading'
 import { useCallback, useEffect, useState } from 'react'
 import { Celebrate } from '@/components/Celebrate'
 import { EventCard } from '@/components/EventCard'
@@ -57,7 +58,7 @@ export default function EventsPage() {
 
       <section aria-labelledby="events" className="space-y-3">
         <h2 id="events" className="text-xl font-extrabold">Join an event</h2>
-        {!data ? <p role="status">Loading…</p> : data.events.map((e) => (
+        {!data ? <Loading /> : data.events.map((e) => (
           <EventCard key={`${e.code}-${e.starts}`} event={e} today={data.today} busy={busy} onJoin={() => act('join_event', { p_code: e.code })} onClaim={() => claim(e)} />
         ))}
       </section>

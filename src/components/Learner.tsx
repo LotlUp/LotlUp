@@ -7,6 +7,7 @@ import { activeLearner, setActiveLearner, type Home, type Outfit } from '@/lib/l
 import { nickname } from '@/lib/names'
 import { requireUser, rpc } from '@/lib/supabase'
 import { Axolotl } from './Axolotl'
+import { Loading } from './Loading'
 import { NavIcon, type NavName } from './NavIcon'
 import { Alert, Button, Flame, Screen, Coin } from './ui'
 
@@ -47,7 +48,7 @@ export function LearnerShell({ children }: { children: ReactNode }) {
   }, [refresh])
 
   if (error) return <Screen><Alert title="Something went wrong">{error}</Alert><Button className="mt-4" onClick={refresh}>Try again</Button></Screen>
-  if (!state) return <Screen className="grid place-items-center"><p role="status">Loading…</p></Screen>
+  if (!state) return <Screen className="flex flex-col"><Loading /></Screen>
   const { home, look } = state
   const busy = path === '/lesson' // no navigation in the middle of a lesson
 
